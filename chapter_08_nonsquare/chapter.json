@@ -1,0 +1,410 @@
+{
+ "number": 8,
+ "title": "nonsquare matrices",
+ "youtube": "https://www.youtube.com/watch?v=v8VSDg_WQlA",
+ "published": "2016-08-16",
+ "source": "footnote2",
+ "commit": "15731dc9a22b32371de297c84d32a191dfd78667",
+ "original": "original/ch8_original.mp4",
+ "spacing": {
+  "AnotherFootnote": 0.2,
+  "WhatAboutNonsquareMatrices": 0.2,
+  "ColumnsRepresentBasisVectors": 0.5,
+  "WriteColumnSpaceDefinition": 0.5,
+  "MatrixInTheWild": 0.5,
+  "TwoDTo1DTransform": 0.5
+ },
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 1,
+   "to": 11,
+   "still": 9,
+   "panel": "full",
+   "texts": [
+    [
+     "On this quiz, I asked you to find the determinant of a 2x3 matrix. Some of you, to my great amusement, actually tried to do this.",
+     "«Այս ստուգողականում խնդրել էի գտնել 2 × 3 մատրիցի որոշիչը։ Ինձ շատ զվարճացրեց, որ ձեզնից ոմանք իսկապես փորձել էին դա անել»։"
+    ],
+    [
+     "-(Via mathprofessorquotes.com, no name listed)",
+     "-(mathprofessorquotes.com, անունը նշված չէ)"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "AnotherFootnote",
+   "code": true,
+   "from": 10.5,
+   "to": 14,
+   "still": 12.5,
+   "panel": "full",
+   "texts": [
+    [
+     "More footnotes!",
+     "Եվս մեկ ծանոթագրությո՜ւն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "03",
+   "scene": "WhatAboutNonsquareMatrices",
+   "code": true,
+   "from": 26,
+   "to": 32,
+   "still": 31,
+   "panel": "full",
+   "texts": [
+    [
+     "What about nonsquare matrices?",
+     "Իսկ ոչ քառակուսի մատրիցնե՞րը"
+    ]
+   ],
+   "note": "This scene is not in Grant's file. I rebuilt it from the video."
+  },
+  {
+   "n": "04",
+   "scene": "ColumnsRepresentBasisVectors",
+   "code": true,
+   "from": 31,
+   "to": 43,
+   "still": 36,
+   "panel": "full",
+   "texts": [
+    [
+     "How to interpret?",
+     "Ինչպե՞ս մեկնաբանել"
+    ],
+    [
+     "Where î lands",
+     "î-ն գնում է այստեղ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "05",
+   "scene": "Symbolic2To3DTransform",
+   "code": true,
+   "from": 42,
+   "to": 51,
+   "still": 49,
+   "panel": "full",
+   "texts": [
+    [
+     "2d input",
+     "երկչափ մուտք"
+    ],
+    [
+     "3d output",
+     "եռաչափ ելք"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "06",
+   "scene": "PlaneStartState",
+   "code": true,
+   "from": 50,
+   "to": 79,
+   "still": 57,
+   "panel": "left",
+   "texts": [
+    [
+     "Input space",
+     "Մուտքային տարածություն"
+    ]
+   ],
+   "note": "Left panel. Set smaller than the original, because only half of the frame is visible in the final cut."
+  },
+  {
+   "n": "07",
+   "scene": "OutputIn3dWords",
+   "code": true,
+   "from": 50,
+   "to": 79,
+   "still": 57,
+   "panel": "title",
+   "texts": [
+    [
+     "Output in 3d",
+     "Եռաչափ ելք"
+    ]
+   ],
+   "note": "Right panel, title only. The 3D part was not made in manim."
+  },
+  {
+   "n": "08",
+   "scene": "DescribeColumnsInSpecificTransformation",
+   "code": true,
+   "from": 80,
+   "to": 107,
+   "still": 95,
+   "panel": "full",
+   "texts": [
+    [
+     "Where î lands",
+     "î-ն գնում է այստեղ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "09",
+   "scene": "CountRowsAndColumns",
+   "code": true,
+   "from": 106,
+   "to": 118,
+   "still": 116,
+   "panel": "full",
+   "texts": [
+    [
+     "3 rows, 2 columns",
+     "3 տող, 2 սյուն"
+    ],
+    [
+     "3 × 2 matrix",
+     "3 × 2 մատրից"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "10",
+   "scene": "WriteColumnSpaceDefinition",
+   "code": true,
+   "from": 117,
+   "to": 136,
+   "still": 125,
+   "panel": "left",
+   "texts": [
+    [
+     "Span of columns",
+     "Սյուների գծային թաղանթ"
+    ],
+    [
+     "“Column space”",
+     "«Սյուների տարածություն»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "11",
+   "scene": "MatrixInTheWild",
+   "code": true,
+   "from": 135,
+   "to": 176,
+   "still": 173,
+   "panel": "full",
+   "texts": [
+    [
+     "3 basis vectors",
+     "3 հենքային վեկտոր"
+    ],
+    [
+     "2 coordinates for each landing spots",
+     "Ամեն մեկի պատկերն ունի 2 կոորդինատ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "12",
+   "scene": "ThreeDToTwoDInputWords",
+   "code": true,
+   "from": 175,
+   "to": 191,
+   "still": 188,
+   "panel": "title",
+   "texts": [
+    [
+     "3d input",
+     "Եռաչափ մուտք"
+    ]
+   ],
+   "note": "Left panel, title only."
+  },
+  {
+   "n": "13",
+   "scene": "ThreeDToTwoDOutput",
+   "code": true,
+   "from": 175,
+   "to": 191,
+   "still": 188,
+   "panel": "right",
+   "texts": [
+    [
+     "Output in 2d",
+     "Երկչափ ելք"
+    ],
+    [
+     "(only showing basis vectors, full 3d grid would be a mess)",
+     "(միայն հենքային վեկտորները. ողջ ցանցը խառնաշփոթ կլիներ)"
+    ]
+   ],
+   "note": "Right panel."
+  },
+  {
+   "n": "14",
+   "scene": "Symbolic2To1DTransform",
+   "code": true,
+   "from": 189,
+   "to": 195,
+   "still": 194,
+   "panel": "full",
+   "texts": [
+    [
+     "2d input",
+     "երկչափ մուտք"
+    ],
+    [
+     "1d output",
+     "միաչափ ելք"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "15",
+   "scene": "TwoDTo1DTransform",
+   "code": true,
+   "from": 194,
+   "to": 242,
+   "still": 240,
+   "panel": "full",
+   "texts": [
+    [
+     "2d space",
+     "Երկչափ տարածություն"
+    ],
+    [
+     "1d space (number line)",
+     "Միաչափ տարածություն (թվային ուղիղ)"
+    ],
+    [
+     "Transformation matrix:",
+     "Ձևափոխության մատրիցը՝"
+    ],
+    [
+     "î lands on 1",
+     "î-ն գնում է 1 կետը"
+    ]
+   ],
+   "note": "Used twice in the original: until 3:30 and from 3:42."
+  },
+  {
+   "n": "16",
+   "scene": "TwoDTo1DTransformWithDots",
+   "code": true,
+   "from": 208,
+   "to": 222,
+   "still": 221.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Line of dots remains evenly spaced",
+     "Հավասարահեռ կետերը մնում են հավասարահեռ"
+    ]
+   ],
+   "note": "Grant cut this text from the final video, so the clip should end before it."
+  },
+  {
+   "n": "17",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 241,
+   "to": 267,
+   "still": 250,
+   "panel": "full",
+   "texts": [
+    [
+     "Next video: Dot products and duality",
+     "Հաջորդ տեսանյութը. «Սկալյար արտադրյալ և երկակիություն»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "18",
+   "scene": "DotProductPreview",
+   "code": true,
+   "from": 241,
+   "to": 264,
+   "still": 261.3,
+   "panel": "inset",
+   "texts": [
+    [
+     "Scale by ||v||",
+     "Բազմապատկենք ||v||-ով"
+    ],
+    [
+     "Length of scaled projection",
+     "Ձգված պրոյեկցիայի երկարությունը"
+    ]
+   ],
+   "note": "Goes inside the frame of clip 17."
+  },
+  {
+   "n": "",
+   "scene": "OutputIn3d",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "not in the video"
+  },
+  {
+   "n": "",
+   "scene": "ShowSideBySide2dTo3d",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "not in the video"
+  },
+  {
+   "n": "",
+   "scene": "AnimationLaziness",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "not in the video"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDToTwoDInput",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "not in the video"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDToTwoDSideBySide",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "not in the video"
+  }
+ ]
+}

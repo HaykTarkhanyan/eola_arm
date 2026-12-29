@@ -1,0 +1,4 @@
+# These files run on Linux machines, Windows line ends would break them
+skills/**/*.sh text eol=lf
+skills/**/*.py text eol=lf
+chapter_[0-9][0-9]_*/scenes/*.py text eol=lf

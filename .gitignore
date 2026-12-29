@@ -1,0 +1,12 @@
+# Local only: the team's Drive files (scripts, voice recordings, forms), other people's repos
+drive/
+drive_2/
+repos/
+# Can be made again with the skill, or is Grant's own video
+chapter_[0-9][0-9]_*/original/
+chapter_[0-9][0-9]_*/renders/
+chapter_[0-9][0-9]_*/clips/old/
+chapter_[0-9][0-9]_*/review.html
+chapter_[0-9][0-9]_*/*.comments.json
+chapter_[0-9][0-9]_*/team_sheets.md
+__pycache__/

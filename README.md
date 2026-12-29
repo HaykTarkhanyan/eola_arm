@@ -1,0 +1,32 @@
+# Essence of linear algebra in Armenian
+
+Armenian version of 3Blue1Brown's playlist, made with Grant Sanderson's permission.
+Channel: https://www.youtube.com/@3blue1brown12
+
+Scenes that show text are rendered again with Armenian text from Grant's own code (https://github.com/3b1b/manim, folder `eola/`, 2016).
+Everything else comes from the original videos.
+
+## Videos
+
+| Video | State |
+|---|---|
+| 0 Preface, 1 Vectors | published |
+| 2 Linear combinations, span, basis | video finished in October 2025, not published. Code in `chapter2/` |
+| 3 Linear transformations | clips rendered. Code in `chapter_3_4/` and `chapter_3_final/` |
+| 4 Matrix multiplication | clips rendered. Code in `chapter_3_4/` |
+| 5 Three-dimensional transformations | clips rendered. Code in `chapter5 (footnote)/` |
+| 8 Nonsquare matrices | clips rendered, translation not reviewed yet: `chapter_08_nonsquare/` |
+| 6, 7, 9 to 16 | not started. 12 and 15 were made with a newer manim and need another setup |
+
+## Making the clips for another video
+
+`skills/3b1b-armenian/` holds the whole method: scripts, the Armenian LaTeX setup, all Pi creature poses, and notes on every problem met so far.
+It is written as a skill for Claude Code, and `SKILL.md` reads as instructions for people too. It renders on a free Google Colab machine, because
+the 2016 code needs Python 2.
+
+The way chapters 2 to 5 were made (a Linux machine with `texlive-full`) is described in `SETUP_armenian_text_in_manim.md`.
+
+## On Aik's PC only
+
+`.gitignore` keeps these out of the repo: `drive/` and `drive_2/` (the team's sheets, voice recordings and finished videos), `repos/` (older repos),
+the original videos and raw renders.

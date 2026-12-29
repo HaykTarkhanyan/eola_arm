@@ -1,0 +1,31 @@
+title = "Chapter 8 with Armenian text, the skill 3b1b-armenian, and this repo as the project's home"
+date = "2026-12-29"
+time = "21:38"
+session_id = "7e769b3e-619f-4074-968f-f2a49cf2c87d"
+areas = ["chapter_08_nonsquare", "skills/3b1b-armenian", "README.md", "DECISIONS.md"]
+
+done = [
+  "Rendered chapter 8 (nonsquare matrices, 4:27) with Armenian text: 18 clips in 1080p, compared with the original.",
+  "Wrote the skill 3b1b-armenian: set up a chapter, test Grant's code, translate, render on free Colab, compare, review page.",
+  "Two independent reviews of the skill (22 and 16 numbered findings), checked and fixed.",
+  "Moved the project here from a private notes repo. The skill lives in skills/ and is linked into Claude's skill folder.",
+]
+
+pending = [
+  "Aik's comments on the chapter 8 translations. Unsure wordings: ստուգողական, Ինձ շատ զվարճացրեց, Սյուների տարածություն (the glossary says սյունային), Մուտքային տարածություն, պատկեր, երկակիություն.",
+  "For a finished chapter 8: voiceover, 25 untranslated script lines, the edit with the 3D shots.",
+  "The skill has not yet made a complete new chapter in Armenian.",
+]
+
+next = "Comments on chapter 8, or the next video. Video 10 (cross products) is a good one: Grant's scenes render and 208 of 210 script lines have a translation."
+
+files = ["chapter_08_nonsquare/", "skills/3b1b-armenian/", "README.md", "DECISIONS.md", "SETUP_armenian_text_in_manim.md"]
+
+commits = []
+
+notes = """
+- Grant colours words in videos 9-16 by their exact English text; a translation loses the colour without an error. check_hy.py finds that.
+- The library's default gap was 0.2 until 15 Aug 2016, 0.5 on the 17th, 0.1 from the 18th. Chapter 8 uses all three. Judge spacing by the number
+  in compare_with_original.py: by eye a wrong value looked right twice.
+- Free Colab: one machine at a time, short calls, download right after the job.
+"""

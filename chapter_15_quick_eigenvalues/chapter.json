@@ -1,0 +1,692 @@
+{
+ "number": 15,
+ "title": "quick_eigenvalues",
+ "youtube": "https://www.youtube.com/watch?v=e50Bj7jn9IQ",
+ "published": "2021-05-07",
+ "source": "quick_eigen",
+ "library": "ManimGL of May 2021, not the one of 2016: use cloud/ in this folder",
+ "commit": "67c4220c57387c1f4eadadd85657cf1c92a2849f",
+ "manim_commit": "d54b79615427c71d39b0dd9c6d76b131020ee5a2",
+ "original": "original/original.mp4",
+ "fps": 60,
+ "extra_images": {"eigen_thumbnail.png": "thumbnails/png/thumbnail_14.png"},
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "",
+   "scene": "Thumbnail",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Not in the video. Needs a picture that is not public"
+  },
+  {
+   "n": "01",
+   "scene": "Assumptions",
+   "code": true,
+   "from": 0,
+   "to": 11.2,
+   "still": 3,
+   "panel": "full",
+   "texts": [
+    [
+     "I'm assuming you know what eigenvalues are.",
+     "Ենթադրում եմ, որ գիտեք, թե ինչ են սեփական արժեքները"
+    ],
+    [
+     "Not this!",
+     "Ո՛չ այսպես"
+    ],
+    [
+     "\\\\text{det}\\\\left( \\\\left[ \\\\begin{array}{cc} 3 - \\\\lambda & 1 4 & 1 - \\\\lambda \\\\end{array} \\\\right] \\\\right)",
+     "\\\\text{det}\\\\left( \\\\left[ \\\\begin{array}{cc} 3 - \\\\lambda & 1 4 & 1 - \\\\lambda \\\\end{array} \\\\right] \\\\right)"
+    ]
+   ],
+   "note": "\"Not this!\" is at 0:06-0:11"
+  },
+  {
+   "n": "03",
+   "scene": "ExamplesStart",
+   "code": true,
+   "from": 15,
+   "to": 18.1,
+   "still": 17.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Examples start at 4:53",
+     "Օրինակները սկսվում են 4:53-ին"
+    ]
+   ],
+   "note": "The time must be the one of the Armenian video: set EXAMPLES_AT in make_hy.py when the edit is finished and render this scene again"
+  },
+  {
+   "n": "02",
+   "scene": "PreviousVideoWrapper",
+   "code": true,
+   "from": 11,
+   "to": 15.1,
+   "still": 12.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Introduction",
+     "Ներածություն"
+    ]
+   ],
+   "note": "The picture under the title is the thumbnail of chapter 14, here our Armenian one (thumbnails/png/thumbnail_14.png)"
+  },
+  {
+   "n": "04",
+   "scene": "GoalOfRediscovery",
+   "code": true,
+   "from": 18,
+   "to": 23.3,
+   "still": 20,
+   "panel": "full",
+   "texts": [
+    [
+     "The goal is rediscovery",
+     "Նպատակն է ինքնուրույն բացահայտել"
+    ],
+    [
+     "Quick recap",
+     "Արագ հիշենք"
+    ]
+   ],
+   "note": "\"Quick recap\" is at 0:21-0:23. Under it, in the upper left, the first picture of scene 06 is laid in the edit"
+  },
+  {
+   "n": "05",
+   "scene": "RecapWrapper",
+   "code": true,
+   "from": 23.2,
+   "to": 73,
+   "still": 30,
+   "panel": "full",
+   "texts": [
+    [
+     "Quick review",
+     "Արագ հիշենք"
+    ]
+   ],
+   "note": "Only the title and an empty frame. Scenes 06 and 07 are laid into the frame in the edit. The clip is a still picture of 2 s, hold it as long as needed"
+  },
+  {
+   "n": "06",
+   "scene": "VisualizeEigenvector",
+   "code": true,
+   "from": 21.7,
+   "to": 73,
+   "still": 45,
+   "panel": "inset",
+   "texts": [
+    [
+     "Linear transformation",
+     "Գծային ձևափոխություն"
+    ],
+    [
+     "Eigenvector",
+     "Սեփական վեկտոր"
+    ],
+    [
+     "Eigenvalue",
+     "Սեփական արժեք"
+    ]
+   ],
+   "note": "Fills the frame of scene 05. The three texts are not in his code, he added them in the edit: in our clip they come one after the other, the last picture has all of them and can be held"
+  },
+  {
+   "n": "07",
+   "scene": "EigenvalueEquationRearranging",
+   "code": true,
+   "from": 40,
+   "to": 86,
+   "still": 42,
+   "panel": "inset",
+   "texts": [
+    [
+     "Matrix product",
+     "Մատրիցով բազմապատկում"
+    ],
+    [
+     "Scalar product",
+     "Սկալյարով բազմապատկում"
+    ],
+    [
+     "Identity matrix",
+     "Միավոր մատրից"
+    ],
+    [
+     "Non-zero vector",
+     "Ոչ զրոյական վեկտոր"
+    ]
+   ],
+   "note": "Laid over the lower left quarter of scene 06, with a dark fade behind it. \"Identity matrix\" is at 0:43-0:45, \"Non-zero vector\" at 0:53-1:00. From 1:13 the four lines stand in the corner of scene 08, without words"
+  },
+  {
+   "n": "",
+   "scene": "SneakierEigenVector",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "08",
+   "scene": "TypicalComputation",
+   "code": true,
+   "from": 72.8,
+   "to": 115.6,
+   "still": 100.9,
+   "panel": "full",
+   "texts": [
+    [
+     "Find the eigenvalues of",
+     "Գտեք այս մատրիցի սեփական արժեքները՝"
+    ],
+    [
+     "(The traditional way)",
+     "(ավանդական եղանակով)"
+    ],
+    [
+     "Characteristic polynomial of",
+     "մատրիցի բնութագրիչ բազմանդամը"
+    ],
+    [
+     "roots",
+     "արմատներ"
+    ],
+    [
+     "\\\\text{det}\\\\left( \\\\left[ \\\\begin{array}{cc} 3 - \\\\lambda & 1 4 & 1 - \\\\lambda \\\\end{array} \\\\right] \\\\right)",
+     "\\\\text{det}\\\\left( \\\\left[ \\\\begin{array}{cc} 3 - \\\\lambda & 1 4 & 1 - \\\\lambda \\\\end{array} \\\\right] \\\\right)"
+    ]
+   ],
+   "note": "\"The traditional way\" (1:17-1:20) was added in the edit, in our clip it comes before the computation. \"Characteristic polynomial\" is at 1:34-1:38. Shown again, faster, in the frame of scene 13"
+  },
+  {
+   "n": "",
+   "scene": "TweakDiagonalValue",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "DetEquationLineOfReasoning",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "09",
+   "scene": "OutlineThreeFacts",
+   "code": true,
+   "from": 115.5,
+   "to": 283.5,
+   "still": 183.6,
+   "panel": "full",
+   "texts": [
+    [
+     "Quick?",
+     "Արա՞գ"
+    ],
+    [
+     "(mean)",
+     "(միջին)"
+    ],
+    [
+     "(product)",
+     "(արտադրյալ)"
+    ],
+    [
+     "(We'll get to this...)",
+     "(Սրան դեռ կհասնենք...)"
+    ],
+    [
+     "Quick to re-derive",
+     "Հեշտ է նորից արտածել"
+    ],
+    [
+     "\\\\text{tr}",
+     "\\\\text{tr}"
+    ]
+   ],
+   "note": "The spine of 1:55-4:43, shown again at 12:13-12:21. Over it lie scene 10, scene 11 and, from 3:13, MeanProductExample (number line, no words, from the original). \"Quick to re-derive\" (4:31-4:37) was added in the edit"
+  },
+  {
+   "n": "10",
+   "scene": "MeansMatch",
+   "code": true,
+   "from": 135.5,
+   "to": 141.7,
+   "still": 140,
+   "panel": "inset",
+   "texts": [
+    [
+     "mean(a, d) = mean(λ1, λ2)",
+     "միջին(a, d) = միջին(λ1, λ2)"
+    ]
+   ],
+   "note": "Only the lower line is shown, small, between the first and the second fact of scene 09"
+  },
+  {
+   "n": "11",
+   "scene": "ShowSquishingAndStretching",
+   "code": true,
+   "from": 149.3,
+   "to": 162.3,
+   "still": 160,
+   "panel": "full",
+   "texts": [
+    [
+     "Scale by λ",
+     "Ձգում λ անգամ"
+    ]
+   ],
+   "note": "His code says \"Stretch by\", the video \"Scale by\". The top strip with \"det\" is laid over it from scene 09"
+  },
+  {
+   "n": "",
+   "scene": "MeanProductExample",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "AskIfThatsBetter",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Not in the video. Translated all the same"
+  },
+  {
+   "n": "12",
+   "scene": "OutstandingChannel",
+   "code": true,
+   "from": 284.6,
+   "to": 288.4,
+   "still": 287,
+   "panel": "inset",
+   "texts": [
+    [
+     "Outstanding channel",
+     "Հիանալի ալիք է"
+    ]
+   ],
+   "note": "In the lower right corner beside the film of the guest (Tim Blais of A Capella Science). The film, his name and the logo stay as they are"
+  },
+  {
+   "n": "",
+   "scene": "JingleAnimation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "The sung formula, at 4:48-4:53, 5:59-6:17, 11:21-11:26 and 12:38-12:42, with the words mean, plus, minus, product timed to the English singing. Leave it as it is. If the song is ever dubbed: the words are translated in the code, render it by name"
+  },
+  {
+   "n": "",
+   "scene": "Example1",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "No words"
+  },
+  {
+   "n": "13",
+   "scene": "SameExampleWrapper",
+   "code": true,
+   "from": 340.2,
+   "to": 348.1,
+   "still": 346,
+   "panel": "full",
+   "texts": [
+    [
+     "Same example from before",
+     "Նորից նախորդ օրինակը"
+    ]
+   ],
+   "note": "A title and an empty frame, scene 08 runs in it. The clip is a still picture of 2 s"
+  },
+  {
+   "n": "",
+   "scene": "GeneralExample",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "14",
+   "scene": "Example2",
+   "code": true,
+   "from": 348,
+   "to": 379.4,
+   "still": 355,
+   "panel": "full",
+   "texts": [
+    [
+     "Try another!",
+     "Փորձեք ևս մեկը"
+    ]
+   ],
+   "note": "The text (5:48-5:57) was added in the edit. At 5:59-6:17 the sung formula (JingleAnimation) stands on the right"
+  },
+  {
+   "n": "",
+   "scene": "Example3",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "Example4",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "Example5",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "No words. Shows 4.5 with a point (12:00-12:13), chapter 10 has a comma"
+  },
+  {
+   "n": "16",
+   "scene": "PauliMatrices",
+   "code": true,
+   "from": 411.7,
+   "to": 505.8,
+   "still": 418,
+   "panel": "full",
+   "texts": [
+    [
+     "Pauli spin matrices",
+     "Պաուլիի սպինային մատրիցներ"
+    ]
+   ],
+   "note": "The title is only at 6:55-6:59, the rest has no words. The spheres on the left (ThreeSpinExamples) are laid in in the edit, take them from the original. In the middle, at 8:05-8:18, SpinMeasurements"
+  },
+  {
+   "n": "",
+   "scene": "SpinMeasurements",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "No words, only N and S on the magnet"
+  },
+  {
+   "n": "17",
+   "scene": "HeresTheThing",
+   "code": true,
+   "from": 505.6,
+   "to": 529.2,
+   "still": 515,
+   "panel": "full",
+   "texts": [
+    [
+     "Wait, why?",
+     "Սպասեք, ինչո՞ւ"
+    ],
+    [
+     "Here's the thing...",
+     "Բանն այն է, որ..."
+    ],
+    [
+     "Somewhat self-defeating",
+     "Օրինակը մի քիչ ինքն իր դեմ է խոսում"
+    ]
+   ],
+   "note": "\"Wait, why?\" is at 8:27-8:32, the last text at 8:46-8:49. The small picture of scene 16 is laid in in the edit, without words"
+  },
+  {
+   "n": "19",
+   "scene": "NotAllHopeIsLost",
+   "code": true,
+   "from": 564.1,
+   "to": 567.5,
+   "still": 566.5,
+   "panel": "full",
+   "texts": [
+    [
+     "There's still a good example here",
+     "Բայց այստեղ լավ օրինակ կա"
+    ]
+   ],
+   "note": "Interrupts scene 18. The small picture in the upper left is scene 18 with \"Already diagonal!\" in it: use the Armenian clip"
+  },
+  {
+   "n": "18",
+   "scene": "PauliMatricesWithCharacteristicPolynomial",
+   "code": true,
+   "from": 529,
+   "to": 625.2,
+   "still": 562,
+   "panel": "full",
+   "texts": [
+    [
+     "Already diagonal!",
+     "Արդեն անկյունագծային է"
+    ],
+    [
+     "What are the eigenvalues?",
+     "Որո՞նք են սեփական արժեքները"
+    ],
+    [
+     "det",
+     "det"
+    ],
+    [
+     "a - bi",
+     "a - bi"
+    ],
+    [
+     "a + bi",
+     "a + bi"
+    ]
+   ],
+   "note": "The question (9:35-9:38) was added in the edit. From 9:45 the 3D axes (GeneralDirection) are laid in on the left, take them from the original"
+  },
+  {
+   "n": "",
+   "scene": "ThreeSpinExamples",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "GeneralDirection",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "TwoValuesEvenlySpaceAroundZero",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "No words. Shows decimals with a point (7:50-7:58)"
+  },
+  {
+   "n": "",
+   "scene": "MPIsSolvingCharPoly",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "QuadraticPolynomials",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "20",
+   "scene": "SimplerQuadraticFormula",
+   "code": true,
+   "from": 686,
+   "to": 698.5,
+   "still": 697,
+   "panel": "left",
+   "texts": [
+    [
+     "takes less to remember than",
+     "ավելի հեշտ է հիշել, քան"
+    ],
+    [
+     "mean",
+     "միջին"
+    ],
+    [
+     "product",
+     "արտադրյալ"
+    ],
+    [
+     "{-b \\\\pm \\\\sqrt{\\\\,b^2 - 4ac} \\\\over 2a}",
+     "{-b \\\\pm \\\\sqrt{\\\\,b^2 - 4ac} \\\\over 2a}"
+    ]
+   ],
+   "note": "On the left half, beside the graph of QuadraticPolynomials. \"mean\" and \"product\" (11:35) were added in the edit"
+  },
+  {
+   "n": "21",
+   "scene": "SkipTheMiddleStep",
+   "code": true,
+   "from": 698.4,
+   "to": 720.6,
+   "still": 709.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Matrix",
+     "Մատրից"
+    ],
+    [
+     "Characteristic polynomial",
+     "Բնութագրիչ բազմանդամ"
+    ],
+    [
+     "Eigenvalues",
+     "Սեփական արժեքներ"
+    ],
+    [
+     "Never could have worked!",
+     "Այսպես երբեք չէր ստացվի"
+    ],
+    [
+     "{-b \\\\pm \\\\sqrt{\\\\,b^2 - 4ac} \\\\over 2a}",
+     "{-b \\\\pm \\\\sqrt{\\\\,b^2 - 4ac} \\\\over 2a}"
+    ]
+   ],
+   "note": "The last text is at 11:57-12:00"
+  },
+  {
+   "n": "",
+   "scene": "GeneralCharPoly",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "EndScreen",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Titles, a link and the names of supporters (12:51 to the end). Needs his private list of names, so it can't be rendered. Cut it or keep it, as in the other videos"
+  },
+  {
+   "n": "15",
+   "scene": "QuantumTitle",
+   "code": true,
+   "from": 410,
+   "to": 411.9,
+   "still": 411,
+   "panel": "full",
+   "texts": [
+    [
+     "An example from Quantum mechanics",
+     "Օրինակ քվանտային մեխանիկայից"
+    ]
+   ],
+   "note": "Not in his file, rebuilt from the picture"
+  }
+ ]
+}

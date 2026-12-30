@@ -50,3 +50,6 @@ General Armenian rules and terms: the `armenian-style-guide` skill. The team's o
 ինտերֆեյս, Աբստրակտությունն ընդհանրության գինն է, Մաթանալիզ անցածներն (calc students), Քառաչափ, Հնգաչափ, 100-չափանի. The three quotes are our own translations.
 **Thumbnails:** Եռաչափ ձևափոխություններ; Որոշիչ; Հակադարձ մատրիցներ, Ռանգ, Միջուկ; Ոչ քառակուսի մատրիցներ; Սկալյար արտադրյալ, Երկակիություն; Վեկտորական արտադրյալ; Վեկտորական արտադրյալը որպես ձևափոխություն;
 Կրամերի կանոն; Հենքի փոփոխություն; Սեփական վեկտորներ, Սեփական արժեքներ; Աբստրակտ վեկտորական տարածություններ.
+**Chapter 15:** Ո՛չ այսպես (Not this!), Նպատակն է ինքնուրույն բացահայտել (The goal is rediscovery), Արագ հիշենք (quick recap / quick review), (ավանդական եղանակով) (the traditional way),
+Հեշտ է նորից արտածել (quick to re-derive), (Սրան դեռ կհասնենք...), Հիանալի ալիք է (outstanding channel), Պաուլիի սպինային մատրիցներ, Բանն այն է, որ... (here's the thing),
+Օրինակը մի քիչ ինքն իր դեմ է խոսում (somewhat self-defeating), Այսպես երբեք չէր ստացվի (never could have worked). «Օրինակները սկսվում են 4:53-ին» needs the time of our own video.

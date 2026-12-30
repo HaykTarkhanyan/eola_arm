@@ -99,7 +99,7 @@ class DeterminantTrick(Scene):
         self.play(*map(Write, [equals, det_text]))
         self.dither()
 
-        disclaimer = TextMobject("$^*$ Տե՛ս «Նշանակումների մասին» բաժինը նկարագրության մեջ")
+        disclaimer = TextMobject("$^*$ Տե՛ս «Նշանակումների մասին» \\\\ բաժինը նկարագրության մեջ")
         disclaimer.scale(0.7)
         disclaimer.highlight(RED)
         disclaimer.next_to(equation, DOWN)
@@ -335,7 +335,7 @@ class Prerequisites(Scene):
             for edge in LEFT, RIGHT
         ]
         chapter5 = TextMobject("\\centering Մաս $6$ \\\\ Որոշիչ")
-        chapter7 = TextMobject("\\centering Մաս $9$ \\\\ Սկալյար արտադրյալ և երկակիություն")
+        chapter7 = TextMobject("\\centering Մաս $9$ \\\\ Սկալյար արտադրյալ \\\\ և երկակիություն")
 
         self.add(title)
         for chapter, rect in (chapter5, left_rect), (chapter7, right_rect):
@@ -1014,8 +1014,8 @@ class GeometricVolumeWords(Scene):
         words = Group(
             TextMobject("(", "Զուգահեռագծի", "մակերեսը)$\\times$"),
             TextMobject(
-                "($%s$-ի բաղադրիչը, որն ուղղահայաց է"%matrix_to_tex_string(list("xyz")),
-                v_tex, "և", w_tex, "վեկտորներին)"
+                "($%s$-ի՝"%matrix_to_tex_string(list("xyz")),
+                v_tex, "\\unskip-ին և", w_tex, "\\unskip-ին ուղղահայաց բաղադրիչը)"
             )
         )
         words[0].highlight_by_tex("Զուգահեռագծի", BLUE)

@@ -33,7 +33,7 @@ code = "#!/usr/bin/env python2\n# -*- coding: utf-8 -*-\n" + code
 # Two things come from his other files with English inside: "det" (chapter5.py) and the determinant trick (chapter8.py). Copies stand here,
 # after the imports, so the scenes below use them
 trick = (HERE / "determinant_trick_original.py").read_text(encoding="utf-8")
-for old, new in [("\"$^*$ See ``Note on conventions'' in description\"", '"$^*$ Տե՛ս «Նշանակումների մասին» բաժինը նկարագրության մեջ"'), ('"Some number"', '"Ինչ-որ թիվ"')]:
+for old, new in [("\"$^*$ See ``Note on conventions'' in description\"", '"$^*$ Տե՛ս «Նշանակումների մասին» \\\\\\\\ բաժինը նկարագրության մեջ"'), ('"Some number"', '"Ինչ-որ թիվ"')]:
     if trick.count(old) != 1:
         raise SystemExit(f"not found once: {old!r}")
     trick = trick.replace(old, new)
@@ -84,7 +84,7 @@ swap(r'"But we can do \\\\ better than that"', r'"Բայց կարող ենք \\\
 swap('"Prerequisites"', '"Ինչ է պետք նախապես իմանալ"')
 # His numbers were 5 and 7. On the channel, and in our series, the determinant is part 6 and the dot product part 9
 text("\\\\centering Chapter 5 Determinants", r"\\centering Մաս $6$ \\\\ Որոշիչ")
-text("\\\\centering Chapter 7: Dot products and duality", r"\\centering Մաս $9$ \\\\ Սկալյար արտադրյալ և երկակիություն")
+text("\\\\centering Chapter 7: Dot products and duality", r"\\centering Մաս $9$ \\\\ Սկալյար արտադրյալ \\\\ և երկակիություն")
 swap('"Quick", "duality", "review"', '"Արագ հիշենք \\\\\\\\", "երկակիությունը"')
 swap('"Dot product"', '"Սկալյար արտադրյալ"')
 swap('"Transform"', '"Ձևափոխություն"')
@@ -127,8 +127,8 @@ swap('("(Length of ", p_tex, ")",)', '("(", p_tex, "վեկտորի երկարո�
 swap('TextMobject("(Area of", "parallelogram", ")$\\\\times$")', 'TextMobject("(", "Զուգահեռագծի", "մակերեսը)$\\\\times$")')
 swap('words[0].highlight_by_tex("parallelogram", BLUE)', 'words[0].highlight_by_tex("Զուգահեռագծի", BLUE)')
 swap("""                "(Component of $%s$"%matrix_to_tex_string(list("xyz")),
-                "perpendicular to", v_tex, "and", w_tex, ")\"""", """                "($%s$-ի բաղադրիչը, որն ուղղահայաց է"%matrix_to_tex_string(list("xyz")),
-                v_tex, "և", w_tex, "վեկտորներին)\"""")
+                "perpendicular to", v_tex, "and", w_tex, ")\"""", """                "($%s$-ի՝"%matrix_to_tex_string(list("xyz")),
+                v_tex, "\\\\unskip-ին և", w_tex, "\\\\unskip-ին ուղղահայաց բաղադրիչը)\"""")
 swap('TextMobject("Perpendicular to", v_tex, "and", w_tex)', 'TextMobject("Ուղղահայաց է", v_tex, "և", w_tex, "վեկտորներին")')
 swap('TextMobject("Length = (Area of ", "parallelogram", ")")', 'TextMobject("Երկարությունը $=$", "զուգահեռագծի", "մակերեսը")')
 swap('word.highlight_by_tex("parallelogram", BLUE)', 'word.highlight_by_tex("զուգահեռագծի", BLUE)')

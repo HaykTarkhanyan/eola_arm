@@ -4,6 +4,7 @@
 """
 import subprocess, sys, tarfile, tempfile, time
 from pathlib import Path
+if sys.platform == "win32": raise SystemExit("run this in WSL, the colab tool does not work on Windows: wsl -d Ubuntu -e bash -lc 'python3 -u /mnt/c/...'")
 root, chapter, quality = Path(sys.argv[1]).resolve(), sys.argv[2], sys.argv[3]
 sys.path.insert(0, str(root/"skills/3b1b-armenian/scripts/cloud"))
 from render_on_colab import colab, remote, say, start, stop

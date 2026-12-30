@@ -1,0 +1,24 @@
+title = "Armenian animations for all remaining chapters, thumbnails, rough cut of chapter 3"
+date = "2026-12-30"
+time = "20:30"
+session_id = "7e769b3e-619f-4074-968f-f2a49cf2c87d"
+areas = ["chapter_03_*", "chapter_07_*", "chapter_09_* to chapter_16_*", "thumbnails", "editing", "skills/3b1b-armenian"]
+done = [
+  "Chapter 3: hand-made edit from two recordings (edit.py), rough_2.mp4, 12:07 long. Rotation and shear rendered again, the old clips had too big numbers",
+  "Chapter 7: 38 clips in 1080p, checked against Grant's video, review page",
+  "Chapters 9, 10, 11, 13, 14, 16: translated, drafts checked scene by scene, layouts repaired",
+  "Chapter 15: own cloud setup for ManimGL of 2021, draft of 21 scenes fine",
+  "Chapter 12: translated, own cloud setup for manim of March 2019",
+  "Eleven thumbnails (5 to 14, 16) in thumbnails/png, comparison page thumbnails/review.html. 15 has no words",
+  "Bold vector names in Armenian text no longer come out as Armenian letters (patch_manim.py)",
+]
+pending = [
+  "Aik: comments on the review pages and on the rough cuts of chapters 3 and 5; wordings in skills/3b1b-armenian/references/wording.md",
+  "Aik: title of chapter 11, the thumbnail and chapter 9 differ",
+  "1080p of 9, 10, 11, 13, 14, 15, 16 and the draft of 12 were in the queue on Colab when this was written",
+  "Voice recordings for chapter 4 and 6 to 16",
+]
+next = ["Check the 1080p clips and their comparison with the originals, open the review pages", "Chapters 3 and 5 in 1080p after Aik's answers"]
+files = ["chapter_*/scenes/make_hy.py", "chapter_*/chapter.json", "chapter_03_linear_transformations/edit.py", "thumbnails/make_png.py", "skills/3b1b-armenian/scripts/cloud/render_newer_on_colab.py"]
+commits = ["0c442c8", "88c3767", "13b7cae", "4bcffda"]
+notes = "Colab gives one machine at a time: jobs ran one after the other, 9 to 27 minutes each."

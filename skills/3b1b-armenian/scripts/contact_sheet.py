@@ -16,7 +16,7 @@ def strip(movie, target, label):
     if movie.exists():
         seconds = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(movie)],
                                        capture_output=True, text=True, check=True).stdout)
-        inputs = [x for m in MOMENTS for x in ("-ss", f"{seconds * m:.2f}", "-i", str(movie))]
+        inputs = [x for m in MOMENTS for x in ("-ss", f"{max(0, min(seconds * m, seconds - 0.2)):.2f}", "-i", str(movie))]
         chain = "".join(f"[{i}:v]scale=480:270,setsar=1[v{i}];" for i in range(4)) + "[v0][v1][v2][v3]hstack=4," + tag
         command = ["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", chain, "-frames:v", "1", str(target)]
     else:

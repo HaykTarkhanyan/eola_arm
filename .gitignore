@@ -2,6 +2,8 @@
 drive/
 drive_2/
 repos/
+# Voice recordings joined into one black video for YouTube's captions, and those captions
+voice_for_youtube/
 # Can be made again with the skill, or is Grant's own video
 chapter_[0-9][0-9]_*/original/
 chapter_[0-9][0-9]_*/renders/

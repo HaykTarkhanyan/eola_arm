@@ -247,6 +247,7 @@ class VectorKnockedOffSpan(ExampleTranformationScene):
             span_label.get_corner(DOWN+RIGHT) + \
             MED_BUFF*LEFT
         )
+        all_words.shift(0.45*RIGHT)
         for text in all_words:
             text.add_to_back(BackgroundRectangle(text))
 
@@ -538,6 +539,7 @@ class EigenvalueNegativeOneHalf(LinearTransformationScene):
 
         vector = self.add_vector([1, 1])
         words = TextMobject("Սեփական վեկտոր՝ \\\\ $-\\frac{1}{2}$ սեփական արժեքով")
+        words.scale(0.85)
         words.add_background_rectangle()
         words.next_to(vector.get_end(), RIGHT)
         span = Line(
@@ -1252,6 +1254,7 @@ class RevisitExampleTransformation(ExampleTranformationScene):
         lamb.highlight(MAROON_B)
         words = VGroup(seeking_eigenvalue, lamb)
         words.arrange_submobjects()
+        words.scale(0.8)
         words.next_to(self.matrix, DOWN, buff = LARGE_BUFF)
         self.play(Write(words))
         self.dither()
@@ -2186,7 +2189,7 @@ class ChangeToEigenBasis(ExampleTranformationScene):
         cob_matrix.scale_to_fit_height(self.matrix.get_height())
         cob_matrix.next_to(self.matrix)
         brace = Brace(cob_matrix)
-        brace_text = brace.get_text("Հենքի փոփոխության մատրից")
+        brace_text = brace.get_text("Հենքի փոփոխության \\\\ մատրից")
         brace_text.next_to(brace, DOWN, aligned_edge = LEFT)
         brace_text.add_background_rectangle()
 

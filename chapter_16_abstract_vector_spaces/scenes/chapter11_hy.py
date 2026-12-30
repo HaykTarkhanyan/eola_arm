@@ -225,7 +225,7 @@ class HigherDimensionalVectorsNumerically(Scene):
             "$100$-չափանի վեկտոր", 
         ]))
         words.arrange_submobjects(RIGHT, buff = 1.5*LARGE_BUFF)
-        words.scale(0.85)     # three titles in one row
+        words.scale_to_fit_width(2*SPACE_WIDTH - 1)     # three titles in one row
         words.to_edge(UP)
         vectors = VGroup(*map(Matrix, [
             [3, 1, 4, 1],
@@ -902,6 +902,7 @@ class FromVectorsToFunctions(VectorScene):
         words2 = TextMobject("Սկալյարով", "բազմապատկում")
         for words in words1, words2:
             words.add_background_rectangle()
+            words.scale(0.85)
             words.next_to(ORIGIN, RIGHT).to_edge(UP)
         self.add(words1)
 
@@ -1303,7 +1304,7 @@ class FormalDefinitionOfLinear(LinearTransformationScene):
 class CalcStudentsKnowThatDerivIsLinear(TeacherStudentsScene):
     def construct(self):
         words = TextMobject(
-            "Մաթանալիզ անցածներն \\\\ ենթագիտակցորեն գիտեն, \\\\ որ",
+            "\\small Մաթանալիզ անցածներն \\\\ ենթագիտակցորեն գիտեն, \\\\ որ",
             "$\\dfrac{d}{dx}$",
             "գծային է"
         )
@@ -1775,7 +1776,7 @@ class IntroducePolynomialSpace(Scene):
             "4", "x", "+",
             "5", ")"
         )
-        coefs = VGroup(*np.array(poly)[[10, 7, 4, 1]])
+        coefs = VGroup(*[poly[i] for i in (10, 7, 4, 1)])
         VGroup(*poly[1:3]).highlight(MAROON_B)
         VGroup(*poly[4:6]).highlight(Z_COLOR)
         VGroup(*poly[7:9]).highlight(Y_COLOR)
@@ -1809,7 +1810,7 @@ class IntroducePolynomialSpace(Scene):
 
         self.play(*map(Write, [eq1, eq2, brace]))
 
-        result_coefs = VGroup(*np.array(poly_result)[[6, 3, 0]])
+        result_coefs = VGroup(*[poly_result[i] for i in (6, 3, 0)])
         VGroup(*poly_result[0:2]).highlight(MAROON_B)
         VGroup(*poly_result[3:5]).highlight(Z_COLOR)
         VGroup(*poly_result[6:]).highlight(Y_COLOR)
@@ -1951,6 +1952,7 @@ class CompareTermsInLinearAlgebraToFunction(Scene):
             "Սեփական ֆունկցիաներ",
         ]))
         for concepts, vect in (lin_alg_concepts, LEFT), (function_concepts, RIGHT):
+            concepts.scale(0.85)
             concepts.arrange_submobjects(DOWN, buff = 2*MED_BUFF, aligned_edge = LEFT)
             concepts.next_to(h_line, DOWN, buff = LARGE_BUFF)
             concepts.shift(vect*SPACE_WIDTH/2)
@@ -2165,7 +2167,7 @@ class MathematicianSpeakingToAll(Scene):
 
 class ListAxioms(Scene):
     def construct(self):
-        title = TextMobject("\\mbox{Վեկտորների գումարման և սկալյարով բազմապատկման կանոնները}").scale(0.85)
+        title = TextMobject("\\mbox{Վեկտորների գումարման և սկալյարով բազմապատկման կանոնները}").scale_to_fit_width(2*SPACE_WIDTH - 1)
         title.to_edge(UP)
         h_line = Line(LEFT, RIGHT).scale(SPACE_WIDTH)
         h_line.next_to(title, DOWN)

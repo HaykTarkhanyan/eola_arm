@@ -220,5 +220,11 @@ class EigenbasisPuzzle(Scene):
         self.dither(3)
 '''
 
+# Room for the longer words, seen in the draft of 2026-12-30
+swap('brace.get_text("Հենքի փոփոխության մատրից")', 'brace.get_text("Հենքի փոփոխության \\\\\\\\ մատրից")')
+swap('        words = TextMobject("Սեփական վեկտոր՝ \\\\\\\\ $-\\\\frac{1}{2}$ սեփական արժեքով")\n', '        words = TextMobject("Սեփական վեկտոր՝ \\\\\\\\ $-\\\\frac{1}{2}$ սեփական արժեքով")\n        words.scale(0.85)\n')
+swap("        words = VGroup(seeking_eigenvalue, lamb)\n        words.arrange_submobjects()\n", "        words = VGroup(seeking_eigenvalue, lamb)\n        words.arrange_submobjects()\n        words.scale(0.8)\n")
+swap("        for text in all_words:\n", "        all_words.shift(0.45*RIGHT)\n        for text in all_words:\n")
+
 (HERE / "chapter10_hy.py").write_text(code.rstrip() + "\n", encoding="utf-8", newline="\n")
 print("wrote chapter10_hy.py")

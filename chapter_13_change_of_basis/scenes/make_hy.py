@@ -49,7 +49,7 @@ swap('highlight_by_tex("scalars", YELLOW)', 'highlight_by_tex("սկալյարն�
 swap('"Implicit assumptions"', '"Լռելյայն ենթադրություններ"')
 swap('"-First coordinate"', '"-Առաջին կոորդինատ"')
 swap('"-Second coordinate"', '"-Երկրորդ կոորդինատ"')
-swap('"-Unit of distance"', '"-Հեռավորության միավոր"')
+swap('"-Unit of distance"', '"-Երկարության միավոր"')
 swap("""\"``Coordinate system''\"""", '"«Կոորդինատային համակարգ»"')
 swap("""\"``Basis vectors''\"""", '"«Հենքային վեկտորներ»"')
 text(r"\\centering What if we used different basis vectors", r"\\centering Իսկ ի՞նչ, եթե ընտրեինք \\\\ այլ հենքային վեկտորներ")
@@ -67,7 +67,7 @@ swap('"Origin"', '"Սկզբնակետ"')
 
 # Translating vectors
 swap(r'"\\centering How do you translate \\\\ between coordinate systems?"',
-     r'"\\centering Ինչպե՞ս թարգմանել \\\\ մի կոորդինատային \\\\ համակարգից մյուսը"')
+     r'"\\small \\centering Ինչպե՞ս թարգմանել \\\\ մի կոորդինատային \\\\ համակարգից մյուսը"')
 text("You've all watched chapter 3, right?", r"Երրորդ մասը \\\\ բոլորդ նայել եք, չէ՞")
 # Two lines: one line would run into Jennifer's bubble
 swap('"How", "we", "think of"', r'"\\centering Ինչպես ենք", "մենք \\\\", "պատկերացնում"')
@@ -137,6 +137,12 @@ swap("V_COLOR = YELLOW\n", 'V_COLOR = YELLOW\nLABEL, B1_COORDS, B2_COORDS = "lab
 swap('hasattr(basis, "label")', "hasattr(basis, LABEL)")
 swap('CONFIG["b1_coords"]', "CONFIG[B1_COORDS]")
 swap('CONFIG["b2_coords"]', "CONFIG[B2_COORDS]")
+
+# Room for the longer words, seen in the draft of 2026-12-30
+swap("            words.next_to(rect, UP, buff =  MED_BUFF)", "            words.scale(0.85)\n            words.next_to(rect, UP, buff =  MED_BUFF)")
+swap('        our_text = our_vector_brace.get_text(', '        matrix_text.scale(0.75)\n        matrix_brace.put_at_tip(matrix_text)\n        our_text = our_vector_brace.get_text(')
+swap("                pi.bubble.shift(MED_BUFF*RIGHT)\n            else:", "                pi.coords.scale(0.8)\n                pi.bubble.shift(MED_BUFF*RIGHT)\n            else:")
+swap('        words.highlight_by_tex("սկալյարներ", YELLOW)', '        words.highlight_by_tex("սկալյարներ", YELLOW)\n        words.scale(0.85)')
 
 (HERE / "chapter9_hy.py").write_text(code.rstrip() + "\n", encoding="utf-8", newline="\n")
 print("wrote chapter9_hy.py")

@@ -319,5 +319,16 @@ class DerivativesOfBasisFunctions(Scene):
             self.dither()
 '''
 
+# Newer numpy does not see a group of letters as a list
+swap("VGroup(*np.array(poly)[[10, 7, 4, 1]])", "VGroup(*[poly[i] for i in (10, 7, 4, 1)])")
+swap("VGroup(*np.array(poly_result)[[6, 3, 0]])", "VGroup(*[poly_result[i] for i in (6, 3, 0)])")
+
+# Room for the longer words, seen in the draft of 2026-12-30
+swap("            words.next_to(ORIGIN, RIGHT).to_edge(UP)\n        self.add(words1)", "            words.scale(0.85)\n            words.next_to(ORIGIN, RIGHT).to_edge(UP)\n        self.add(words1)")
+swap("            concepts.arrange_submobjects(DOWN, buff = 2*MED_BUFF, aligned_edge = LEFT)", "            concepts.scale(0.85)\n            concepts.arrange_submobjects(DOWN, buff = 2*MED_BUFF, aligned_edge = LEFT)")
+swap("        words.scale(0.85)     # three titles in one row", "        words.scale_to_fit_width(2*SPACE_WIDTH - 1)     # three titles in one row")
+swap("սկալյարով բազմապատկման կանոնները}\").scale(0.85)", "սկալյարով բազմապատկման կանոնները}\").scale_to_fit_width(2*SPACE_WIDTH - 1)")
+swap('"Մաթանալիզ անցածներն', '"\\\\small Մաթանալիզ անցածներն')
+
 (HERE / "chapter11_hy.py").write_text(code.rstrip() + "\n", encoding="utf-8", newline="\n")
 print("wrote chapter11_hy.py")

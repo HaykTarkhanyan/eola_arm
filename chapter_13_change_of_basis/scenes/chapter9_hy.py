@@ -195,6 +195,7 @@ class RemindOfCoordinates(LinearCombinationScene):
         everything = VGroup(*self.get_mobjects())
         words = TextMobject("Կոորդինատները դիտարկենք \\\\ որպես", "սկալյարներ")
         words.highlight_by_tex("սկալյարներ", YELLOW)
+        words.scale(0.85)
         words.to_edge(UP)
 
         x, y = self.vector_coords  
@@ -247,7 +248,7 @@ class RemindOfCoordinates(LinearCombinationScene):
         ass2 = VGroup(ass2, self.j_hat.copy())
         ass2.arrange_submobjects(buff = MED_BUFF)
 
-        ass3 = TextMobject("-Հեռավորության միավոր")
+        ass3 = TextMobject("-Երկարության միավոր")
 
         group = VGroup(title, ass1, ass2, ass3)
         group.arrange_submobjects(DOWN, aligned_edge = LEFT, buff = MED_BUFF)
@@ -650,6 +651,7 @@ class SpeakingDifferentLanguages(JenniferScene):
         for pi in jenny, you:
             pi.bubble = pi.get_bubble("speech", width = 4.5, height = 3.5)
             if pi is you:
+                pi.coords.scale(0.8)
                 pi.bubble.shift(MED_BUFF*RIGHT)
             else:
                 pi.coords.scale(0.8)
@@ -801,7 +803,7 @@ class ShowOriginOfGrid(JenniferScene):
 class AskAboutTranslation(TeacherStudentsScene):
     def construct(self):
         self.student_says(
-            "\\centering Ինչպե՞ս թարգմանել \\\\ մի կոորդինատային \\\\ համակարգից մյուսը",
+            "\\small \\centering Ինչպե՞ս թարգմանել \\\\ մի կոորդինատային \\\\ համակարգից մյուսը",
             pi_creature_target_mode = "raise_right_hand"
         )
         self.random_blink(3)
@@ -1276,6 +1278,8 @@ class WorkOutInverseComputation(Scene):
         our_vector_brace = Brace(our_vector)
         her_vector_brace = Brace(her_vector, UP)
         matrix_text = matrix_brace.get_text("\\centering Հենքի փոփոխության \\\\ մատրիցի հակադարձը")
+        matrix_text.scale(0.75)
+        matrix_brace.put_at_tip(matrix_text)
         our_text = our_vector_brace.get_text("\\centering Գրված է \\\\ մեր լեզվով")
         our_text.highlight(our_vector.get_color())
         her_text = her_vector_brace.get_text("\\centering Նույն վեկտորը \\\\ նրա լեզվով")
@@ -1413,6 +1417,7 @@ class Prerequisites(Scene):
             rect.scale_to_fit_height(3.5)
             rect.next_to(ORIGIN, direction, buff = MED_BUFF)
             rect.highlight(BLUE)
+            words.scale(0.85)
             words.next_to(rect, UP, buff =  MED_BUFF)
             self.play(
                 Write(words),

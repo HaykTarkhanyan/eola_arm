@@ -26,6 +26,7 @@ The thumbnails for 5 to 14 and 16 are in `thumbnails/`. The one for 15 has no wo
 ## Spoken scripts
 
 `scripts/chapter_NN.txt` holds the Armenian voice-over text of 7, 8, 9 and 11 to 16, sentence by sentence with the row numbers of the team's sheet.
+4, 6 and 10 are the team's own translations and are not in this repo.
 `check_scripts.py` checks that nothing is missing, the style and the reading time against Grant's video. Drafts, not approved yet.
 
 ## Making the clips for another video

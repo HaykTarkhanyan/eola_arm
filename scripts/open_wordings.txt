@@ -9,6 +9,6 @@ W9 | 16 | «ուղիղ համարժեքներ ունեն» | «ուղիղ նմա
 W10 | 8 | «Երկու սյունը ցույց է տալիս» | «Երկու սյուները ցույց են տալիս» | Both are correct
 W11 | 9, 11 | «բազմաչափ տարածություն» | «մի քանի չափ ունեցող տարածություն» | "Multiple dimensions"; the glossary has no word for it
 W12 | 15 | «Գրանտի ընկեր Թիմը» | «մեր ընկեր Թիմը» | Grant says "my friend Tim". The narrator is «մենք», so I named Grant
-W13 | 9 | on screen: «իմ հին տեսանյութը» | «Գրանտի հին տեսանյութը» | The only narrator text on screen that still says «իմ». Its clip is already in 1080p, one scene to render again
+W13 | 9, 6 | on screen: «իմ հին տեսանյութը» | «Գրանտի հին տեսանյութը» | Narrator text that still says «իմ». Its clip is already in 1080p, one scene to render again. The same in chapter 6: «Մինչև հիմա ասածս այնքան էլ ճիշտ չէ...» -> «...ասել ենք...»
 W14 | 8, 9, 11 | «թվային ուղիղ» | «թվային առանցք» | Published chapter 1 says the second one, once. The animations of 8, 9 and 11 show the first
 W15 | 11 | «կողմնորոշում» | «ուղղվածություն» | Orientation. The glossary and our chapter 6 animation have the first, the team's sheet of chapter 6 the second

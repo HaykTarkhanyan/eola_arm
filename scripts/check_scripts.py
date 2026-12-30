@@ -14,8 +14,15 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 LINT = Path.home() / ".claude/skills/armenian-style-guide/scripts/lint_armenian.py"
 LEFTOVER = {"14": 217, "15": 154}       # from this row on the sheet repeats another chapter
-ENGLISH = {"07": 3, "08": 3}            # column with the English text, 2 in the others
+ENGLISH = {"04": 3, "06": 3, "07": 3, "08": 3}      # column with the English text, 2 in the others
 SPEED = 14.5                            # letters a second, spaces included: the recording of chapter 3
+
+
+def seconds(cell):
+    """12.5, or the text "0 : 12" in chapter 4"""
+    out = 0.0
+    for part in str(cell or 0).split(":"): out = out * 60 + float(part)
+    return out
 
 
 def rows(number):
@@ -29,8 +36,8 @@ def rows(number):
     for i, r in enumerate(sheet.iter_rows(values_only=True), 1):
         if i == 1 or not r[e] or i >= LEFTOVER.get(number, 10**6):
             continue
-        team = next((str(c) for c in ((r[7], r[4]) if number == "07" else (r[e + 1],)) if c and str(c).strip(" -")), "")
-        found[i] = (float(r[0] or 0), float(r[1] or 0), " ".join(str(r[e]).split()), " ".join(team.split()))
+        team = next((str(c) for c in ((r[7], r[4]) if number == "07" else (r[5], r[4]) if number == "04" else (r[e + 1],)) if c and str(c).strip(" -")), "")
+        found[i] = (seconds(r[0]), seconds(r[1]), " ".join(str(r[e]).split()), " ".join(team.split()))
     return found
 
 

@@ -53,11 +53,10 @@ Changed after the draft, so not seen as a picture yet:
 
 ## 4. What needs people
 
-- **Voice recordings** for 4 and 6 to 16. The scripts in `scripts/` are complete. Aik should read a chapter before it is recorded.
-  **4, 6 and 10 are translated in the team's sheet but need an editing pass first:** terms and form of address differ from the finished videos.
-  List: `scripts/team_scripts_notes.md` (only on Aik's PC). The sung formula in 15 (row 60) stays Grant's.
+- **Voice recordings** for 4 and 6 to 16. Every one has a complete script in `scripts/`. Aik should read a chapter before it is recorded.
+  4, 6 and 10 are the team's own translations, edited to match the finished videos. They hold the team's text, so `scripts/chapter_04.txt`, `_06` and `_10` are only on Aik's PC. The sung formula in 15 (row 60) stays Grant's.
 - When a recording is there: `editing/README.md`, model `chapter_03_linear_transformations/edit.py` (two recordings) or chapter 5's (one).
-- The clips of chapter 4 are the team's older ones and have not been checked.
+- The clips of chapter 4 are the team's older ones. Their words match the script (15 of 20 looked at, 31 December); the pictures were not compared with Grant's.
 
 ## Only on Aik's PC, not in this public repo
 

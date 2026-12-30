@@ -19,3 +19,6 @@ thumbnails/review.html
 thumbnails/*.comments.json
 *.stackdump
 logs/
+scripts/review.html
+scripts/*.comments.json
+scripts/paste/

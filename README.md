@@ -23,6 +23,11 @@ Everything else comes from the original videos.
 
 The thumbnails for 5 to 14 and 16 are in `thumbnails/`. The one for 15 has no words, so Grant's own fits.
 
+## Spoken scripts
+
+`scripts/chapter_NN.txt` holds the Armenian voice-over text of 7, 8, 9 and 11 to 16, sentence by sentence with the row numbers of the team's sheet.
+`check_scripts.py` checks that nothing is missing, the style and the reading time against Grant's video. Drafts, not approved yet.
+
 ## Making the clips for another video
 
 `skills/3b1b-armenian/` holds the whole method: scripts, the Armenian LaTeX setup, all Pi creature poses, and notes on every problem met so far.

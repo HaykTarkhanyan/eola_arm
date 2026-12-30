@@ -36,20 +36,24 @@ Changed after the draft, so not seen as a picture yet:
 - **Chapter 3**, `chapter_03_linear_transformations/rough_2.mp4`: the voice changes between two recordings at 2:32, 2:41 and 2:51; is the still grid at about 3:08-3:14 too long?
   Q4: leave out the extra sentence at the end here too?
 - **Title of chapter 11:** the thumbnail says «Վեկտորական արտադրյալը որպես ձևափոխություն», chapters 9 and 10 announce «...գծային ձևափոխությունների տեսանկյունից».
-- **Q6:** should Claude draft the missing Armenian scripts (the rest of 7, 8, 9, 11, 12 and all of 13 to 16)?
-- **Comments on the review pages:** `thumbnails/review.html`, `chapter_06_...`, `chapter_07_...`, `chapter_08_.../review.html`, later the others. They are saved next to the page as `*.comments.json`.
+- **Spoken scripts of 7, 8, 9, 11 to 16:** written by Claude and compared with the English by two reviewers (31 December), not read by a native speaker yet.
+  Page for comments: `python -X utf8 scripts/make_page.py`, then open `scripts/review.html`. Open wordings: `scripts/open_wordings.txt` (W1 to W11).
+- **Comments on the review pages:** `thumbnails/review.html`, `chapter_06_...`, `chapter_07_...`, `chapter_08_...`, `chapter_09_.../review.html`, later the others. They are saved next to the page as `*.comments.json`.
   All open wordings: `skills/3b1b-armenian/references/wording.md`.
 - **Chapter 2** has been finished since October 2025 and is not published.
 
 ## 3. After the answers
 
+- **Scripts:** change `scripts/chapter_NN.txt`, run `python -X utf8 scripts/check_scripts.py`, then `make_page.py`. It also writes `scripts/paste/CN.txt`:
+  one line per row of the team's sheet, to paste into the Armenian column from row 2 on. The team's sheet itself has not been changed.
 - **Chapter 5 in 1080p:** its scenes with `render_on_colab.py ... hy full`, then in WSL `python3 -u editing/build_on_colab.py . chapter_05_three_dimensional full` → `video_1080p.mp4`.
 - **Chapter 3 in 1080p:** the same build command with `chapter_03_linear_transformations`, after the queue has made the new `NextVideo`.
 - A changed wording: one line in the chapter's `scenes/make_hy.py`, then render that scene again (scene names can be given to both cloud scripts).
 
 ## 4. What needs people
 
-- **Voice recordings** for 4 and 6 to 16. Scripts that are completely translated: 4, 6, 10. Partly: 7, 8, 9, 11, 12. Not at all: 13 to 16.
+- **Voice recordings** for 4 and 6 to 16. Every chapter has a complete script now: 4, 6 and 10 the team's own (in the sheet),
+  the others in `scripts/`. Aik should read a chapter before it is recorded. The sung formula in 15 (row 60) stays Grant's.
 - When a recording is there: `editing/README.md`, model `chapter_03_linear_transformations/edit.py` (two recordings) or chapter 5's (one).
 - The clips of chapter 4 are the team's older ones and have not been checked.
 

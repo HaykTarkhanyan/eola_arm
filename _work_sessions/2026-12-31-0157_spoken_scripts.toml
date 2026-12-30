@@ -1,0 +1,17 @@
+title = "Spoken scripts for chapters 7, 8, 9 and 11 to 16"
+date = "2026-12-31"
+time = "00:50"
+session_id = "7e769b3e-619f-4074-968f-f2a49cf2c87d"
+areas = ["scripts", "chapter_09_dot_products/clips"]
+done = [
+  "Complete Armenian scripts for nine chapters, whole sentences for speaking, not subtitle by subtitle",
+  "Two independent reviews against the English (about 50 points). Wrong meanings, misleading sentences, grammar and overlong sentences corrected",
+  "check_scripts.py: all rows covered, 0 style errors, estimated speech shorter than Grant's time except chapter 8 (4.4 against 4.3 min)",
+  "make_page.py: page for comments with Grant's and the team's text, and paste files for the team's sheet (only on Aik's PC)",
+  "Chapter 9: 41 clips in 1080p, compared with the original",
+]
+pending = ["Aik: read the scripts, W1 to W11 in scripts/open_wordings.txt", "Rendering stays paused, see NEXT_STEPS.md"]
+next = ["Apply Aik's comments", "Paste the scripts into the team's sheet", "Record 4, 6 and 10"]
+files = ["scripts/chapter_*.txt", "scripts/check_scripts.py", "scripts/make_page.py", "scripts/open_wordings.txt", "NEXT_STEPS.md", "README.md"]
+commits = ["fdaf7e1"]
+notes = "Reading time is an estimate (14.5 letters a second). A reviewer's smoother wording can turn the meaning round (chapter 9, rows 217-218): read replacements in context."

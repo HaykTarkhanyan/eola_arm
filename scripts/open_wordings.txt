@@ -1,0 +1,11 @@
+W1 | 11 | «Առջևում գծային հանրահաշվի շատ կարևոր գաղափար է՝ հենքի փոփոխությունը» | end card: «Հաջորդ տեսանյութը. «Հենքի փոփոխություն»» | In the playlist Cramer's rule (12) comes between 11 and 13. The voice no longer says "next video", the picture still does. Leave the card, or change it to number 12?
+W2 | 15 | «քառակուսի արմատ 5» | «քառակուսի արմատ 5-ից» | How do you read √5 aloud?
+W3 | 11 | «մաթեմատիկայի վայրի բնության մեջ» | «մաթեմատիկայում» | Grant's joke "out in the mathematical wild", word for word
+W4 | 14 | «դուրս է գալիս իր գծային թաղանթից» | «լքում է իր գծային թաղանթը» | The screen says the second one
+W5 | 14 | «պտտում եք մի բռնակ» | «պտտում եք մի կարգավորիչ» | The knob that changes λ
+W6 | 14 | «ամենաքիչն են ինտուիտիվ» | «հատկապես դժվար է պատկերացնել» | First sentence of the video
+W7 | 16 | «պի արարածներ» | | Grant's Pi creatures, spoken
+W8 | 16 | «կոորդինատին նպաստում է միայն մեկ անդամ» | «կոորդինատի մեջ մտնում է միայն մեկ անդամ» | Matrix of the derivative, "contributes to"
+W9 | 16 | «ուղիղ համարժեքներ ունեն» | «ուղիղ նմանակներ ունեն» | "Direct analogs" in the world of functions
+W10 | 8 | «Երկու սյունը ցույց է տալիս» | «Երկու սյուները ցույց են տալիս» | Both are correct
+W11 | 9, 11 | «բազմաչափ տարածություն» | «մի քանի չափ ունեցող տարածություն» | "Multiple dimensions"; the glossary has no word for it

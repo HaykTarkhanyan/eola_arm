@@ -1,10 +1,11 @@
-"""Contact sheets of a render folder: one row per scene, 4 moments each, 8 scenes per picture. ~2 s per scene.
+"""Contact sheets of a render folder: one row per scene, 4 moments each, 8 scenes per picture. ~1 s per scene.
 
 python -I -X utf8 contact_sheet.py <renders/hy_low> [--english <renders/en_low>]      with --english: English row above each Armenian row
 """
 import argparse
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 MOMENTS = (0.3, 0.5, 0.72, 0.97)
@@ -39,7 +40,8 @@ def main():
         if args.english:
             jobs.append((args.english / movie.name, out / f"row_{movie.stem}_en.png", f"{movie.stem} EN"))
         jobs.append((movie, out / f"row_{movie.stem}.png", movie.stem))
-    rows = [strip(*job) for job in jobs]   # one after the other, this runs on the laptop
+    with ThreadPoolExecutor(3) as pool:   # not more than three at once, this runs on the laptop
+        rows = list(pool.map(lambda job: strip(*job), jobs))
     for old in out.glob("sheet_*.png"):
         old.unlink()
     for start in range(0, len(rows), 8):

@@ -1,0 +1,651 @@
+{
+ "number": 13,
+ "title": "change of basis",
+ "youtube": "https://www.youtube.com/watch?v=P2LTAUO1TdA",
+ "published": "2016-09-11",
+ "source": "chapter9",
+ "commit": "c2301e282cb43d2a1e1977a6032b6896c6a549e0",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "",
+   "scene": "Jennifer",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "You",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 4.5,
+   "to": 14,
+   "still": 11,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Mathematics is the art of giving the same name to different things.\"",
+     "«Մաթեմատիկան տարբեր բաներին նույն անունը տալու արվեստն է»։"
+    ],
+    [
+     "-Henri Poincaré.",
+     "-Անրի Պուանկարե"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "LinearCombinationScene",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "RemindOfCoordinates",
+   "code": true,
+   "from": 13.5,
+   "to": 77.5,
+   "still": 70,
+   "panel": "full",
+   "texts": [
+    [
+     "Think of coordinates as scalars",
+     "Կոորդինատները դիտարկենք որպես սկալյարներ"
+    ],
+    [
+     "Implicit assumptions",
+     "Լռելյայն ենթադրություններ"
+    ],
+    [
+     "-First coordinate",
+     "-Առաջին կոորդինատ"
+    ],
+    [
+     "-Second coordinate",
+     "-Երկրորդ կոորդինատ"
+    ],
+    [
+     "-Unit of distance",
+     "-Հեռավորության միավոր"
+    ]
+   ],
+   "note": "\"Think of coordinates as scalars\" is at 0:31-0:37"
+  },
+  {
+   "n": "03",
+   "scene": "NameCoordinateSystem",
+   "code": true,
+   "from": 77.5,
+   "to": 91,
+   "still": 89,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Coordinate system\"",
+     "«Կոորդինատային համակարգ»"
+    ],
+    [
+     "\"Basis vectors\"",
+     "«Հենքային վեկտորներ»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "04",
+   "scene": "WhatAboutOtherBasis",
+   "code": true,
+   "from": 90.5,
+   "to": 96.5,
+   "still": 94,
+   "panel": "full",
+   "texts": [
+    [
+     "What if we used different basis vectors",
+     "Իսկ ի՞նչ, եթե ընտրեինք այլ հենքային վեկտորներ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "JenniferScene",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "05",
+   "scene": "IntroduceJennifer",
+   "code": true,
+   "from": 96,
+   "to": 192.5,
+   "still": 108,
+   "panel": "full",
+   "texts": [
+    [
+     "Jennifer",
+     "Ջենիֆեր"
+    ],
+    [
+     "Alternate basis vectors",
+     "Այլ հենքային վեկտորներ"
+    ]
+   ],
+   "note": "\"Jennifer\" is at 1:37-1:39, the second text until 1:51. Parts without text are shown again at 7:19 and, small, at 8:12"
+  },
+  {
+   "n": "06",
+   "scene": "SpeakingDifferentLanguages",
+   "code": true,
+   "from": 192,
+   "to": 204,
+   "still": 202,
+   "panel": "full",
+   "texts": [
+    [
+     "Different languages",
+     "Տարբեր լեզուներ"
+    ],
+    [
+     "Looks to be",
+     "Կարծես՝"
+    ],
+    [
+     "Non, c'est",
+     "Non, c'est"
+    ]
+   ],
+   "note": "Jennifer answers in French, also in the Armenian version"
+  },
+  {
+   "n": "",
+   "scene": "ShowGrid",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "07",
+   "scene": "GridIsAConstruct",
+   "code": true,
+   "from": 210,
+   "to": 217.5,
+   "still": 214,
+   "panel": "full",
+   "texts": [
+    [
+     "The grid is just a construct",
+     "Ցանցն ընդամենը պայմանականություն է"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "08",
+   "scene": "SpaceHasNoGrid",
+   "code": true,
+   "from": 216.5,
+   "to": 223,
+   "still": 221.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Space has no grid",
+     "Տարածությունը ցանց չունի"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "09",
+   "scene": "JennysGrid",
+   "code": true,
+   "from": 222,
+   "to": 233.5,
+   "still": 226,
+   "panel": "full",
+   "texts": [
+    [
+     "This grid is also just a construct",
+     "Այս ցանցն էլ է պայմանականություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "10",
+   "scene": "ShowOriginOfGrid",
+   "code": true,
+   "from": 232.5,
+   "to": 252,
+   "still": 242,
+   "panel": "full",
+   "texts": [
+    [
+     "Origin",
+     "Սկզբնակետ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "11",
+   "scene": "AskAboutTranslation",
+   "code": true,
+   "from": 251,
+   "to": 259,
+   "still": 257,
+   "panel": "full",
+   "texts": [
+    [
+     "How do you translate between coordinate systems?",
+     "Ինչպե՞ս թարգմանել մի կոորդինատային համակարգից մյուսը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "TranslateFromJenny",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "12",
+   "scene": "WatchChapter3",
+   "code": true,
+   "from": 324.5,
+   "to": 337,
+   "still": 332,
+   "panel": "full",
+   "texts": [
+    [
+     "You've all watched chapter 3, right?",
+     "Երրորդ մասը բոլորդ նայել եք, չէ՞"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "TalkThroughChangeOfBasisMatrix",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "13",
+   "scene": "ChangeOfBasisExample",
+   "code": true,
+   "from": 359,
+   "to": 408,
+   "still": 385,
+   "panel": "full",
+   "texts": [
+    [
+     "How we think of",
+     "Ինչպես ենք մենք պատկերացնում"
+    ],
+    [
+     "How Jennifer thinks of",
+     "Ինչպես է Ջենիֆերը պատկերացնում"
+    ]
+   ],
+   "note": "Parts are shown again at 7:03-7:15"
+  },
+  {
+   "n": "14",
+   "scene": "FeelsBackwards",
+   "code": true,
+   "from": 407.5,
+   "to": 464,
+   "still": 461,
+   "panel": "full",
+   "texts": [
+    [
+     "Jennifer's grid",
+     "Ջենիֆերի ցանցը"
+    ],
+    [
+     "Our grid",
+     "Մեր ցանցը"
+    ],
+    [
+     "Jennifer's language",
+     "Ջենիֆերի լեզուն"
+    ],
+    [
+     "Our language",
+     "Մեր լեզուն"
+    ],
+    [
+     "Inverse",
+     "Հակադարձ"
+    ]
+   ],
+   "note": "Two parts in the video: until \"Our language\" at 6:48-7:02, from the beginning to the end with \"Inverse\" at 7:32-7:44"
+  },
+  {
+   "n": "15",
+   "scene": "AskAboutOtherWayAround",
+   "code": true,
+   "from": 435,
+   "to": 441,
+   "still": 438,
+   "panel": "full",
+   "texts": [
+    [
+     "What about the other way around?",
+     "Իսկ հակառակ ուղղությա՞մբ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "16",
+   "scene": "RecallInverse",
+   "code": true,
+   "from": 463,
+   "to": 492,
+   "still": 482,
+   "panel": "full",
+   "texts": [
+    [
+     "Inverse",
+     "Հակադարձ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "17",
+   "scene": "WorkOutInverseComputation",
+   "code": true,
+   "from": 491,
+   "to": 508,
+   "still": 505,
+   "panel": "full",
+   "texts": [
+    [
+     "Inverse change of basis matrix",
+     "Հենքի փոփոխության մատրիցի հակադարձը"
+    ],
+    [
+     "Written in our language",
+     "Գրված է մեր լեզվով"
+    ],
+    [
+     "Same vector in her language",
+     "Նույն վեկտորը նրա լեզվով"
+    ]
+   ],
+   "note": "At the beginning a small copy of scene 05 stands in the upper left part (edit)"
+  },
+  {
+   "n": "18",
+   "scene": "SoThatsTranslation",
+   "code": true,
+   "from": 507.5,
+   "to": 516,
+   "still": 513,
+   "panel": "full",
+   "texts": [
+    [
+     "So that's translation",
+     "Ահա այսպես ենք թարգմանում"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "19",
+   "scene": "SummarizeTranslationProcess",
+   "code": true,
+   "from": 515,
+   "to": 532,
+   "still": 525,
+   "panel": "full",
+   "texts": [
+    [
+     "Jennifer's basis vectors, written in our coordinates",
+     "Ջենիֆերի հենքային վեկտորները՝ գրված մեր կոորդինատներով"
+    ],
+    [
+     "Vector in her coordinates",
+     "Վեկտորը նրա կոորդինատներով"
+    ],
+    [
+     "Same vector in our coordinates",
+     "Նույն վեկտորը մեր կոորդինատներով"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "20",
+   "scene": "VectorsAreNotTheOnlyOnes",
+   "code": true,
+   "from": 531,
+   "to": 541,
+   "still": 537,
+   "panel": "full",
+   "texts": [
+    [
+     "Vectors aren't the only thing with coordinates",
+     "Միայն վեկտորները չեն, որ ունեն կոորդինատներ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "21",
+   "scene": "Prerequisites",
+   "code": true,
+   "from": 540,
+   "to": 553,
+   "still": 549,
+   "panel": "full",
+   "texts": [
+    [
+     "Prerequisites",
+     "Ինչ է պետք նախապես իմանալ"
+    ],
+    [
+     "Linear transformations",
+     "Գծային ձևափոխություններ"
+    ],
+    [
+     "Matrix multiplication",
+     "Մատրիցների բազմապատկում"
+    ]
+   ],
+   "note": "The frames are filled with footage of chapters 3 and 4 in the edit"
+  },
+  {
+   "n": "22",
+   "scene": "RotationExample",
+   "code": true,
+   "from": 552,
+   "to": 593.5,
+   "still": 589,
+   "panel": "full",
+   "texts": [
+    [
+     "90° rotation",
+     "90°-ով պտույտ"
+    ],
+    [
+     "Follow our choice of basis vectors",
+     "Հետևում ենք մեր ընտրած հենքային վեկտորներին"
+    ],
+    [
+     "Record using our coordinates",
+     "Գրանցում ենք մեր կոորդինատներով"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "JennyWatchesRotation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "23",
+   "scene": "AksAboutTranslatingColumns",
+   "code": true,
+   "from": 600,
+   "to": 620.5,
+   "still": 617,
+   "panel": "full",
+   "texts": [
+    [
+     "Translate columns of",
+     "Թարգմանենք սյունե՞րը"
+    ],
+    [
+     "Those columns still represent our basis, not hers",
+     "Այդ սյուները դեռ մեր հենքն են ներկայացնում, ոչ թե նրանը"
+    ]
+   ],
+   "note": "\"Translate columns of\" is at 10:00-10:07"
+  },
+  {
+   "n": "24",
+   "scene": "HowToTranslateAMatrix",
+   "code": true,
+   "from": 620,
+   "to": 705,
+   "still": 657,
+   "panel": "full",
+   "texts": [
+    [
+     "How to translate a matrix",
+     "Ինչպես թարգմանել մատրիցը"
+    ],
+    [
+     "Vector in Jennifer's language",
+     "Վեկտորը Ջենիֆերի լեզվով"
+    ],
+    [
+     "Change of basis matrix",
+     "Հենքի փոփոխության մատրից"
+    ],
+    [
+     "Same vector in our language",
+     "Նույն վեկտորը մեր լեզվով"
+    ],
+    [
+     "Transformation matrix in our language",
+     "Ձևափոխության մատրիցը մեր լեզվով"
+    ],
+    [
+     "Transformed vector in our language",
+     "Ձևափոխված վեկտորը մեր լեզվով"
+    ],
+    [
+     "Inverse change of basis matrix",
+     "Հենքի փոփոխության մատրիցի հակադարձը"
+    ],
+    [
+     "Transformed vector in her language",
+     "Ձևափոխված վեկտորը նրա լեզվով"
+    ],
+    [
+     "Transformation matrix in her language",
+     "Ձևափոխության մատրիցը նրա լեզվով"
+    ]
+   ],
+   "note": "The small moving grid under the matrices at 11:16-11:35 comes from the scenes JennyWatchesRotation and JennyWatchesRotationWithMatrixAndVector (edit)"
+  },
+  {
+   "n": "",
+   "scene": "JennyWatchesRotationWithMatrixAndVector",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "25",
+   "scene": "MathematicalEmpathy",
+   "code": true,
+   "from": 719,
+   "to": 744,
+   "still": 735,
+   "panel": "full",
+   "texts": [
+    [
+     "An expression like A^-1 M A suggests a mathematical sort of empathy",
+     "Երբ տեսնում եք A^-1 M A, մտածեք մաթեմատիկական ապրումակցման մասին"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "26",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 743,
+   "to": 770,
+   "still": 762,
+   "panel": "full",
+   "texts": [
+    [
+     "Next video: Eigenvectors and eigenvalues",
+     "Հաջորդ տեսանյութը. «Սեփական վեկտորներ և սեփական արժեքներ»"
+    ]
+   ],
+   "note": "The frame shows two scenes of chapter 14 with their texts: VectorKnockedOffSpan and VectorRemainsOnSpan. Put the Armenian clips of chapter 14 there"
+  }
+ ]
+}

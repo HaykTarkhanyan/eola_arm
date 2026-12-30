@@ -1,0 +1,1159 @@
+{
+ "number": 9,
+ "title": "dot products",
+ "youtube": "https://www.youtube.com/watch?v=LyGKycYT2v0",
+ "published": "2016-08-24",
+ "source": "chapter7",
+ "commit": "15731dc9a22b32371de297c84d32a191dfd78667",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 4,
+   "to": 20,
+   "still": 18,
+   "panel": "full",
+   "texts": [
+    [
+     "Calvin:",
+     "Քելվին."
+    ],
+    [
+     "You know, I don't think math is a science, I think it's a religion.",
+     "Գիտե՞ս, իմ կարծիքով մաթեմատիկան ոչ թե գիտություն է, այլ կրոն։"
+    ],
+    [
+     "Hobbes:",
+     "Հոբս."
+    ],
+    [
+     "A religion?",
+     "Կրո՞ն"
+    ],
+    [
+     "Yeah. All these equations are like miracles. You take two numbers and when you add them, they magically become one NEW number! No one can say how it happens. You either believe it or you don't.",
+     "Հա։ Այս բոլոր հավասարումները կարծես հրաշքներ լինեն։ Վերցնում ես երկու թիվ, գումարում ես իրար, և դրանք կախարդանքով դառնում են մեկ ՆՈՐ թիվ։ Ոչ ոք չի կարող ասել, թե ինչպես է դա լինում։ Կա՛մ հավատում ես, կա՛մ՝ ոչ։"
+    ],
+    [
+     "#fd9c2b",
+     "#fd9c2b"
+    ]
+   ],
+   "note": "From the comic strip Calvin and Hobbes"
+  },
+  {
+   "n": "02",
+   "scene": "TraditionalOrdering",
+   "code": true,
+   "from": 20,
+   "to": 27,
+   "still": 25.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Traditional ordering:",
+     "Ավանդական հերթականությունը՝"
+    ],
+    [
+     "Topic 1: Vectors",
+     "Թեմա 1։ Վեկտորներ"
+    ],
+    [
+     "Topic 2: Dot products",
+     "Թեմա 2։ Սկալյար արտադրյալ"
+    ],
+    [
+     "(everything else)",
+     "(մնացած ամեն ինչը)"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "03",
+   "scene": "ThisSeriesOrdering",
+   "code": true,
+   "from": 26.5,
+   "to": 39.5,
+   "still": 35,
+   "panel": "full",
+   "texts": [
+    [
+     "Essence of linear algebra",
+     "Գծային հանրահաշվի հիմունքներ"
+    ],
+    [
+     "Chapter 1: Vectors, what even are they?",
+     "Մաս 1։ Վեկտորներ, ի՞նչ են դրանք"
+    ],
+    [
+     "Chapter 2: Linear combinations, span and bases",
+     "Մաս 2։ Գծային զուգակցություններ, գծային թաղանթ և հենք"
+    ],
+    [
+     "Chapter 3: Matrices as linear transformations",
+     "Մաս 3։ Մատրիցները որպես գծային ձևափոխություն"
+    ],
+    [
+     "Chapter 4: Matrix multiplication as composition",
+     "Մաս 4։ Մատրիցների արտադրյալը որպես համադրություն"
+    ],
+    [
+     "Chapter 5: The determinant",
+     "Մաս 6։ Որոշիչ"
+    ],
+    [
+     "Chapter 6: Inverse matrices, column space and null space",
+     "Մաս 7։ Հակադարձ մատրիցներ, սյուների տարածություն և միջուկ"
+    ],
+    [
+     "Chapter 7: Dot products and duality",
+     "Մաս 9։ Սկալյար արտադրյալ և երկակիություն"
+    ],
+    [
+     "Chapter 8: Cross products via transformations",
+     "Մաս 11։ Վեկտորական արտադրյալը ձևափոխությունների տեսանկյունից"
+    ],
+    [
+     "Chapter 9: Change of basis",
+     "Մաս 13։ Հենքի փոփոխություն"
+    ],
+    [
+     "Chapter 10: Eigenvectors and eigenvalues",
+     "Մաս 14։ Սեփական վեկտորներ և սեփական արժեքներ"
+    ],
+    [
+     "Chapter 11: Abstract vector spaces",
+     "Մաս 16։ Աբստրակտ վեկտորական տարածություններ"
+    ]
+   ],
+   "note": "The numbers are those of the playlist, where this video is part 9. In his picture they run from 1 to 11"
+  },
+  {
+   "n": "04",
+   "scene": "OneMustViewThroughTransformations",
+   "code": true,
+   "from": 39,
+   "to": 51.5,
+   "still": 42,
+   "panel": "full",
+   "texts": [
+    [
+     "Only with transformations can we truly understand",
+     "Միայն ձևափոխությունների միջոցով կարող ենք իսկապես հասկանալ"
+    ],
+    [
+     "First, the standard view...",
+     "Բայց նախ՝ սովորական մոտեցումը..."
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "05",
+   "scene": "ShowNumericalDotProduct",
+   "code": true,
+   "from": 51,
+   "to": 66.5,
+   "still": 65,
+   "panel": "full",
+   "texts": [
+    [
+     "Two vectors of the same dimension",
+     "Նույն չափողականության երկու վեկտոր"
+    ],
+    [
+     "Dot product",
+     "Սկալյար արտադրյալ"
+    ]
+   ],
+   "note": "Shown again at 4:02 in the upper left corner, over the students"
+  },
+  {
+   "n": "06",
+   "scene": "TwoDDotProductExample",
+   "code": true,
+   "from": 66,
+   "to": 75,
+   "still": 73.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Two vectors of the same dimension",
+     "Նույն չափողականության երկու վեկտոր"
+    ],
+    [
+     "Dot product",
+     "Սկալյար արտադրյալ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "07",
+   "scene": "FourDDotProductExample",
+   "code": true,
+   "from": 74.5,
+   "to": 85,
+   "still": 83,
+   "panel": "full",
+   "texts": [
+    [
+     "Two vectors of the same dimension",
+     "Նույն չափողականության երկու վեկտոր"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "08",
+   "scene": "GeometricInterpretation",
+   "code": true,
+   "from": 84.5,
+   "to": 107,
+   "still": 105,
+   "panel": "full",
+   "texts": [
+    [
+     "Length of projected w",
+     "w-ի պրոյեկցիայի երկարությունը"
+    ],
+    [
+     "Length of v",
+     "v-ի երկարությունը"
+    ]
+   ],
+   "note": "Shown again at 2:12, darkened behind \"Imagine you don't know this\" at 7:22, and in chapter 10 at 0:10"
+  },
+  {
+   "n": "09",
+   "scene": "GeometricInterpretationNegative",
+   "code": true,
+   "from": 106.5,
+   "to": 114,
+   "still": 113,
+   "panel": "full",
+   "texts": [
+    [
+     "Length of projected w",
+     "w-ի պրոյեկցիայի երկարությունը"
+    ],
+    [
+     "Length of v",
+     "v-ի երկարությունը"
+    ],
+    [
+     "Should be negative",
+     "Պետք է բացասական լինի"
+    ]
+   ],
+   "note": "His video starts it at about the projection"
+  },
+  {
+   "n": "10",
+   "scene": "ShowQualitativeDotProductValues",
+   "code": true,
+   "from": 113.5,
+   "to": 132,
+   "still": 118.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Similar directions",
+     "Նման ուղղություններ"
+    ],
+    [
+     "Perpendicular",
+     "Ուղղահայաց"
+    ],
+    [
+     "Opposing directions",
+     "Հակառակ ուղղություններ"
+    ]
+   ],
+   "note": "Shown again at 12:47"
+  },
+  {
+   "n": "",
+   "scene": "AskAboutSymmetry",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "\\\\text{Why does }",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "11",
+   "scene": "GeometricInterpretationSwapVectors",
+   "code": true,
+   "from": 140.5,
+   "to": 155.5,
+   "still": 152,
+   "panel": "full",
+   "texts": [
+    [
+     "Length of projected v",
+     "v-ի պրոյեկցիայի երկարությունը"
+    ],
+    [
+     "Length of w",
+     "w-ի երկարությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "12",
+   "scene": "SymmetricVAndW",
+   "code": true,
+   "from": 155,
+   "to": 236.5,
+   "still": 195,
+   "panel": "full",
+   "texts": [
+    [
+     "Line of symmetry",
+     "Համաչափության առանցք"
+    ],
+    [
+     "Symmetry is broken",
+     "Համաչափությունը խախտվեց"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "13",
+   "scene": "LurkingQuestion",
+   "code": true,
+   "from": 235.5,
+   "to": 267,
+   "still": 240,
+   "panel": "full",
+   "texts": [
+    [
+     "Wait, why are the two views connected?",
+     "Սպասեք, իսկ ի՞նչ կապ ունեն այս երկու մոտեցումներն իրար հետ"
+    ],
+    [
+     "The most satisfactory answer comes from duality",
+     "Ամենագոհացուցիչ պատասխանը տալիս է երկակիությունը"
+    ]
+   ],
+   "note": "The student's question is commented out in his file and was put back. Scenes 05 and 08 are shown small in the upper left corner from 4:02"
+  },
+  {
+   "n": "",
+   "scene": "TwoDToOneDScene",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Only a helper for other scenes"
+  },
+  {
+   "n": "14",
+   "scene": "Introduce2Dto1DLinearTransformations",
+   "code": true,
+   "from": 266.5,
+   "to": 273,
+   "still": 272,
+   "panel": "full",
+   "texts": [
+    [
+     "Number line",
+     "Թվային ուղիղ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "15",
+   "scene": "Symbolic2To1DTransform",
+   "code": true,
+   "from": 272.5,
+   "to": 283,
+   "still": 281.5,
+   "panel": "full",
+   "texts": [
+    [
+     "2d input",
+     "երկչափ մուտք"
+    ],
+    [
+     "1d output",
+     "միաչափ ելք"
+    ],
+    [
+     "Linear functions are quite special",
+     "Գծային ֆունկցիաները շատ յուրահատուկ են"
+    ]
+   ],
+   "note": "Shown again at 8:21, without the title"
+  },
+  {
+   "n": "16",
+   "scene": "RecommendChapter3",
+   "code": true,
+   "from": 282.5,
+   "to": 289.5,
+   "still": 285,
+   "panel": "title",
+   "texts": [
+    [
+     "Definitely watch Chapter 3 if you haven't already",
+     "Անպայման դիտեք 3-րդ մասը, եթե դեռ չեք դիտել"
+    ]
+   ],
+   "note": "The frame is filled with footage from chapter 3, which has no words"
+  },
+  {
+   "n": "17",
+   "scene": "OkayToIgnoreFormalProperties",
+   "code": true,
+   "from": 289,
+   "to": 300,
+   "still": 296,
+   "panel": "full",
+   "texts": [
+    [
+     "Formal linearity properties",
+     "Գծայնության ֆորմալ հատկությունները"
+    ],
+    [
+     "We'll ignore these",
+     "Սրանք կանտեսենք"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "FormalVsVisual",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Linearity",
+     ""
+    ],
+    [
+     "Formal definition",
+     ""
+    ],
+    [
+     "Visual intuition",
+     ""
+    ],
+    [
+     "Line of dots evenly spaced dots remains evenly spaced",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "AdditivityProperty",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "AdditivityPropertyPart2",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ScalingProperty",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ScalingPropertyPart2",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Not in his video"
+  },
+  {
+   "n": "18",
+   "scene": "ThisTwoDTo1DTransformWithDots",
+   "code": true,
+   "from": 299.5,
+   "to": 312,
+   "still": 310,
+   "panel": "full",
+   "texts": [
+    [
+     "Line of dots remains evenly spaced",
+     "Հավասարահեռ կետերը մնում են հավասարահեռ"
+    ]
+   ],
+   "note": "The same scene as in chapter 8"
+  },
+  {
+   "n": "19",
+   "scene": "NonLinearFailsDotTest",
+   "code": true,
+   "from": 311.5,
+   "to": 319.5,
+   "still": 318,
+   "panel": "full",
+   "texts": [
+    [
+     "Line of dots do not remain evenly spaced",
+     "Հավասարահեռ կետերը չեն մնում հավասարահեռ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "20",
+   "scene": "AlwaysfollowIHatJHat",
+   "code": true,
+   "from": 319,
+   "to": 327,
+   "still": 324,
+   "panel": "full",
+   "texts": [
+    [
+     "Always follow î and ĵ",
+     "Միշտ հետևեք î և ĵ վեկտորներին"
+    ],
+    [
+     "$\\\\hat{\\\\%smath}$",
+     "$\\\\hat{\\\\%smath}$"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "21",
+   "scene": "ShowMatrix",
+   "code": true,
+   "from": 326.5,
+   "to": 342,
+   "still": 338,
+   "panel": "full",
+   "texts": [
+    [
+     "î lands on 2",
+     "î-ն գնում է 2 կետը"
+    ],
+    [
+     "Transformation matrix:",
+     "Ձևափոխության մատրիցը՝"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "FollowVectorViaCoordinates",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "L(\\\\hat{\\\\%smath})",
+     ""
+    ]
+   ],
+   "note": "Not in his video, only the version with numbers"
+  },
+  {
+   "n": "",
+   "scene": "FollowVectorViaCoordinatesConcrete",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "22",
+   "scene": "TwoDOneDMatrixMultiplication",
+   "code": true,
+   "from": 377.5,
+   "to": 398,
+   "still": 394,
+   "panel": "full",
+   "texts": [
+    [
+     "Transform",
+     "Ձևափոխություն"
+    ],
+    [
+     "Vector",
+     "Վեկտոր"
+    ]
+   ],
+   "note": "First small in the upper left corner (6:18 to 6:26), over the scene before it. The word for the vector is yellow as in his video, maroon in his file"
+  },
+  {
+   "n": "23",
+   "scene": "AssociationBetweenMatricesAndVectors",
+   "code": true,
+   "from": 397.5,
+   "to": 422,
+   "still": 409,
+   "panel": "full",
+   "texts": [
+    [
+     "1 × 2 matrices",
+     "1 × 2 մատրիցներ"
+    ],
+    [
+     "2d vectors",
+     "երկչափ վեկտորներ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "24",
+   "scene": "WhatAboutTheGeometricView",
+   "code": true,
+   "from": 421,
+   "to": 428,
+   "still": 426,
+   "panel": "full",
+   "texts": [
+    [
+     "What does this association mean geometrically?",
+     "Իսկ երկրաչափորեն ի՞նչ է նշանակում այս կապը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SomeKindOfConnection",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "25",
+   "scene": "AnExampleWillClarify",
+   "code": true,
+   "from": 435.5,
+   "to": 442.5,
+   "still": 440,
+   "panel": "full",
+   "texts": [
+    [
+     "An example will clarify...",
+     "Օրինակով ավելի պարզ կլինի..."
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "26",
+   "scene": "ImagineYouDontKnowThis",
+   "code": true,
+   "from": 442,
+   "to": 449,
+   "still": 446,
+   "panel": "inset",
+   "texts": [
+    [
+     "Imagine you don't know this",
+     "Պատկերացրեք, որ սա չգիտեք"
+    ]
+   ],
+   "note": "Lies over scene 08, which is darkened"
+  },
+  {
+   "n": "",
+   "scene": "ProjectOntoUnitVectorNumberline",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ProjectionFunctionSymbol",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "\\\\text{number }",
+     ""
+    ],
+    [
+     "\\\\text{ lands on}",
+     ""
+    ],
+    [
+     "This projection function is",
+     ""
+    ],
+    [
+     "linear",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ProjectLineOfDots",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ProjectSingleVectorOnUHat",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "27",
+   "scene": "AskAboutProjectionMatrix",
+   "code": true,
+   "from": 513.5,
+   "to": 527,
+   "still": 525,
+   "panel": "full",
+   "texts": [
+    [
+     "Projection matrix:",
+     "Պրոյեկցիայի մատրիցը՝"
+    ],
+    [
+     "Where î lands",
+     "î-ն գնում է այստեղ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "28",
+   "scene": "ProjectBasisVectors",
+   "code": true,
+   "from": 526.5,
+   "to": 609,
+   "still": 545,
+   "panel": "full",
+   "texts": [
+    [
+     "Where do î and ĵ land?",
+     "Ո՞ւր են գնում î-ն և ĵ-ն"
+    ],
+    [
+     "Line of symmetry",
+     "Համաչափության առանցք"
+    ],
+    [
+     "$\\\\hat{\\\\%smath}$",
+     "$\\\\hat{\\\\%smath}$"
+    ]
+   ],
+   "note": "Shown again at 11:32"
+  },
+  {
+   "n": "",
+   "scene": "ShowSingleProjection",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "29",
+   "scene": "GeneralTwoDOneDMatrixMultiplication",
+   "code": true,
+   "from": 613.5,
+   "to": 627,
+   "still": 624.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Transform",
+     "Ձևափոխություն"
+    ],
+    [
+     "Vector",
+     "Վեկտոր"
+    ],
+    [
+     "Matrix-vector product",
+     "Մատրիցի և վեկտորի արտադրյալ"
+    ],
+    [
+     "Dot product",
+     "Սկալյար արտադրյալ"
+    ]
+   ],
+   "note": "Shown again at 11:38, from the second part on"
+  },
+  {
+   "n": "",
+   "scene": "UHatIsTransformInDisguise",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "is secretly a",
+     ""
+    ],
+    [
+     "transform",
+     ""
+    ],
+    [
+     "in disguise",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "30",
+   "scene": "AskAboutNonUnitVectors",
+   "code": true,
+   "from": 634,
+   "to": 637.5,
+   "still": 636.5,
+   "panel": "full",
+   "texts": [
+    [
+     "What about non-unit vectors",
+     "Իսկ ոչ միավոր վեկտորնե՞րը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "31",
+   "scene": "ScaleUpUHat",
+   "code": true,
+   "from": 637,
+   "to": 678,
+   "still": 650,
+   "panel": "full",
+   "texts": [
+    [
+     "Associated transformation",
+     "Համապատասխան ձևափոխություն"
+    ],
+    [
+     "Project then scale",
+     "Պրոյեկտել, ապա ձգել"
+    ]
+   ],
+   "note": "Shown again at 12:31"
+  },
+  {
+   "n": "32",
+   "scene": "NoticeWhatHappenedHere",
+   "code": true,
+   "from": 677.5,
+   "to": 684.5,
+   "still": 682,
+   "panel": "full",
+   "texts": [
+    [
+     "Notice what happened here",
+     "Նկատեք, թե ինչ եղավ այստեղ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "AbstractNumericAssociation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Not in his video"
+  },
+  {
+   "n": "33",
+   "scene": "TwoDOneDTransformationSeparateSpace",
+   "code": true,
+   "from": 711,
+   "to": 730,
+   "still": 726,
+   "panel": "full",
+   "texts": [
+    [
+     "Any time you have a 2d-to-1d linear transform...",
+     "Ցանկացած երկչափից միաչափ գծային ձևափոխության..."
+    ],
+    [
+     "...it's associated with some vector",
+     "...համապատասխանում է որոշակի վեկտոր"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "34",
+   "scene": "IsntThisBeautiful",
+   "code": true,
+   "from": 729.5,
+   "to": 736.3,
+   "still": 733,
+   "panel": "full",
+   "texts": [
+    [
+     "Isn't this beautiful",
+     "Մի՞թե սա գեղեցիկ չէ"
+    ],
+    [
+     "It's called duality",
+     "Սա կոչվում է երկակիություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "35",
+   "scene": "RememberGraphDuality",
+   "code": true,
+   "from": 736,
+   "to": 743,
+   "still": 742,
+   "panel": "title",
+   "texts": [
+    [
+     "Some of you may remember an early video I did on graph duality",
+     "Ձեզնից ոմանք գուցե հիշում են գրաֆների երկակիության մասին իմ հին տեսանյութը"
+    ]
+   ],
+   "note": "Over footage of his old video. The small English word Duality in that footage is not ours: cut it off, or cover it"
+  },
+  {
+   "n": "36",
+   "scene": "LooseDualityDescription",
+   "code": true,
+   "from": 742.5,
+   "to": 751,
+   "still": 749.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Duality",
+     "Երկակիություն"
+    ],
+    [
+     "Natural-but-surprising correspondence",
+     "Բնական, բայց անսպասելի համապատասխանություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "DualOfAVector",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Exact copy of ScaleUpUHat (12:31): use that clip"
+  },
+  {
+   "n": "",
+   "scene": "DualOfATransform",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Not in his video, scene SomeKindOfConnection stands there again"
+  },
+  {
+   "n": "",
+   "scene": "UnderstandingProjection",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ShowQualitativeDotProductValuesCopy",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Exact copy of ShowQualitativeDotProductValues (12:47): use that clip"
+  },
+  {
+   "n": "37",
+   "scene": "TranslateToTheWorldOfTransformations",
+   "code": true,
+   "from": 781,
+   "to": 798.5,
+   "still": 796,
+   "panel": "full",
+   "texts": [
+    [
+     "Transform",
+     "Ձևափոխություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "NumericalAssociationSilliness",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "Exact copy of GeneralTwoDOneDMatrixMultiplication (11:38): use that clip"
+  },
+  {
+   "n": "38",
+   "scene": "YouMustKnowPersonality",
+   "code": true,
+   "from": 798,
+   "to": 805.5,
+   "still": 803,
+   "panel": "full",
+   "texts": [
+    [
+     "You should learn a vector's personality",
+     "Պետք է ճանաչել վեկտորի բնավորությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "39",
+   "scene": "WhatTheVectorWantsToBe",
+   "code": true,
+   "from": 805,
+   "to": 823,
+   "still": 820,
+   "panel": "full",
+   "texts": [
+    [
+     "What the vector wants to be",
+     "Այն, ինչ վեկտորն ուզում է լինել"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "40",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 822.5,
+   "to": 851,
+   "still": 840,
+   "panel": "title",
+   "texts": [
+    [
+     "Next video: Cross products in the light of linear transformations",
+     "Հաջորդ տեսանյութը. «Վեկտորական արտադրյալը գծային ձևափոխությունների տեսանկյունից»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "41",
+   "scene": "CrossAndDualWords",
+   "code": true,
+   "from": 824,
+   "to": 851,
+   "still": 835,
+   "panel": "inset",
+   "texts": [
+    [
+     "Vector:",
+     "Վեկտոր՝"
+    ],
+    [
+     "Dual transform:",
+     "Երկակի ձևափոխություն՝"
+    ]
+   ],
+   "note": "Not in his file: from his next chapter, with the letters of this video (v = u × w). Shown inside the frame of the next video, the two lines in separate boxes: the first at 13:46, the second from 13:49"
+  }
+ ]
+}

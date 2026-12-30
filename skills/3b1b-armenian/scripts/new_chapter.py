@@ -120,6 +120,8 @@ def main():
                             f"https://www.youtube.com/watch?v={video}"], check=True)
         subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(folder_o / "picture.mp4"), "-i", str(folder_o / "sound.m4a"),
                         "-map", "0:v", "-map", "1:a", "-c", "copy", str(folder_o / "original.mp4")], check=True)
+        for part in "picture.mp4", "sound.m4a":        # they are in original.mp4 now
+            (folder_o / part).unlink()
 
     print(f"\n{folder}")
     print(f"scenes: {len(scenes)}, with code: {sum(s['code'] for s in scenes)}, with English text: {sum(bool(s['texts']) for s in scenes)}")

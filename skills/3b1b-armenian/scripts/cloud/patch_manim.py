@@ -59,7 +59,9 @@ for path in (MANIM / "eola").glob("*.py"):
 if language == "hy":
     fonts = "\\usepackage[utf8]{inputenc}\n\\usepackage[OT6,T1]{fontenc}\n"
     macros = ("\\newcommand{\\armenian}{\\fontencoding{OT6}\\fontfamily{cmr}\\selectfont}\n\\DeclareTextFontCommand{\\textarmenian}{\\armenian}\n"
-              "\\newcommand{\\english}{\\fontencoding{T1}\\fontfamily{cmr}\\selectfont}\n\\DeclareTextFontCommand{\\textenglish}{\\english}\n\n")
+              "\\newcommand{\\english}{\\fontencoding{T1}\\fontfamily{cmr}\\selectfont}\n\\DeclareTextFontCommand{\\textenglish}{\\english}\n"
+              # a bold vector name in a formula ($\\vec{\\textbf{v}}$) inside an Armenian text would come out as the Armenian letter in the same slot
+              "\\let\\textbfwords\\textbf\n\\renewcommand{\\textbf}[1]{\\ifmmode\\textbfwords{\\english #1}\\else\\textbfwords{#1}\\fi}\n\n")
     for name in ("template.tex", "text_template.tex"):
         replace(name, "\\usepackage[utf8x]{inputenc}\n", fonts)
         replace(name, "\\mode<presentation>", macros + "\\mode<presentation>")

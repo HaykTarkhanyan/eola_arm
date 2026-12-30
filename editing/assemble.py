@@ -43,10 +43,12 @@ def mix(a, b, x):
 
 def voice_track(recording, room, clips, lead, tail, fade=0.025):
     """Returns the sound and {name: (start, end)} in the new video."""
-    x, tone, X = sound(recording, CLEAN), Room(room), int(fade*SR)
+    # one recording, or {number: recording} with clips (name, number, from, to, pause)
+    many = isinstance(recording, dict); sounds = {k: sound(r, CLEAN) for k, r in recording.items()} if many else {0: sound(recording, CLEAN)}
+    tone, X = Room(room), int(fade*SR)
     out, times = tone.take(int(lead*SR)+X), {}
-    for name, a, b, pause in clips:
-        piece = x[int(a*SR):int(b*SR)]; start = len(out)-X
+    for name, *which, a, b, pause in clips:
+        piece = sounds[which[0] if many else 0][int(a*SR):int(b*SR)]; start = len(out)-X
         out = mix(out, piece, X); times[name] = (start/SR, (start+len(piece))/SR)
         if pause > 0: out = mix(out, tone.take(int(pause*SR)+2*X), X); out = out[:start+len(piece)+int(pause*SR)+X]
         elif pause < 0: raise ValueError(f"{name}: a pause can't be negative")
@@ -131,3 +133,23 @@ class Beside:
         return self.now[1]
 
     def close(self): self.read.close()
+
+
+def even(voice, times, level=-18.5, most=2.5):
+    """The voice at the level of the finished chapter 2, single sentences evened out by at most 2.5 dB, loud peaks held down softly."""
+    t = np.arange(len(voice))/SR; talk = np.concatenate([voice[int(a*SR):int(b*SR)] for a, b in times.values()])
+    rms = np.sqrt((talk[:len(talk)//4800*4800].reshape(-1, 4800)**2).mean(1)); voice = voice*(10**(level/20)/np.median(rms[rms > rms.max()/30]))
+    loud = {k: 20*np.log10(np.sqrt((voice[int(a*SR):int(b*SR)]**2).mean())) for k, (a, b) in times.items()}; mid = np.median(list(loud.values()))
+    knots = [(x, float(np.clip(mid-loud[k], -most, most))) for k, (a, b) in times.items() for x in (a, b)]
+    voice = voice*(10**(np.interp(t, *zip(*knots))/20)).astype(np.float32)
+    over = np.abs(voice) > 0.7; voice[over] = np.sign(voice[over])*(0.7+0.25*np.tanh((np.abs(voice[over])-0.7)/0.25))
+    return voice
+
+
+def music_under(path, n, parts, level=-31):
+    """The piece of music at the given stretches of the video: [(from, to, seconds of fade in, seconds of fade out), ...]."""
+    m = sound(path); out = np.zeros(n, np.float32)
+    for a, b, rise, fall in parts:
+        z, k = int(a*SR), min(int((b-a)*SR), len(m), n-int(a*SR)); s = np.arange(k)/SR
+        out[z:z+k] += m[:k]*np.interp(s, [0, rise, k/SR-fall, k/SR], [0, 1, 1, 0]).astype(np.float32)
+    return out*(10**(level/20)/np.sqrt((m[:15*SR]**2).mean()))

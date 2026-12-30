@@ -1,0 +1,982 @@
+{
+ "number": 16,
+ "title": "abstract vector spaces",
+ "youtube": "https://www.youtube.com/watch?v=TgKwz5Ikpc8",
+ "published": "2016-09-24",
+ "source": "chapter11",
+ "commit": "73ff0af63de1cd382e1c8552aa1c97d07e4e8744",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "",
+   "scene": "Student",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Student",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "PhysicsStudent",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "CSStudent",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 4.5,
+   "to": 17,
+   "still": 15.5,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Such axioms, together with other unmotivated definitions, serve mathematicians mainly by making it difficult for the uninitiated to master their subject, thereby elevating its authority.\"",
+     "«Այսպիսի աքսիոմները և մյուս չհիմնավորված սահմանումները մաթեմատիկոսներին հիմնականում ծառայում են նրանով, որ դժվարացնում են անտեղյակների համար առարկայի յուրացումը՝ դրանով իսկ բարձրացնելով դրա հեղինակությունը»։"
+    ],
+    [
+     "-Vladmir Arnold",
+     "-Վլադիմիր Առնոլդ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "RevisitOriginalQuestion",
+   "code": true,
+   "from": 16.5,
+   "to": 24.5,
+   "still": 21,
+   "panel": "full",
+   "texts": [
+    [
+     "Let's revisit an old question",
+     "Վերադառնանք մի հին հարցի"
+    ],
+    [
+     "What are vectors?",
+     "Ի՞նչ են վեկտորները"
+    ]
+   ],
+   "note": "\"What are vectors?\" is at 0:23"
+  },
+  {
+   "n": "03",
+   "scene": "WhatIsA2DVector",
+   "code": true,
+   "from": 24,
+   "to": 48.5,
+   "still": 36,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Two-dimensional vector\"",
+     "«Երկչափ վեկտոր»"
+    ],
+    [
+     "Consider higher dimensions",
+     "Իսկ եթե չափերն ավելի շա՞տ են"
+    ]
+   ],
+   "note": "The second text is at 0:45-0:48"
+  },
+  {
+   "n": "04",
+   "scene": "HigherDimensionalVectorsNumerically",
+   "code": true,
+   "from": 48,
+   "to": 56.5,
+   "still": 54.5,
+   "panel": "full",
+   "texts": [
+    [
+     "4D vector",
+     "Քառաչափ վեկտոր"
+    ],
+    [
+     "5D vector",
+     "Հնգաչափ վեկտոր"
+    ],
+    [
+     "100D vector",
+     "100-չափանի վեկտոր"
+    ],
+    [
+     "4 numbers, 100 numbers",
+     "թիվ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "HyperCube",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "05",
+   "scene": "AskAbout4DPhysicsStudent",
+   "code": true,
+   "from": 56,
+   "to": 68.5,
+   "still": 66,
+   "panel": "full",
+   "texts": [
+    [
+     "1D",
+     "Միաչափ"
+    ],
+    [
+     "2D",
+     "Երկչափ"
+    ],
+    [
+     "3D",
+     "Եռաչափ"
+    ],
+    [
+     "4D",
+     "Քառաչափ"
+    ]
+   ],
+   "note": "One after the other in the speech bubble"
+  },
+  {
+   "n": "06",
+   "scene": "ManyCoordinateSystems",
+   "code": true,
+   "from": 68,
+   "to": 84.5,
+   "still": 74,
+   "panel": "full",
+   "texts": [
+    [
+     "Many possible coordinate systems",
+     "Հնարավոր կոորդինատային համակարգերը շատ են"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "07",
+   "scene": "DeterminantAndEigenvectorDontCare",
+   "code": true,
+   "from": 84,
+   "to": 112,
+   "still": 98,
+   "panel": "full",
+   "texts": [
+    [
+     "Determinant and eigenvectors don't care about the coordinate system",
+     "Որոշիչը և սեփական վեկտորները կախված չեն կոորդինատային համակարգից"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "08",
+   "scene": "WhatIsSpace",
+   "code": true,
+   "from": 111.5,
+   "to": 124.5,
+   "still": 118,
+   "panel": "full",
+   "texts": [
+    [
+     "What exactly do you mean by \"space\"?",
+     "Իսկ կոնկրետ ի՞նչ է նշանակում «տարածություն»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "09",
+   "scene": "OtherVectorishThings",
+   "code": true,
+   "from": 123.5,
+   "to": 137,
+   "still": 130,
+   "panel": "full",
+   "texts": [
+    [
+     "There are other vectorish things...",
+     "Կան նաև ուրիշ վեկտորանման բաներ..."
+    ],
+    [
+     "...like functions",
+     "...օրինակ՝ ֆունկցիաները"
+    ]
+   ],
+   "note": "The second text is at 2:13"
+  },
+  {
+   "n": "",
+   "scene": "FunctionGraphScene",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "color",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "10",
+   "scene": "AddTwoFunctions",
+   "code": true,
+   "from": 136.5,
+   "to": 192.5,
+   "still": 146,
+   "panel": "full",
+   "texts": [
+    [
+     "New function",
+     "Նոր ֆունկցիա"
+    ]
+   ],
+   "note": "At 3:03-3:12 the scene AddVectorsCoordinateByCoordinate stands in the lower right corner (edit, no words in it). Shown again at 13:58-14:02"
+  },
+  {
+   "n": "",
+   "scene": "AddVectorsCoordinateByCoordinate",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ScaleFunction",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ScaleVectorByCoordinates",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "xyz",
+     ""
+    ]
+   ],
+   "note": "Only formulas, stands in the lower right corner at 3:20-3:27 (edit). From the original"
+  },
+  {
+   "n": "",
+   "scene": "ShowSlopes",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "11",
+   "scene": "FromVectorsToFunctions",
+   "code": true,
+   "from": 207.5,
+   "to": 247.5,
+   "still": 222,
+   "panel": "full",
+   "texts": [
+    [
+     "Vector addition",
+     "Վեկտորների գումարում"
+    ],
+    [
+     "Vector scaling",
+     "Սկալյարով բազմապատկում"
+    ],
+    [
+     "Linear transformations",
+     "Գծային ձևափոխություններ"
+    ],
+    [
+     "Null space",
+     "Միջուկ"
+    ],
+    [
+     "Dot products",
+     "Սկալյար արտադրյալներ"
+    ],
+    [
+     "Eigen-everything",
+     "Ամեն «սեփական» բան"
+    ],
+    [
+     "\\\\frac{d}{dx}",
+     "\\\\frac{d}{dx}"
+    ]
+   ],
+   "note": "\"Vector addition\" is at 3:28-3:33. The first part is shown again at 13:54 and 15:16"
+  },
+  {
+   "n": "12",
+   "scene": "TransformationsAndOperators",
+   "code": true,
+   "from": 247,
+   "to": 257,
+   "still": 254.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Are these the same as \"linear operators\"?",
+     "Սրանք նույն «գծային օպերատորնե՞րն» են"
+    ],
+    [
+     "Yup!",
+     "Այո՛"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ManyFunctions",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "13",
+   "scene": "WhatDoesLinearMean",
+   "code": true,
+   "from": 256.5,
+   "to": 265.5,
+   "still": 262,
+   "panel": "full",
+   "texts": [
+    [
+     "What does it mean for a transformation of functions to be linear?",
+     "Ի՞նչ է նշանակում, որ ֆունկցիաների ձևափոխությունը գծային է"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "14",
+   "scene": "FormalDefinitionOfLinear",
+   "code": true,
+   "from": 265,
+   "to": 343.5,
+   "still": 330,
+   "panel": "full",
+   "texts": [
+    [
+     "Formal definition of linearity",
+     "Գծայնության ֆորմալ սահմանումը"
+    ],
+    [
+     "Additivity:",
+     "Ադիտիվություն՝"
+    ],
+    [
+     "Scaling:",
+     "Համասեռություն՝"
+    ],
+    [
+     "Linear transformations preserve addition and scalar multiplication",
+     "Գծային ձևափոխությունները պահպանում են գումարումն ու սկալյարով բազմապատկումը"
+    ]
+   ],
+   "note": "The next scene is cut in at 5:32-5:41. The title with the two formulas is shown again at 14:02-14:10"
+  },
+  {
+   "n": "16",
+   "scene": "CalcStudentsKnowThatDerivIsLinear",
+   "code": true,
+   "from": 377,
+   "to": 386.5,
+   "still": 382,
+   "panel": "full",
+   "texts": [
+    [
+     "Calc students subconsciously know that d/dx is linear",
+     "Մաթանալիզ անցածներն ենթագիտակցորեն գիտեն, որ d/dx գծային է"
+    ],
+    [
+     "$\\\\dfrac{d}{dx}$",
+     "$\\\\dfrac{d}{dx}$"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "17",
+   "scene": "DerivativeIsLinear",
+   "code": true,
+   "from": 385,
+   "to": 412.5,
+   "still": 390,
+   "panel": "full",
+   "texts": [
+    [
+     "Derivative is linear",
+     "Ածանցումը գծային է"
+    ],
+    [
+     "\\\\dfrac{d}{dx}",
+     "\\\\dfrac{d}{dx}"
+    ]
+   ],
+   "note": "Shown again at 10:28-10:32"
+  },
+  {
+   "n": "18",
+   "scene": "ProposeDerivativeAsMatrix",
+   "code": true,
+   "from": 411.5,
+   "to": 423,
+   "still": 418,
+   "panel": "full",
+   "texts": [
+    [
+     "Let's describe the derivative with a matrix",
+     "Նկարագրենք ածանցումը մատրիցով"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "20",
+   "scene": "PolynomialsHaveArbitrarilyLargeDegree",
+   "code": true,
+   "from": 481.5,
+   "to": 497,
+   "still": 490,
+   "panel": "inset",
+   "texts": [
+    [
+     "Infinitely many",
+     "Անվերջ շատ"
+    ]
+   ],
+   "note": "Laid over the scene before, moved to the left so that the brace stands before the basis functions"
+  },
+  {
+   "n": "",
+   "scene": "GeneneralPolynomialCoordinates",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SimplePolynomialCoordinates",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "19",
+   "scene": "IntroducePolynomialSpace",
+   "code": true,
+   "from": 422,
+   "to": 628.5,
+   "still": 470,
+   "panel": "full",
+   "texts": [
+    [
+     "Our current space: All polynomials",
+     "Մեր տարածությունը՝ բոլոր բազմանդամները"
+    ],
+    [
+     "Already written as a linear combination",
+     "Արդեն գրված է որպես գծային զուգակցություն"
+    ],
+    [
+     "Basis functions",
+     "Հենքային ֆունկցիաներ"
+    ],
+    [
+     "\\\\dfrac{d}{dx}",
+     "\\\\dfrac{d}{dx}"
+    ]
+   ],
+   "note": "At 7:56-8:01 3D axes stand on the left (edit), at 8:02-8:16 the next scene, at 8:55-9:08 GeneneralPolynomialCoordinates (only formulas, from the original)"
+  },
+  {
+   "n": "22",
+   "scene": "MatrixVectorMultiplicationAndDerivative",
+   "code": true,
+   "from": 659.5,
+   "to": 672,
+   "still": 670,
+   "panel": "full",
+   "texts": [
+    [
+     "Linear transformations",
+     "Գծային ձևափոխություններ"
+    ],
+    [
+     "\\\\dfrac{df}{dx}",
+     "\\\\dfrac{df}{dx}"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "23",
+   "scene": "CompareTermsInLinearAlgebraToFunction",
+   "code": true,
+   "from": 671.5,
+   "to": 688,
+   "still": 686,
+   "panel": "full",
+   "texts": [
+    [
+     "Linear algebra concepts",
+     "Գծային հանրահաշվի հասկացություններ"
+    ],
+    [
+     "Alternate names when applied to functions",
+     "Այլ անվանումներ ֆունկցիաների դեպքում"
+    ],
+    [
+     "Linear transformations",
+     "Գծային ձևափոխություններ"
+    ],
+    [
+     "Dot products",
+     "Սկալյար արտադրյալներ"
+    ],
+    [
+     "Eigenvectors",
+     "Սեփական վեկտորներ"
+    ],
+    [
+     "Linear operators",
+     "Գծային օպերատորներ"
+    ],
+    [
+     "Inner products",
+     "Ներքին արտադրյալներ"
+    ],
+    [
+     "Eigenfunctions",
+     "Սեփական ֆունկցիաներ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "24",
+   "scene": "BackToTheQuestion",
+   "code": true,
+   "from": 687.5,
+   "to": 701,
+   "still": 690,
+   "panel": "full",
+   "texts": [
+    [
+     "Wait...so how does this relate to what vectors really are?",
+     "Սպասեք... սա ի՞նչ կապ ունի այն հարցի հետ, թե իրականում ինչ են վեկտորները"
+    ],
+    [
+     "There are many different vector-ish things",
+     "Կան բազմաթիվ տարբեր վեկտորանման բաներ"
+    ]
+   ],
+   "note": "The second text is at 11:35-11:40"
+  },
+  {
+   "n": "27",
+   "scene": "YouAsAMathematician",
+   "code": true,
+   "from": 716.5,
+   "to": 732.5,
+   "still": 722,
+   "panel": "full",
+   "texts": [
+    [
+     "You as a mathematician",
+     "Դուք՝ որպես մաթեմատիկոս"
+    ],
+    [
+     "Does this make any sense for functions too?",
+     "Իսկ սա իմաստ ունի՞ նաև ֆունկցիաների համար"
+    ]
+   ],
+   "note": "The second text is at 12:10"
+  },
+  {
+   "n": "25",
+   "scene": "ShowVectorSpaces",
+   "code": true,
+   "from": 700.5,
+   "to": 741.5,
+   "still": 737.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Vector spaces",
+     "Վեկտորական տարածություններ"
+    ]
+   ],
+   "note": "In parts: 11:41-11:52 without the title, 12:12-12:21, again 14:59-15:08. The vectors and numbers are random in his code, set to the ones of the video"
+  },
+  {
+   "n": "26",
+   "scene": "ToolsOfLinearAlgebra",
+   "code": true,
+   "from": 711.5,
+   "to": 717,
+   "still": 714,
+   "panel": "full",
+   "texts": [
+    [
+     "Linear transformations",
+     "Գծային ձևափոխություններ"
+    ],
+    [
+     "Null space",
+     "Միջուկ"
+    ],
+    [
+     "Eigenvectors",
+     "Սեփական վեկտորներ"
+    ],
+    [
+     "Dot products",
+     "Սկալյար արտադրյալներ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "28",
+   "scene": "MathematicianSpeakingToAll",
+   "code": true,
+   "from": 740.5,
+   "to": 752,
+   "still": 746,
+   "panel": "full",
+   "texts": [
+    [
+     "I don't want to think about all y'all's crazy vector spaces",
+     "Չեմ ուզում մտածել ձեր բոլոր խելահեղ վեկտորական տարածությունների մասին"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "29",
+   "scene": "ListAxioms",
+   "code": true,
+   "from": 751.5,
+   "to": 780,
+   "still": 770,
+   "panel": "full",
+   "texts": [
+    [
+     "Rules for vectors addition and scaling",
+     "Վեկտորների գումարման և սկալյարով բազմապատկման կանոնները"
+    ],
+    [
+     "3. There is a vector 0 such that 0 + v = v for all v",
+     "Գոյություն ունի 0 վեկտոր, որ 0 + v = v ցանկացած v-ի համար"
+    ],
+    [
+     "4. For every vector v there is a vector -v so that v + (-v) = 0",
+     "Ցանկացած v վեկտորի համար գոյություն ունի -v վեկտոր, որ v + (-v) = 0"
+    ],
+    [
+     "\"Axioms\"",
+     "«Աքսիոմներ»"
+    ]
+   ],
+   "note": "Shown again at 13:22, 13:36 and 14:36"
+  },
+  {
+   "n": "30",
+   "scene": "AxiomsAreInterface",
+   "code": true,
+   "from": 779,
+   "to": 792,
+   "still": 790,
+   "panel": "full",
+   "texts": [
+    [
+     "Axioms are rules of nature",
+     "Աքսիոմները բնության օրենքներ են"
+    ],
+    [
+     "an interface",
+     "ինտերֆեյս"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "VectorSpaceOfPiCreatures",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "31",
+   "scene": "MathematicianDoesntHaveToThinkAboutThat",
+   "code": true,
+   "from": 807.5,
+   "to": 834.5,
+   "still": 812,
+   "panel": "full",
+   "texts": [
+    [
+     "I don't have to worry about that madness!",
+     "Պետք չէ մտածել այդ խելահեղության մասին"
+    ],
+    [
+     "So long as I work abstractly",
+     "Քանի դեռ աշխատում եմ աբստրակտ հասկացություններով"
+    ]
+   ],
+   "note": "The second text is at 13:47-13:54"
+  },
+  {
+   "n": "",
+   "scene": "TextbooksAreAbstract",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "All the textbooks I found are pretty abstract.",
+     ""
+    ],
+    [
+     "For each new concept, contemplate it for 2d space with grid lines...",
+     ""
+    ],
+    [
+     "...then in some different",
+     ""
+    ],
+    [
+     "context, like a function space",
+     ""
+    ],
+    [
+     "Only then should you",
+     ""
+    ],
+    [
+     "think from the axioms",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "32",
+   "scene": "LastAskWhatAreVectors",
+   "code": true,
+   "from": 862,
+   "to": 872.5,
+   "still": 866,
+   "panel": "full",
+   "texts": [
+    [
+     "So...what are vectors?",
+     "Ուրեմն... ի՞նչ են վեկտորները"
+    ],
+    [
+     "The form they take doesn't really matter",
+     "Թե ինչ տեսք ունեն, իրականում կարևոր չէ"
+    ]
+   ],
+   "note": "The second text is at 14:29"
+  },
+  {
+   "n": "33",
+   "scene": "WhatIsThree",
+   "code": true,
+   "from": 881.5,
+   "to": 899,
+   "still": 884.3,
+   "panel": "full",
+   "texts": [
+    [
+     "What is 3?",
+     "Ի՞նչ է 3-ը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "34",
+   "scene": "IStillRecommendConcrete",
+   "code": true,
+   "from": 908.5,
+   "to": 916,
+   "still": 912,
+   "panel": "full",
+   "texts": [
+    [
+     "I still recommend thinking concretely",
+     "Բայց խորհուրդ եմ տալիս մտածել կոնկրետ օրինակներով"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "35",
+   "scene": "AbstractionIsThePrice",
+   "code": true,
+   "from": 925,
+   "to": 931.5,
+   "still": 929.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Abstractness is the price of generality",
+     "Աբստրակտությունն ընդհանրության գինն է"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "36",
+   "scene": "ThatsAWrap",
+   "code": true,
+   "from": 931,
+   "to": 937.8,
+   "still": 934.5,
+   "panel": "full",
+   "texts": [
+    [
+     "That's all for now!",
+     "Առայժմ այսքանը"
+    ]
+   ],
+   "note": "After it, 15:37-16:39, a look back at earlier videos. Texts in it: chapter 6 (title with the determinant, 16:04-16:12), chapter 9 (length of projected w, length of v, 16:18-16:28), chapter 14 (NameEigenvectorsAndEigenvalues, 16:28-16:39). Take the Armenian clips of these chapters"
+  },
+  {
+   "n": "37",
+   "scene": "GoodLuck",
+   "code": true,
+   "from": 999,
+   "to": 1005.7,
+   "still": 1003,
+   "panel": "full",
+   "texts": [
+    [
+     "Good luck with your future learning!",
+     "Հաջողություն հետագա ուսման մեջ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "15",
+   "scene": "GridLinesRemainParallel",
+   "code": true,
+   "from": 332,
+   "to": 341.5,
+   "still": 338,
+   "panel": "full",
+   "texts": [
+    [
+     "Grid lines remain parallel and evenly spaced",
+     "Կոորդինատային ցանցի գծերը մնում են զուգահեռ և միմյանցից հավասարահեռ"
+    ]
+   ],
+   "note": "From chapter 3, copied into this file so that the clip exists in the same style. Shown again at 14:10-14:22"
+  },
+  {
+   "n": "21",
+   "scene": "DerivativesOfBasisFunctions",
+   "code": true,
+   "from": 632,
+   "to": 660,
+   "still": 648.4,
+   "panel": "full",
+   "texts": [
+    [
+     "Our current space: All polynomials",
+     "Մեր տարածությունը՝ բոլոր բազմանդամները"
+    ],
+    [
+     "Basis functions",
+     "Հենքային ֆունկցիաներ"
+    ],
+    [
+     "\\\\dfrac{d}{dx}",
+     "\\\\dfrac{d}{dx}"
+    ]
+   ],
+   "note": "Not in his file, rebuilt from the video, so the movements are not exactly his. If it is not good enough: take the original and lay the title and the heading of scene 19 over his"
+  }
+ ]
+}

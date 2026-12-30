@@ -1,0 +1,907 @@
+{
+ "number": 14,
+ "title": "eigenvectors",
+ "youtube": "https://www.youtube.com/watch?v=PFDu9oVAE-g",
+ "published": "2016-09-15",
+ "source": "chapter10",
+ "commit": "82143e2d64195ddb77e799555f2e03ed1353e5c7",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 4.5,
+   "to": 20.5,
+   "still": 18.5,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Last time, I asked: 'What does mathematics mean to you?', and some people answered: 'The manipulation of numbers, the manipulation of structures.' And if I had asked what music means to you, would you have answered: 'The manipulation of notes?'\"",
+     "«Անցյալ անգամ հարցրի՝ ի՞նչ է ձեզ համար մաթեմատիկան, և ոմանք պատասխանեցին՝ գործողություններ թվերի հետ, գործողություններ կառուցվածքների հետ։ Իսկ եթե հարցնեի, թե ինչ է ձեզ համար երաժշտությունը, կպատասխանեի՞ք՝ գործողություններ նոտաների հետ»։"
+    ],
+    [
+     "-Serge Lang",
+     "-Սերժ Լանգ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "StudentsFindThisConfusing",
+   "code": true,
+   "from": 20,
+   "to": 36.5,
+   "still": 34,
+   "panel": "full",
+   "texts": [
+    [
+     "Eigenvectors and Eigenvalues",
+     "Սեփական վեկտորներ և սեփական արժեքներ"
+    ],
+    [
+     "Why are we doing this?",
+     "Ինչո՞ւ ենք սա անում"
+    ],
+    [
+     "What does this actually mean?",
+     "Իրականում սա ի՞նչ է նշանակում"
+    ]
+   ],
+   "note": "After it, at 0:36-0:40, YouTube comments in English fill the screen. They are not in the code (ShowComments)"
+  },
+  {
+   "n": "",
+   "scene": "ShowComments",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "03",
+   "scene": "EigenThingsArentAllThatBad",
+   "code": true,
+   "from": 40.5,
+   "to": 52,
+   "still": 48,
+   "panel": "full",
+   "texts": [
+    [
+     "Eigen-things aren't actually so bad",
+     "«Սեփական» բաներն իրականում այնքան էլ բարդ չեն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "04",
+   "scene": "ManyPrerequisites",
+   "code": true,
+   "from": 51.5,
+   "to": 80.5,
+   "still": 72,
+   "panel": "full",
+   "texts": [
+    [
+     "Many prerequisites",
+     "Նախապես շատ բան է պետք իմանալ"
+    ],
+    [
+     "Linear transformations",
+     "Գծային ձևափոխություններ"
+    ],
+    [
+     "Determinants",
+     "Որոշիչներ"
+    ],
+    [
+     "Linear systems",
+     "Գծային համակարգեր"
+    ],
+    [
+     "Change of basis",
+     "Հենքի փոփոխություն"
+    ]
+   ],
+   "note": "The frames are filled with footage of chapters 3, 6, 7 and 13 in the edit. The one of chapter 6 has a title in it: use the Armenian clip"
+  },
+  {
+   "n": "",
+   "scene": "ExampleTranformationScene",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "IntroduceExampleTransformation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "05",
+   "scene": "VectorKnockedOffSpan",
+   "code": true,
+   "from": 96.5,
+   "to": 117,
+   "still": 113,
+   "panel": "full",
+   "texts": [
+    [
+     "Vector gets knocked off Span",
+     "Վեկտորը լքում է իր գծային թաղանթը"
+    ]
+   ],
+   "note": "The last part, \"Span\" / «գծային թաղանթը», is shown alone first. This clip also stands in the frame at the end of chapter 13"
+  },
+  {
+   "n": "06",
+   "scene": "VectorRemainsOnSpan",
+   "code": true,
+   "from": 116.5,
+   "to": 129,
+   "still": 125.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Vector remains on its own span",
+     "Վեկտորը մնում է իր գծային թաղանթի վրա"
+    ]
+   ],
+   "note": "Also in the frame at the end of chapter 13, there with the text \"Eigenvector remains on its own span\""
+  },
+  {
+   "n": "",
+   "scene": "IHatAsEigenVector",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "AllXAxisVectorsAreEigenvectors",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SneakierEigenVector",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "07",
+   "scene": "FullSneakyEigenspace",
+   "code": true,
+   "from": 168,
+   "to": 180.5,
+   "still": 178,
+   "panel": "full",
+   "texts": [
+    [
+     "Stretch by 2",
+     "Ձգվում է 2 անգամ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "08",
+   "scene": "NameEigenvectorsAndEigenvalues",
+   "code": true,
+   "from": 180,
+   "to": 220.5,
+   "still": 217.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Stretched by 3",
+     "Ձգվում են 3 անգամ"
+    ],
+    [
+     "Stretched by 2",
+     "Ձգվում են 2 անգամ"
+    ],
+    [
+     "Knocked off its own span",
+     "Լքում է իր գծային թաղանթը"
+    ],
+    [
+     "Eigenvectors",
+     "Սեփական վեկտորներ"
+    ],
+    [
+     "with eigenvalue 3",
+     "3 սեփական արժեքով"
+    ]
+   ],
+   "note": "\"Stretched by\" and \"Knocked off\" are at 3:07-3:24. Shown again at 12:43-13:03"
+  },
+  {
+   "n": "09",
+   "scene": "CanEigenvaluesBeNegative",
+   "code": true,
+   "from": 220,
+   "to": 227.5,
+   "still": 223.3,
+   "panel": "full",
+   "texts": [
+    [
+     "Can eigenvalues be negative?",
+     "Սեփական արժեքները կարո՞ղ են բացասական լինել"
+    ],
+    [
+     "But of course!",
+     "Իհա՛րկե"
+    ]
+   ],
+   "note": "\"But of course!\" is at 3:45"
+  },
+  {
+   "n": "10",
+   "scene": "EigenvalueNegativeOneHalf",
+   "code": true,
+   "from": 227,
+   "to": 244.5,
+   "still": 232,
+   "panel": "full",
+   "texts": [
+    [
+     "Eigenvector with eigenvalue -1/2",
+     "Սեփական վեկտոր՝ -1/2 սեփական արժեքով"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "11",
+   "scene": "ThreeDRotationTitle",
+   "code": true,
+   "from": 244,
+   "to": 252.5,
+   "still": 250,
+   "panel": "title",
+   "texts": [
+    [
+     "3D Rotation",
+     "Եռաչափ պտույտ"
+    ]
+   ],
+   "note": "Small, in the upper left corner over the 3D footage"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDShowRotation",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDShowRotationWithEigenvector",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "12",
+   "scene": "EigenvectorToAxisOfRotation",
+   "code": true,
+   "from": 252,
+   "to": 266,
+   "still": 262,
+   "panel": "title",
+   "texts": [
+    [
+     "Eigenvector",
+     "Սեփական վեկտոր"
+    ],
+    [
+     "Axis of rotation",
+     "Պտտման առանցք"
+    ]
+   ],
+   "note": "Small, on the right over the 3D footage. \"Eigenvector\" is at 4:14-4:19"
+  },
+  {
+   "n": "14",
+   "scene": "EigenvalueOne",
+   "code": true,
+   "from": 276.5,
+   "to": 288.5,
+   "still": 284,
+   "panel": "title",
+   "texts": [
+    [
+     "Eigenvalue = 1",
+     "Սեփական արժեքը = 1"
+    ]
+   ],
+   "note": "Small, on the right over the 3D footage. In Armenian it is longer: at the size of the English text it would leave the picture by a little, so make it about 10 % smaller"
+  },
+  {
+   "n": "13",
+   "scene": "ContrastMatrixUnderstandingWithEigenvalue",
+   "code": true,
+   "from": 266,
+   "to": 277,
+   "still": 270,
+   "panel": "full",
+   "texts": [
+    [
+     "Rotate 30° around [2, 3, 1]",
+     "Պտտել 30°-ով [2, 3, 1] վեկտորի շուրջ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "15",
+   "scene": "CommonPattern",
+   "code": true,
+   "from": 288,
+   "to": 292.5,
+   "still": 290.5,
+   "panel": "full",
+   "texts": [
+    [
+     "This is a common pattern in linear algebra.",
+     "Գծային հանրահաշվում սա հաճախ է հանդիպում"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "16",
+   "scene": "DeduceTransformationFromMatrix",
+   "code": true,
+   "from": 291.5,
+   "to": 309,
+   "still": 305,
+   "panel": "full",
+   "texts": [
+    [
+     "This gives too much weight to our coordinate system",
+     "Սա չափազանց կախված է մեր կոորդինատային համակարգից"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "17",
+   "scene": "WordsOnComputation",
+   "code": true,
+   "from": 315,
+   "to": 328,
+   "still": 318.5,
+   "panel": "full",
+   "texts": [
+    [
+     "I won't cover the full details of computation...",
+     "Հաշվարկի բոլոր մանրամասներին չեմ անդրադառնա..."
+    ],
+    [
+     "...but I'll hit the important parts",
+     "...բայց կանդրադառնամ ամենակարևորին"
+    ]
+   ],
+   "note": "The second text is at 5:21-5:27"
+  },
+  {
+   "n": "18",
+   "scene": "SymbolicEigenvectors",
+   "code": true,
+   "from": 327,
+   "to": 444,
+   "still": 342.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Transformation matrix",
+     "Ձևափոխության մատրից"
+    ],
+    [
+     "Eigenvector",
+     "Սեփական վեկտոր"
+    ],
+    [
+     "Eigenvalue",
+     "Սեփական արժեք"
+    ],
+    [
+     "Matrix-vector multiplication",
+     "Մատրիցով բազմապատկում"
+    ],
+    [
+     "Scalar multiplication",
+     "Սկալյարով բազմապատկում"
+    ],
+    [
+     "Solve for λ and v",
+     "Գտնենք λ-ն և v-ն"
+    ],
+    [
+     "Fix different multiplication types",
+     "Նախ բերենք նույն տեսակի բազմապատկման"
+    ],
+    [
+     "Scaling by λ",
+     "Ձգում λ անգամ"
+    ],
+    [
+     "Matrix multiplication by",
+     "Բազմապատկում մատրիցով՝"
+    ],
+    [
+     "This matrix looks something like",
+     "Այս մատրիցն ունի մոտավորապես այս տեսքը"
+    ],
+    [
+     "We want a nonzero solution for v",
+     "Փնտրում ենք ոչ զրոյական v"
+    ],
+    [
+     "We need det(A - λI) = 0",
+     "Պետք է, որ det(A - λI) = 0"
+    ]
+   ],
+   "note": "Many texts one after the other, look at the whole clip. Parts of the formulas without words come again at 8:39-8:52"
+  },
+  {
+   "n": "19",
+   "scene": "NonZeroSolutionsVisually",
+   "code": true,
+   "from": 444,
+   "to": 456.5,
+   "still": 454,
+   "panel": "full",
+   "texts": [
+    [
+     "Squishification ⇒ det(A - λI) = 0",
+     "Սեղմում ⇒ det(A - λI) = 0"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "TweakLambda",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "20",
+   "scene": "ShowEigenVectorAfterComputing",
+   "code": true,
+   "from": 532,
+   "to": 548,
+   "still": 544,
+   "panel": "full",
+   "texts": [
+    [
+     "Eigenvector",
+     "Սեփական վեկտոր"
+    ]
+   ],
+   "note": "The formula Av = λv at the bottom left is laid over it in the edit"
+  },
+  {
+   "n": "",
+   "scene": "LineOfReasoning",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "21",
+   "scene": "IfYouDidntKnowDeterminants",
+   "code": true,
+   "from": 553,
+   "to": 568.5,
+   "still": 565,
+   "panel": "full",
+   "texts": [
+    [
+     "Wait...why?",
+     "Սպասեք... ինչո՞ւ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "22",
+   "scene": "RevisitExampleTransformation",
+   "code": true,
+   "from": 568,
+   "to": 647.5,
+   "still": 602,
+   "panel": "full",
+   "texts": [
+    [
+     "Seeking eigenvalue λ",
+     "Փնտրվող սեփական արժեքը՝"
+    ],
+    [
+     "Equals 0, so ignore",
+     "Զրո է, անտեսենք"
+    ],
+    [
+     "Quadratic polynomial in λ",
+     "Քառակուսային բազմանդամ λ-ից"
+    ],
+    [
+     "λ = 2 or λ = 3",
+     "կամ"
+    ],
+    [
+     "Unaltered matrix",
+     "Սկզբնական մատրիցը"
+    ]
+   ],
+   "note": "\"Equals 0\" is at 9:49, \"or\" at 10:05, \"Unaltered matrix\" at 10:37"
+  },
+  {
+   "n": "23",
+   "scene": "ThereMightNotBeEigenvectors",
+   "code": true,
+   "from": 646.5,
+   "to": 652,
+   "still": 649.8,
+   "panel": "full",
+   "texts": [
+    [
+     "There could be no eigenvectors",
+     "Սեփական վեկտորներ կարող են և չլինել"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "Rotate90Degrees",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "Rotate90DegreesWithVector",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "24",
+   "scene": "SolveRotationEigenvalues",
+   "code": true,
+   "from": 661,
+   "to": 695.7,
+   "still": 695.2,
+   "panel": "full",
+   "texts": [
+    [
+     "λ = i or λ = -i",
+     "կամ"
+    ],
+    [
+     "Interestingly, though, the fact that multiplication by i in the complex plane looks like a 90 degree rotation is related to the fact that i is an eigenvalue of this transformation of 2d real vectors. The specifics of this are a little beyond what I want to talk about today, but note that eigenvalues which are complex numbers generally correspond to some kind of rotation in the transformation.",
+     "Հետաքրքիր է, սակայն, որ կոմպլեքս հարթության մեջ i-ով բազմապատկումը նույնպես 90°-ով պտույտ է։ Սա կապված է այն փաստի հետ, որ i-ն երկչափ իրական վեկտորների այս ձևափոխության սեփական արժեք է։ Մանրամասներն այսօրվա թեմայից մի փոքր դուրս են, բայց նկատեք, որ կոմպլեքս սեփական արժեքները սովորաբար համապատասխանում են որևէ պտույտի։"
+    ]
+   ],
+   "note": "The long text is on the screen for only one second (11:34.5-11:35.5): people pause the video there"
+  },
+  {
+   "n": "25",
+   "scene": "ShearExample",
+   "code": true,
+   "from": 695.4,
+   "to": 741,
+   "still": 735,
+   "panel": "full",
+   "texts": [
+    [
+     "Eigenvectors",
+     "Սեփական վեկտորներ"
+    ],
+    [
+     "with eigenvalue 1",
+     "1 սեփական արժեքով"
+    ],
+    [
+     "Equals 0, so ignore",
+     "Զրո է, անտեսենք"
+    ]
+   ],
+   "note": "\"Equals 0, so ignore\" is at 12:07"
+  },
+  {
+   "n": "26",
+   "scene": "EigenvalueCanHaveMultipleEigenVectors",
+   "code": true,
+   "from": 740,
+   "to": 749,
+   "still": 746.5,
+   "panel": "full",
+   "texts": [
+    [
+     "A single eigenvalue can have more than a line full of eigenvectors",
+     "Մեկ սեփական արժեքի վեկտորները կարող են մեկ ուղղով չսահմանափակվել"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "27",
+   "scene": "ScalingExample",
+   "code": true,
+   "from": 748.5,
+   "to": 763.5,
+   "still": 758,
+   "panel": "full",
+   "texts": [
+    [
+     "Scale everything by 2",
+     "Ամեն ինչ ձգվում է 2 անգամ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "28",
+   "scene": "IntroduceEigenbasis",
+   "code": true,
+   "from": 783,
+   "to": 792.5,
+   "still": 790.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Finish with \"eigenbasis.\"",
+     "Վերջում՝ «սեփական հենքը»"
+    ],
+    [
+     "Make sure you've watched the last video",
+     "Համոզվեք, որ նայել եք նախորդ տեսանյութը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "29",
+   "scene": "BasisVectorsAreEigenvectors",
+   "code": true,
+   "from": 791.5,
+   "to": 819.5,
+   "still": 808,
+   "panel": "full",
+   "texts": [
+    [
+     "What if both basis vectors are eigenvectors?",
+     "Իսկ եթե հենքի երկու վեկտորն էլ սեփակա՞ն են"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "30",
+   "scene": "DefineDiagonalMatrix",
+   "code": true,
+   "from": 818.5,
+   "to": 837,
+   "still": 830,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Diagonal matrix\"",
+     "«Անկյունագծային մատրից»"
+    ]
+   ],
+   "note": "The numbers are random in his code, set to the ones of the video"
+  },
+  {
+   "n": "",
+   "scene": "RepeatedMultiplicationInAction",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "31",
+   "scene": "RepeatedMultilpicationOfMatrices",
+   "code": true,
+   "from": 854.5,
+   "to": 865.5,
+   "still": 859.5,
+   "panel": "full",
+   "texts": [
+    [
+     "100 times",
+     "անգամ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "32",
+   "scene": "RepeatedMultilpicationOfNonDiagonalMatrices",
+   "code": true,
+   "from": 864.5,
+   "to": 876.5,
+   "still": 874,
+   "panel": "full",
+   "texts": [
+    [
+     "100 times",
+     "անգամ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "33",
+   "scene": "WhatAreTheOddsOfThat",
+   "code": true,
+   "from": 875.5,
+   "to": 883,
+   "still": 881.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Sure, but what are the odds of that happening?",
+     "Լավ, բայց որքա՞ն է դրա հավանականությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "35",
+   "scene": "LastVideo",
+   "code": true,
+   "from": 896,
+   "to": 909,
+   "still": 905,
+   "panel": "full",
+   "texts": [
+    [
+     "Last chapter: Change of basis",
+     "Նախորդ մասը. «Հենքի փոփոխություն»"
+    ]
+   ],
+   "note": "The frame is filled with footage of chapter 13 in the edit"
+  },
+  {
+   "n": "34",
+   "scene": "ChangeToEigenBasis",
+   "code": true,
+   "from": 882,
+   "to": 975.5,
+   "still": 925,
+   "panel": "full",
+   "texts": [
+    [
+     "Eigenvectors span space",
+     "Սեփական վեկտորների գծային թաղանթը ողջ տարածությունն է"
+    ],
+    [
+     "Use eigenvectors as basis",
+     "Սեփական վեկտորները վերցնենք որպես հենք"
+    ],
+    [
+     "Change of basis matrix",
+     "Հենքի փոփոխության մատրից"
+    ],
+    [
+     "\"Eigenbasis\"",
+     "«Սեփական հենք»"
+    ],
+    [
+     "Compute",
+     "Հաշվեք"
+    ]
+   ],
+   "note": "Interrupted by the next scene at 14:56-15:08. \"Eigenvectors span space\" is at 14:49-14:55 and again at 16:23, \"Eigenbasis\" and \"Compute\" from 16:01"
+  },
+  {
+   "n": "36",
+   "scene": "CannotDoWithWithAllTransformations",
+   "code": true,
+   "from": 974.5,
+   "to": 980.5,
+   "still": 978.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Not all matrices can become diagonal",
+     "Ոչ բոլոր մատրիցներն են բերվում անկյունագծային տեսքի"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "37",
+   "scene": "EigenbasisPuzzle",
+   "code": true,
+   "from": 987,
+   "to": 1035,
+   "still": 1005,
+   "panel": "full",
+   "texts": [
+    [
+     "Take the following matrix:",
+     "Վերցրեք հետևյալ մատրիցը՝"
+    ],
+    [
+     "Start computing its first few powers by hand: A^2, A^3, etc. What pattern do you see? Can you explain why this pattern shows up? This might make you curious to know if there's an efficient way to compute arbitrary powers of this matrix, A^n for any number n.",
+     "Ձեռքով հաշվեք դրա առաջին մի քանի աստիճանները՝ A^2, A^3 և այլն։ Ի՞նչ օրինաչափություն եք նկատում։ Կարո՞ղ եք բացատրել, թե ինչից է այն առաջանում։ Գուցե հետաքրքրվեք՝ կա՞ արդյոք այս մատրիցի կամայական A^n աստիճանը հաշվելու արագ եղանակ։"
+    ],
+    [
+     "Given that two eigenvectors of this matrix are v1, v2,",
+     "Այս մատրիցի երկու սեփական վեկտորներն են՝"
+    ],
+    [
+     "see if you can figure out a way to compute A^n by first changing to an eigenbasis, compute the new representation of A^n in that basis, then converting back to our standard basis. What does this formula tell you?",
+     "Փորձեք գտնել A^n-ը հաշվելու եղանակ. նախ անցեք սեփական հենքի, այդ հենքում հաշվեք A^n-ի նոր տեսքը, ապա վերադարձեք մեր ստանդարտ հենքին։ Ի՞նչ է ձեզ հուշում ստացված բանաձևը։"
+    ]
+   ],
+   "note": "Not in his file, rebuilt from the picture. The original stands still from 16:28 to the end"
+  }
+ ]
+}

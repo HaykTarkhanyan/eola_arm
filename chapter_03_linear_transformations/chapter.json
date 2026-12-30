@@ -1,0 +1,44 @@
+{
+ "number": 3,
+ "title": "linear transformations",
+ "youtube": "https://www.youtube.com/watch?v=kYB8IZa5AuE",
+ "published": "2016-08-07",
+ "source": "chapter3",
+ "commit": "e5747b3f3bef8b5be833d59516c4f3965143cea9",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "17",
+   "scene": "Describe90DegreeRotation",
+   "code": true,
+   "from": 480,
+   "to": 511,
+   "still": 502,
+   "panel": "full",
+   "texts": [
+    [
+     "90° rotation counterclockwise",
+     "90° պտույտ ժամսլաքին հակառակ"
+    ]
+   ],
+   "note": "The team's clip 17 has oversized numbers"
+  },
+  {
+   "n": "18",
+   "scene": "DescribeShear",
+   "code": true,
+   "from": 511,
+   "to": 536,
+   "still": 530,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Shear\"",
+     "«Շեղում» («սահք»)"
+    ]
+   ],
+   "note": "The team's clip 18 has oversized numbers"
+  }
+ ]
+}

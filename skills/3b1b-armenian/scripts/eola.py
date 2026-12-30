@@ -111,7 +111,9 @@ def shown_texts(code):
     for raw, before in strings(code):
         if before[-1:] == ["="] and before[0].endswith(("_mode", "_name", "color")) or before[:1] == ["change_mode"] or before[0:1] and before[0].endswith("by_tex"):
             continue
-        plain = re.sub(r"\\\\+[A-Za-z]+|%\w|\\n", " ", raw)
+        plain = re.sub(r"\\\\+(?:begin|end)\{[a-z*]+\}|\\\\+[A-Za-z]+|%\w|\\n", " ", raw)
+        if raw in {"int", "float", "words"} or re.fullmatch("[pu-z]{2,3}", raw) or "=" in plain and not re.search(r"[A-Za-z]{3,}", plain):      # code words, formulas
+            continue
         if not re.search(r"[A-Za-z]{2,}", plain) or re.fullmatch(r"[a-z]+(_[a-z0-9]+)+", raw) or raw in POSES | {"left", "right", "speech", "thought"}:
             continue
         shown = " ".join(raw.replace("\\\\\\\\", " ").split())   # that is a line break in the scene code

@@ -1,0 +1,185 @@
+{
+ "number": 0,
+ "title": "thumbnails",
+ "source": "thumbnails",
+ "commit": "73ff0af6",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "05",
+   "scene": "Thumb05",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "3D transformations",
+     "Եռաչափ ձևափոխություններ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "06",
+   "scene": "Thumb06",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Determinant",
+     "Որոշիչ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "07",
+   "scene": "Thumb07",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Inverse matrices / Rank / Null space",
+     "Հակադարձ մատրիցներ / Ռանգ / Միջուկ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "08",
+   "scene": "Thumb08",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Nonsquare matrices",
+     "Ոչ քառակուսի մատրիցներ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "09",
+   "scene": "Thumb09",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Dot products / Duality",
+     "Սկալյար արտադրյալ / Երկակիություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "10",
+   "scene": "Thumb10",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Cross products",
+     "Վեկտորական արտադրյալ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "11",
+   "scene": "Thumb11",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Cross products as transformations",
+     "Վեկտորական արտադրյալը որպես ձևափոխություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "12",
+   "scene": "Thumb12",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Cramer's rule",
+     "Կրամերի կանոն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "13",
+   "scene": "Thumb13",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Change of basis",
+     "Հենքի փոփոխություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "14",
+   "scene": "Thumb14",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Eigenvectors / Eigenvalues",
+     "Սեփական վեկտորներ / Սեփական արժեքներ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "16",
+   "scene": "Thumb16",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Abstract vector spaces",
+     "Աբստրակտ վեկտորական տարածություններ"
+    ]
+   ],
+   "note": ""
+  }
+ ]
+}

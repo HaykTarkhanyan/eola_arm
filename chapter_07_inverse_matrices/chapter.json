@@ -1,0 +1,1393 @@
+{
+ "number": 7,
+ "title": "inverse matrices",
+ "youtube": "https://www.youtube.com/watch?v=uQhTuRlWMxw",
+ "published": "2016-08-15",
+ "source": "chapter6",
+ "commit": "825ff127a517f35041b2def6efe29a8d6358cd4c",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 4.5,
+   "to": 12,
+   "still": 10,
+   "panel": "full",
+   "texts": [
+    [
+     "To ask the right question is harder than to answer it.",
+     "Ճիշտ հարց տալն ավելի դժվար է, քան դրան պատասխանելը։"
+    ],
+    [
+     "-Georg Cantor",
+     "-Գեորգ Կանտոր"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "ListTerms",
+   "code": true,
+   "from": 20,
+   "to": 28,
+   "still": 26,
+   "panel": "full",
+   "texts": [
+    [
+     "Under the light of linear transformations",
+     "Գծային ձևափոխությունների տեսանկյունից"
+    ],
+    [
+     "Inverse matrices",
+     "Հակադարձ մատրիցներ"
+    ],
+    [
+     "Column space",
+     "Սյուների տարածություն"
+    ],
+    [
+     "Rank",
+     "Ռանգ"
+    ],
+    [
+     "Null space",
+     "Միջուկ"
+    ]
+   ],
+   "note": "Shown again at 11:40"
+  },
+  {
+   "n": "03",
+   "scene": "NoComputations",
+   "code": true,
+   "from": 28,
+   "to": 47,
+   "still": 45,
+   "panel": "full",
+   "texts": [
+    [
+     "Will you cover computations?",
+     "Իսկ հաշվարկներ կանելո՞ւ ենք"
+    ],
+    [
+     "Well...uh...no",
+     "Դե... հըմ... ոչ"
+    ],
+    [
+     "Search \"Gaussian elimination\" and \"Row echelon form\"",
+     "Փնտրեք «Գաուսի մեթոդ» և «Աստիճանաձև տեսք»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "04",
+   "scene": "PuntToSoftware",
+   "code": true,
+   "from": 47.5,
+   "to": 52,
+   "still": 50,
+   "panel": "full",
+   "texts": [
+    [
+     "Let the computers do the computing",
+     "Թող համակարգիչները հաշվեն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "05",
+   "scene": "UsefulnessOfMatrices",
+   "code": true,
+   "from": 52,
+   "to": 80,
+   "still": 78,
+   "panel": "full",
+   "texts": [
+    [
+     "Usefulness of matrices",
+     "Մատրիցների օգտակարությունը"
+    ],
+    [
+     "Unknown variables",
+     "Անհայտ փոփոխականներ"
+    ],
+    [
+     "Equations",
+     "Հավասարումներ"
+    ]
+   ],
+   "note": "At 0:56 a frame with 3D footage stands under the title"
+  },
+  {
+   "n": "06",
+   "scene": "SystemOfEquations",
+   "code": true,
+   "from": 84,
+   "to": 167,
+   "still": 120,
+   "panel": "full",
+   "texts": [
+    [
+     "Not allowed!",
+     "Չի՛ կարելի"
+    ],
+    [
+     "Throw variables on the left",
+     "Փոփոխականները՝ ձախ կողմում"
+    ],
+    [
+     "Lingering constants on the right",
+     "Հաստատունները՝ աջ կողմում"
+    ],
+    [
+     "Vertically align variables",
+     "Նույն փոփոխականները՝ իրար տակ"
+    ],
+    [
+     "Add zeros as needed",
+     "Որտեղ պետք է, ավելացնում ենք զրոներ"
+    ],
+    [
+     "\"Linear system of equations\"",
+     "«Գծային հավասարումների համակարգ»"
+    ],
+    [
+     "Coefficients",
+     "Գործակիցներ"
+    ],
+    [
+     "Variables",
+     "Փոփոխականներ"
+    ],
+    [
+     "Constants",
+     "Հաստատուններ"
+    ],
+    [
+     "xyz",
+     "xyz"
+    ],
+    [
+     "xy",
+     "xy"
+    ]
+   ],
+   "note": "Parts of it again at 5:52, 11:04 and 11:33"
+  },
+  {
+   "n": "07",
+   "scene": "MentionThatItsATransformation",
+   "code": true,
+   "from": 167.5,
+   "to": 172,
+   "still": 170,
+   "panel": "full",
+   "texts": [
+    [
+     "Transformation",
+     "Ձևափոխություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "08",
+   "scene": "SquishExmapleWithWords",
+   "code": true,
+   "from": 211.5,
+   "to": 215.5,
+   "still": 214,
+   "panel": "full",
+   "texts": [
+    [
+     "A squishes things to a lower dimension",
+     "A-ն սեղմում է տարածությունն ավելի ցածր չափողականության"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "09",
+   "scene": "FullRankExmapleWithWords",
+   "code": true,
+   "from": 215.5,
+   "to": 220,
+   "still": 218,
+   "panel": "full",
+   "texts": [
+    [
+     "A keeps things 2D",
+     "A-ն պահպանում է երկչափությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "10",
+   "scene": "StartWithNonzeroDetCase",
+   "code": true,
+   "from": 232,
+   "to": 239.5,
+   "still": 238,
+   "panel": "full",
+   "texts": [
+    [
+     "Let's start with the det(A) ≠ 0 case",
+     "Սկսենք այն դեպքից, երբ det(A) ≠ 0"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "11",
+   "scene": "DescribeInverse",
+   "code": true,
+   "from": 255,
+   "to": 264.5,
+   "still": 262,
+   "panel": "full",
+   "texts": [
+    [
+     "Transformation:",
+     "Ձևափոխություն՝"
+    ],
+    [
+     "Inverse transformation:",
+     "Հակադարձ ձևափոխություն՝"
+    ]
+   ],
+   "note": "Shown again at 11:09"
+  },
+  {
+   "n": "12",
+   "scene": "ClockwiseCounterclockwise",
+   "code": true,
+   "from": 264.5,
+   "to": 276,
+   "still": 274,
+   "panel": "full",
+   "texts": [
+    [
+     "Transformation:",
+     "Ձևափոխություն՝"
+    ],
+    [
+     "90° Couterclockwise",
+     "90° ժամսլաքին հակառակ"
+    ],
+    [
+     "Inverse transformation:",
+     "Հակադարձ ձևափոխություն՝"
+    ],
+    [
+     "90° Clockwise",
+     "90° ժամսլաքի ուղղությամբ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "13",
+   "scene": "ShearInverseShear",
+   "code": true,
+   "from": 276,
+   "to": 284.5,
+   "still": 282,
+   "panel": "full",
+   "texts": [
+    [
+     "Transformation:",
+     "Ձևափոխություն՝"
+    ],
+    [
+     "Rightward shear",
+     "Շեղում դեպի աջ"
+    ],
+    [
+     "Inverse transformation:",
+     "Հակադարձ ձևափոխություն՝"
+    ],
+    [
+     "Leftward shear",
+     "Շեղում դեպի ձախ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "14",
+   "scene": "MultiplyToIdentity",
+   "code": true,
+   "from": 284.5,
+   "to": 319,
+   "still": 315,
+   "panel": "full",
+   "texts": [
+    [
+     "Transformation",
+     "Ձևափոխություն"
+    ],
+    [
+     "Inverse transformation",
+     "Հակադարձ ձևափոխություն"
+    ],
+    [
+     "Matrix multiplication",
+     "Մատրիցների բազմապատկում"
+    ],
+    [
+     "The transformation that does nothing",
+     "Ոչինչ չփոխող ձևափոխություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "15",
+   "scene": "SymbolicInversion",
+   "code": true,
+   "from": 319,
+   "to": 331,
+   "still": 328,
+   "panel": "full",
+   "texts": [
+    [
+     "Once you have this:",
+     "Երբ սա արդեն ունենք՝"
+    ],
+    [
+     "The \"do nothing\" matrix",
+     "«Ոչինչ չփոխող» մատրիցը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "16",
+   "scene": "OneUniqueSolution",
+   "code": true,
+   "from": 343.5,
+   "to": 352,
+   "still": 350,
+   "panel": "full",
+   "texts": [
+    [
+     "One unique solution ... probably",
+     "Միակ լուծում ... հավանաբար"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "17",
+   "scene": "DetNEZeroRule",
+   "code": true,
+   "from": 380,
+   "to": 388,
+   "still": 386,
+   "panel": "full",
+   "texts": [
+    [
+     "A^{-1} exists",
+     "A^{-1}-ը գոյություն ունի"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "18",
+   "scene": "InvertNonInvertable",
+   "code": true,
+   "from": 403,
+   "to": 419.5,
+   "still": 414,
+   "panel": "full",
+   "texts": [
+    [
+     "No function does this",
+     "Ոչ մի ֆունկցիա սա չի անում"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "19",
+   "scene": "OneInputMultipleOutputs",
+   "code": true,
+   "from": 419.5,
+   "to": 428,
+   "still": 426.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Single vector",
+     "Մեկ վեկտորը"
+    ],
+    [
+     "Must map to multiple vectors",
+     "Պետք է արտապատկերվի մի քանի վեկտորի"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "20",
+   "scene": "SolutionsCanStillExist",
+   "code": true,
+   "from": 446.5,
+   "to": 451.5,
+   "still": 450,
+   "panel": "full",
+   "texts": [
+    [
+     "Solutions can still exist when det(A) = 0",
+     "Լուծումներ կարող են լինել նաև, երբ det(A) = 0"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "21",
+   "scene": "ShowVInAndOutOfColumnSpace",
+   "code": true,
+   "from": 451.5,
+   "to": 464,
+   "still": 462.5,
+   "panel": "full",
+   "texts": [
+    [
+     "No solution exists",
+     "Լուծում չկա"
+    ],
+    [
+     "Solutions exist",
+     "Լուծումներ կան"
+    ]
+   ],
+   "note": "Shown again at 11:13"
+  },
+  {
+   "n": "22",
+   "scene": "NotAllSquishesAreCreatedEqual",
+   "code": true,
+   "from": 464,
+   "to": 468,
+   "still": 466,
+   "panel": "full",
+   "texts": [
+    [
+     "Some squishes feel ...squishier",
+     "Որոշ սեղմումներ ավելի... սեղմող են"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "23",
+   "scene": "PrepareForRank",
+   "code": true,
+   "from": 483.5,
+   "to": 488,
+   "still": 486,
+   "panel": "full",
+   "texts": [
+    [
+     "New terminology: rank",
+     "Նոր տերմին՝ ռանգ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "24",
+   "scene": "RankNumber1",
+   "code": true,
+   "from": 488,
+   "to": 494.5,
+   "still": 490,
+   "panel": "inset",
+   "texts": [
+    [
+     "Rank 1",
+     "Ռանգ 1"
+    ]
+   ],
+   "note": "Upper left corner over the grid and the 3D footage"
+  },
+  {
+   "n": "25",
+   "scene": "RankNumber2",
+   "code": true,
+   "from": 495,
+   "to": 527,
+   "still": 498,
+   "panel": "inset",
+   "texts": [
+    [
+     "Rank 2",
+     "Ռանգ 2"
+    ]
+   ],
+   "note": "Upper left corner"
+  },
+  {
+   "n": "26",
+   "scene": "DefineRank",
+   "code": true,
+   "from": 504.5,
+   "to": 508.5,
+   "still": 506.5,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Rank\"",
+     "«Ռանգ»"
+    ],
+    [
+     "Number of dimensions in the output",
+     "Ստացվող տարածության չափողականությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "27",
+   "scene": "RankNumber",
+   "code": true,
+   "from": 528,
+   "to": 535,
+   "still": 530,
+   "panel": "inset",
+   "texts": [
+    [
+     "Rank 3",
+     "Ռանգ 3"
+    ]
+   ],
+   "note": "Upper left corner"
+  },
+  {
+   "n": "28",
+   "scene": "DefineColumnSpace",
+   "code": true,
+   "from": 535.5,
+   "to": 545,
+   "still": 542.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Set of all possible outputs Av",
+     "Բոլոր հնարավոր ելքերի Av բազմությունը"
+    ],
+    [
+     "\"Column space\" of A",
+     "A-ի «սյուների տարածություն»"
+    ]
+   ],
+   "note": "At 9:01 3D footage stands under it"
+  },
+  {
+   "n": "29",
+   "scene": "ColumnsRepresentBasisVectors",
+   "code": true,
+   "from": 545,
+   "to": 553,
+   "still": 550,
+   "panel": "full",
+   "texts": [
+    [
+     "Where î lands, where ĵ lands",
+     "-ն գնում է այստեղ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "30",
+   "scene": "TowDColumnsDontSpan",
+   "code": true,
+   "from": 553,
+   "to": 571.5,
+   "still": 558,
+   "panel": "full",
+   "texts": [
+    [
+     "Span of columns",
+     "Սյուների գծային թաղանթ"
+    ],
+    [
+     "\"Column space\"",
+     "«Սյուների տարածություն»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "31",
+   "scene": "FullRankWords",
+   "code": true,
+   "from": 571.5,
+   "to": 580,
+   "still": 574,
+   "panel": "inset",
+   "texts": [
+    [
+     "Full rank",
+     "Լրիվ ռանգ"
+    ]
+   ],
+   "note": "Upper left corner"
+  },
+  {
+   "n": "32",
+   "scene": "OriginIsAlwaysInColumnSpace",
+   "code": true,
+   "from": 580,
+   "to": 588,
+   "still": 586,
+   "panel": "full",
+   "texts": [
+    [
+     "is always in the column space",
+     "միշտ պատկանում է սյուների տարածությանը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "33",
+   "scene": "FullRankCase",
+   "code": true,
+   "from": 588,
+   "to": 597,
+   "still": 592,
+   "panel": "full",
+   "texts": [
+    [
+     "Only ... lands on ...",
+     "Միայն ... վեկտորն է գնում դեպի"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "34",
+   "scene": "NameNullSpace",
+   "code": true,
+   "from": 597,
+   "to": 643,
+   "still": 640,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Null space\"",
+     "«Զրոյական տարածություն»"
+    ],
+    [
+     "\"Kernel\"",
+     "«Միջուկ»"
+    ]
+   ],
+   "note": "Shown again at 11:20"
+  },
+  {
+   "n": "35",
+   "scene": "MuchLeftToLearn",
+   "code": true,
+   "from": 656,
+   "to": 692,
+   "still": 662,
+   "panel": "full",
+   "texts": [
+    [
+     "That's the high level overview",
+     "Սա ընդհանուր պատկերն էր"
+    ],
+    [
+     "There is still much to learn",
+     "Դեռ շատ բան կա սովորելու"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "36",
+   "scene": "NotToLearnItAllNow",
+   "code": true,
+   "from": 695,
+   "to": 700,
+   "still": 698,
+   "panel": "full",
+   "texts": [
+    [
+     "The goal is not to learn it all now",
+     "Նպատակը հիմա ամեն ինչ սովորելը չէ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "37",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 707.5,
+   "to": 728.3,
+   "still": 716,
+   "panel": "title",
+   "texts": [
+    [
+     "Next video: Nonsquare matrices",
+     "Հաջորդ տեսանյութը. «Ոչ քառակուսի մատրիցներ»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "38",
+   "scene": "WhatAboutNonsquareMatrices",
+   "code": true,
+   "from": 708,
+   "to": 728.3,
+   "still": 716,
+   "panel": "inset",
+   "texts": [
+    [
+     "What about nonsquare matrices?",
+     "Իսկ ոչ քառակուսի մատրիցնե՞րը"
+    ]
+   ],
+   "note": "Inside the frame of the next video"
+  },
+  {
+   "n": "",
+   "scene": "CircuitDiagram",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Voltages",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "StockLine",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "corners",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "StockPrices",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Stock prices",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "MachineLearningNetwork",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Machine learning parameters",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ComplicatedSystem",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "\\\\begin{align*} \\\\dfrac{1}{1-e^{2x-3y+4z}} &= 1 \\\\sin(xy) + z^2 &= \\\\sqrt{y} x^2 + y^2 &= e^{-z} \\\\end{align*}",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "LinearSystemTransformationScene",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "LookForX",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThinkAboutWhatsHappening",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SystemOfTwoEquationsTwoUnknowns",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ShowBijectivity",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Each vector lands on",
+     ""
+    ],
+    [
+     "exactly one vector",
+     ""
+    ],
+    [
+     "Every vector has",
+     ""
+    ],
+    [
+     "been landed on",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "LabeledExample",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SquishExmapleDet",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "FullRankExmapleDet",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "DeclareNewTransformation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Playing a transformation in",
+     ""
+    ],
+    [
+     "reverse gives a",
+     ""
+    ],
+    [
+     "new transformation",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "PlayInReverse",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThereAreComputationMethods",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "There are methods to compute $A^{-1}$",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "TwoDInverseFormula",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "If you're curious...",
+     ""
+    ],
+    [
+     "%s^{-1} = \\\\dfrac{1}{ad-bc} %s",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "PlayInReverseWithSolution",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDTransformXToV",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDTransformAndReverse",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDInverseRule",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "int",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDApplyReverseToV",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "InversesDontAlwaysExist",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "$A^{-1}$ doesn't always exist",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDOntoPlane",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDOntoLine",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDOntoPoint",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDColumnsDontSpan",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Columns don't",
+     ""
+    ],
+    [
+     "span",
+     ""
+    ],
+    [
+     "full output space",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "NameColumnSpace",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "\\\\text{Span}",
+     ""
+    ],
+    [
+     "``Column space''",
+     ""
+    ],
+    [
+     "To solve",
+     ""
+    ],
+    [
+     "must be in the",
+     ""
+    ],
+    [
+     "column space.",
+     ""
+    ],
+    [
+     "Number of dimensions is called",
+     ""
+    ],
+    [
+     "``rank''",
+     ""
+    ],
+    [
+     "int",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "IHatShear",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "DiagonalDegenerate",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ZeroMatirx",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "RankNumber0",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "NameFullRank",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "When",
+     ""
+    ],
+    [
+     "rank",
+     ""
+    ],
+    [
+     "number of columns",
+     ""
+    ],
+    [
+     "matrix is",
+     ""
+    ],
+    [
+     "``full rank''",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDNullSpaceIsLine",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDNullSpaceIsPlane",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "NullSpaceSolveForVEqualsZero",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "OffsetNullSpace",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "All vectors still land on the same spot",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ShowAdditivityProperty",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "AddJustOneNullSpaceVector",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "and the",
+     ""
+    ],
+    [
+     "land on the same spot",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "NullSpaceOffsetRule",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "When $A$ is not",
+     ""
+    ],
+    [
+     "full rank",
+     ""
+    ],
+    [
+     "If",
+     ""
+    ],
+    [
+     "is in the",
+     ""
+    ],
+    [
+     "column space",
+     ""
+    ],
+    [
+     "of $A$",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  }
+ ]
+}

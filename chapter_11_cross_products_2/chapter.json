@@ -1,0 +1,481 @@
+{
+ "number": 11,
+ "title": "cross products 2",
+ "youtube": "https://www.youtube.com/watch?v=BaM7OCEm3G0",
+ "published": "2016-09-01",
+ "source": "chapter8p2",
+ "commit": "d101b9b1906e870983d95eb6d046909716c9df5e",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 4.5,
+   "to": 16,
+   "still": 14,
+   "panel": "full",
+   "texts": [
+    [
+     "From [Grothendieck], I have also learned not to take glory in the difficulty of a proof: difficulty means we have not understood. The idea is to be able to paint a landscape in which the proof is obvious.",
+     "[Գրոտենդիկից] սովորեցի նաև չպարծենալ ապացույցի բարդությամբ. բարդությունը նշանակում է, որ դեռ չենք հասկացել։ Միտքն այն է, որ կարողանանք նկարել մի բնապատկեր, որում ապացույցն ակնհայտ է։"
+    ],
+    [
+     "-Pierre Deligne",
+     "-Պիեռ Դելինյ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "CrossProductSymbols",
+   "code": true,
+   "from": 16,
+   "to": 23.5,
+   "still": 21,
+   "panel": "inset",
+   "texts": [
+    [
+     "Vector",
+     "Վեկտոր"
+    ]
+   ],
+   "note": "Upper left corner, over the 3D footage. Again at 4:57"
+  },
+  {
+   "n": "03",
+   "scene": "DeterminantTrickCopy",
+   "code": true,
+   "from": 24,
+   "to": 72.5,
+   "still": 70,
+   "panel": "full",
+   "texts": [
+    [
+     "* See \"Note on conventions\" in description",
+     "* Տե՛ս «Նշանակումների մասին» բաժինը նկարագրության մեջ"
+    ],
+    [
+     "Some number",
+     "Ինչ-որ թիվ"
+    ]
+   ],
+   "note": "The same scene as in chapter 10. Again at 8:32"
+  },
+  {
+   "n": "04",
+   "scene": "BruteForceVerification",
+   "code": true,
+   "from": 104,
+   "to": 111,
+   "still": 110,
+   "panel": "full",
+   "texts": [
+    [
+     "Numerical formula",
+     "Թվային բանաձև"
+    ],
+    [
+     "Facts you could (painfully) verify computationally",
+     "Փաստեր, որոնք կարելի է (տանջվելով) ստուգել հաշվարկով"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "05",
+   "scene": "Prerequisites",
+   "code": true,
+   "from": 111.5,
+   "to": 124,
+   "still": 122,
+   "panel": "full",
+   "texts": [
+    [
+     "Prerequisites",
+     "Ինչ է պետք նախապես իմանալ"
+    ],
+    [
+     "Chapter 5 Determinants",
+     "Մաս 6 Որոշիչ"
+    ],
+    [
+     "Chapter 7: Dot products and duality",
+     "Մաս 9 Սկալյար արտադրյալ և երկակիություն"
+    ]
+   ],
+   "note": "His numbers were 5 and 7; in the playlist and in our series they are 6 and 9. In the frames stand scenes of those chapters"
+  },
+  {
+   "n": "06",
+   "scene": "DualityReview",
+   "code": true,
+   "from": 124,
+   "to": 128,
+   "still": 126,
+   "panel": "full",
+   "texts": [
+    [
+     "Quick duality review",
+     "Արագ հիշենք երկակիությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "07",
+   "scene": "DotProductToTransformSymbol",
+   "code": true,
+   "from": 156,
+   "to": 168,
+   "still": 166,
+   "panel": "full",
+   "texts": [
+    [
+     "Dot product",
+     "Սկալյար արտադրյալ"
+    ],
+    [
+     "Transform",
+     "Ձևափոխություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "08",
+   "scene": "MathematicalWild",
+   "code": true,
+   "from": 168,
+   "to": 184,
+   "still": 178,
+   "panel": "full",
+   "texts": [
+    [
+     "In the mathematical wild",
+     "Մաթեմատիկայի վայրի բնության մեջ"
+    ],
+    [
+     "Some linear transformation to the number line",
+     "Ինչ-որ գծային ձևափոխություն դեպի թվային ուղիղ"
+    ],
+    [
+     "Dual vector",
+     "Երկակի վեկտոր"
+    ]
+   ],
+   "note": "Again at 6:28"
+  },
+  {
+   "n": "09",
+   "scene": "ThreeStepPlan",
+   "code": true,
+   "from": 192,
+   "to": 224,
+   "still": 214,
+   "panel": "full",
+   "texts": [
+    [
+     "The plan",
+     "Պլանը"
+    ],
+    [
+     "1. Define a 3d-to-1d linear transformation in terms of v and w",
+     "1. Սահմանել եռաչափից միաչափ գծային ձևափոխություն v և w վեկտորների միջոցով"
+    ],
+    [
+     "2. Find its dual vector",
+     "2. Գտնել դրա երկակի վեկտորը"
+    ],
+    [
+     "3. Show that this dual is v × w",
+     "3. Ցույց տալ, որ այդ երկակին հենց v × w վեկտորն է"
+    ],
+    [
+     "Linear transformation",
+     "Գծային ձևափոխություն"
+    ]
+   ],
+   "note": "Again at 11:43, 12:04 and 12:40"
+  },
+  {
+   "n": "10",
+   "scene": "DefineDualTransform",
+   "code": true,
+   "from": 260,
+   "to": 560,
+   "still": 281,
+   "panel": "left",
+   "texts": [
+    [
+     "What a student might think",
+     "Ինչ կարող է մտածել ուսանողը"
+    ],
+    [
+     "Not the real cross product",
+     "Սա իրական վեկտորական արտադրյալը չէ"
+    ],
+    [
+     "Number",
+     "Թիվ"
+    ],
+    [
+     "Variable",
+     "Փոփոխական"
+    ],
+    [
+     "This function is linear",
+     "Այս ֆունկցիան գծային է"
+    ],
+    [
+     "1 × 3 matrix encoding the 3d-to-1d linear transformation",
+     "1 × 3 մատրից, որը նկարագրում է եռաչափից միաչափ գծային ձևափոխությունը"
+    ],
+    [
+     "What vector p has the property that",
+     "Ո՞ր p վեկտորն ունի այն հատկությունը, որ"
+    ],
+    [
+     "uvw",
+     "uvw"
+    ],
+    [
+     "xyz",
+     "xyz"
+    ]
+   ],
+   "note": "One long scene, used in pieces from 4:20 to 9:20 and again later. On the right stands 3D footage"
+  },
+  {
+   "n": "11",
+   "scene": "WhyAreWeDoingThis",
+   "code": true,
+   "from": 356,
+   "to": 374.5,
+   "still": 365,
+   "panel": "full",
+   "texts": [
+    [
+     "Um...why are we doing this?",
+     "Հըմ... իսկ ինչո՞ւ ենք սա անում"
+    ]
+   ],
+   "note": "In the upper left corner stands a part of the scene before"
+  },
+  {
+   "n": "12",
+   "scene": "NowForTheCoolPart",
+   "code": true,
+   "from": 560,
+   "to": 576,
+   "still": 574,
+   "panel": "full",
+   "texts": [
+    [
+     "Now for the cool part",
+     "Իսկ հիմա՝ ամենահետաքրքիրը"
+    ],
+    [
+     "Let's answer the same question, but this time geometrically",
+     "Պատասխանենք նույն հարցին, բայց այս անգամ երկրաչափորեն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "13",
+   "scene": "DotProductWords",
+   "code": true,
+   "from": 595,
+   "to": 612.5,
+   "still": 610,
+   "panel": "inset",
+   "texts": [
+    [
+     "(Length of projection)",
+     "(Պրոյեկցիայի երկարությունը)"
+    ],
+    [
+     "(Length of p)",
+     "( վեկտորի երկարությունը)"
+    ],
+    [
+     "xyz",
+     "xyz"
+    ]
+   ],
+   "note": "Upper left, over the 3D footage"
+  },
+  {
+   "n": "14",
+   "scene": "GeometricVolumeWords",
+   "code": true,
+   "from": 620,
+   "to": 652,
+   "still": 636,
+   "panel": "inset",
+   "texts": [
+    [
+     "(Area of parallelogram)×",
+     "(Զուգահեռագծի մակերեսը)"
+    ],
+    [
+     "(Component of [x y z] perpendicular to v and w)",
+     "-ի բաղադրիչը, որն ուղղահայաց է և վեկտորներին)"
+    ],
+    [
+     "xyz",
+     "xyz"
+    ]
+   ],
+   "note": "At the top, over the 3D footage"
+  },
+  {
+   "n": "15",
+   "scene": "CrossVectorEmphasisWords",
+   "code": true,
+   "from": 654,
+   "to": 666,
+   "still": 658,
+   "panel": "inset",
+   "texts": [
+    [
+     "Perpendicular to v and w",
+     "Ուղղահայաց է և վեկտորներին"
+    ],
+    [
+     "Length = (Area of parallelogram)",
+     "Երկարությունը զուգահեռագծի մակերեսը"
+    ]
+   ],
+   "note": "At the top, over the 3D footage"
+  },
+  {
+   "n": "16",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 766,
+   "to": 789.9,
+   "still": 770,
+   "panel": "title",
+   "texts": [
+    [
+     "Next video: Change of basis",
+     "Հաջորդ տեսանյութը. «Հենքի փոփոխություն»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ButWeCanDoBetter",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "But we can do better than that",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDTripleCrossProduct",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDMovingVariableVector",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDMovingVariableVectorWithCrossShowing",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDDotProductProjection",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDProjectToPerpendicular",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "WriteXYZ",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "xyz",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDDotProductWithCross",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ChangeOfBasisPreview",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  }
+ ]
+}

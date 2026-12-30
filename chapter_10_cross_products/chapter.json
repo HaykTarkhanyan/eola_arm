@@ -1,0 +1,573 @@
+{
+ "number": 10,
+ "title": "cross products",
+ "youtube": "https://www.youtube.com/watch?v=eu6i7WJeinw",
+ "published": "2016-09-01",
+ "source": "chapter8",
+ "commit": "d101b9b1906e870983d95eb6d046909716c9df5e",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 4,
+   "to": 9.7,
+   "still": 9,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Every dimension is special.\"",
+     "«Ամեն չափողականություն յուրահատուկ է»։"
+    ],
+    [
+     "-Jeff Lagarias",
+     "-Ջեֆ Լագարիաս"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "LastVideo",
+   "code": true,
+   "from": 9.3,
+   "to": 19,
+   "still": 14,
+   "panel": "title",
+   "texts": [
+    [
+     "Last video: Dot products and duality",
+     "Նախորդ տեսանյութը. «Սկալյար արտադրյալ և երկակիություն»"
+    ]
+   ],
+   "note": "The frame shows scene 08 of chapter 9 (GeometricInterpretation), which has text: put the Armenian clip there"
+  },
+  {
+   "n": "",
+   "scene": "DoTheSameForCross",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Let's do the same for",
+     ""
+    ],
+    [
+     "cross products",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "03",
+   "scene": "ListSteps",
+   "code": true,
+   "from": 18.5,
+   "to": 41,
+   "still": 26.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Two part chapter",
+     "Երկու տեսանյութ այս թեմայով"
+    ],
+    [
+     "This video: Standard introduction",
+     "Այս տեսանյութը. սովորական ներածություն"
+    ],
+    [
+     "Next video: Deeper understanding with linear transformations",
+     "Հաջորդ տեսանյութը. ավելի խորը պատկերացում գծային ձևափոխությունների միջոցով"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "04",
+   "scene": "SimpleDefine2dCrossProduct",
+   "code": true,
+   "from": 41,
+   "to": 101,
+   "still": 88,
+   "panel": "full",
+   "texts": [
+    [
+     "Area of parallelogram",
+     "Զուգահեռագծի մակերեսը"
+    ],
+    [
+     "Positive",
+     "Դրական"
+    ],
+    [
+     "Negative",
+     "Բացասական"
+    ]
+   ],
+   "note": "Shown again at 1:55, with the scene of the basis vectors small in the lower left corner"
+  },
+  {
+   "n": "",
+   "scene": "CrossBasisVectors",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "05",
+   "scene": "VisualExample",
+   "code": true,
+   "from": 121.5,
+   "to": 136,
+   "still": 128,
+   "panel": "full",
+   "texts": [
+    [
+     "Area of parallelogram",
+     "Զուգահեռագծի մակերեսը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "06",
+   "scene": "HowDoYouCompute",
+   "code": true,
+   "from": 135.5,
+   "to": 140.5,
+   "still": 139,
+   "panel": "full",
+   "texts": [
+    [
+     "How do you compute this?",
+     "Իսկ ինչպե՞ս հաշվել սա"
+    ]
+   ],
+   "note": "Same words as in chapter 6"
+  },
+  {
+   "n": "",
+   "scene": "ContrastDotAndCross",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Dot",
+     ""
+    ],
+    [
+     "Cross",
+     ""
+    ],
+    [
+     "%s product",
+     ""
+    ],
+    [
+     "Only 3d",
+     ""
+    ],
+    [
+     "Vector",
+     ""
+    ],
+    [
+     "Number",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "07",
+   "scene": "PrereqDeterminant",
+   "code": true,
+   "from": 140,
+   "to": 157.5,
+   "still": 145,
+   "panel": "title",
+   "texts": [
+    [
+     "Prerequisite: Understanding determinants",
+     "Նախապես պետք է հասկանալ, թե ինչ է որոշիչը"
+    ]
+   ],
+   "note": "The frame shows scene 10 of chapter 6 (NameDeterminant), which has text: put the Armenian clip there. From 2:30 it shows 3D footage without words"
+  },
+  {
+   "n": "08",
+   "scene": "Define2dCrossProduct",
+   "code": true,
+   "from": 157,
+   "to": 224.2,
+   "still": 219,
+   "panel": "full",
+   "texts": [
+    [
+     "* See \"Note on conventions\" in description",
+     "* Տե՛ս «Նշանակումների մասին» բաժինը նկարագրության մեջ"
+    ],
+    [
+     "Linear transformation",
+     "Գծային ձևափոխություն"
+    ],
+    [
+     "Where î lands",
+     "î-ն գնում է այստեղ"
+    ],
+    [
+     "Area of this parallelogram",
+     "Այս զուգահեռագծի մակերեսը"
+    ],
+    [
+     "v × w is ...",
+     "v × w-ն ... է"
+    ],
+    [
+     "positive",
+     "դրական"
+    ],
+    [
+     "negative",
+     "բացասական"
+    ]
+   ],
+   "note": "Three parts of the clip are cut in his video: where î and ĵ land, \"v × w is positive\", and the end, where v and w change places. The red remark points to the video description"
+  },
+  {
+   "n": "",
+   "scene": "TwoDCrossProductExample",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, only \"det\" and formulas: cut it from the original"
+  },
+  {
+   "n": "09",
+   "scene": "PlayAround",
+   "code": true,
+   "from": 251,
+   "to": 259.5,
+   "still": 255,
+   "panel": "full",
+   "texts": [
+    [
+     "Play with the idea if you wish to understand it",
+     "Խաղացեք այս գաղափարի հետ, եթե ուզում եք այն հասկանալ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "10",
+   "scene": "BiggerWhenPerpendicular",
+   "code": true,
+   "from": 259,
+   "to": 277.3,
+   "still": 266,
+   "panel": "full",
+   "texts": [
+    [
+     "More perpendicular",
+     "Գրեթե ուղղահայաց"
+    ],
+    [
+     "Similar direction",
+     "Նման ուղղություններ"
+    ],
+    [
+     "v × w is bigger",
+     "v × w-ն մեծ է"
+    ],
+    [
+     "smaller",
+     "փոքր է"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ScalingRule",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "11",
+   "scene": "TechnicallyNotTheDotProduct",
+   "code": true,
+   "from": 297.5,
+   "to": 308.5,
+   "still": 305,
+   "panel": "full",
+   "texts": [
+    [
+     "That was technically not the cross product",
+     "Խիստ ասած՝ սա դեռ վեկտորական արտադրյալը չէր"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDShowParallelogramAndCrossProductVector",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "12",
+   "scene": "WriteAreaOfParallelogram",
+   "code": true,
+   "from": 316.5,
+   "to": 329,
+   "still": 326,
+   "panel": "left",
+   "texts": [
+    [
+     "Area of parallelogram = 2.5",
+     "Զուգահեռագծի մակերեսը = 2,5"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "13",
+   "scene": "WriteCrossProductProperties",
+   "code": true,
+   "from": 328.5,
+   "to": 351,
+   "still": 345,
+   "panel": "left",
+   "texts": [
+    [
+     "vector",
+     "վեկտոր"
+    ],
+    [
+     "With length 2.5",
+     "Երկարությունը՝ 2,5"
+    ],
+    [
+     "Perpendicular to the parallelogram",
+     "Ուղղահայաց է զուգահեռագծին"
+    ],
+    [
+     "vwp",
+     "vwp"
+    ]
+   ],
+   "note": "The last two lines are the ones in his video, his file has others. Shown again at 7:42"
+  },
+  {
+   "n": "",
+   "scene": "CrossProductRightHandRule",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "14",
+   "scene": "LabelingExampleVectors",
+   "code": true,
+   "from": 368,
+   "to": 405,
+   "still": 383.5,
+   "panel": "inset",
+   "texts": [
+    [
+     "Area = 4",
+     "Մակերեսը = 4"
+    ],
+    [
+     "vw",
+     "vw"
+    ]
+   ],
+   "note": "Only the part with the word is needed (6:20 to 6:29). It lies over 3D footage, below the square. The formulas before and after it have no words"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDTwoPossiblePerpendicularVectors",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDCrossProductExample",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ShowCrossProductFormula",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "negative",
+     ""
+    ],
+    [
+     "positive",
+     ""
+    ]
+   ],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "15",
+   "scene": "ThisGetsWeird",
+   "code": true,
+   "from": 415.5,
+   "to": 419.2,
+   "still": 418,
+   "panel": "full",
+   "texts": [
+    [
+     "This gets weird...",
+     "Հիմա մի քիչ տարօրինակ կլինի..."
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "16",
+   "scene": "DeterminantTrick",
+   "code": true,
+   "from": 419,
+   "to": 461.6,
+   "still": 460,
+   "panel": "full",
+   "texts": [
+    [
+     "* See \"Note on conventions\" in description",
+     "* Տե՛ս «Նշանակումների մասին» բաժինը նկարագրության մեջ"
+    ],
+    [
+     "Some number",
+     "Ինչ-որ թիվ"
+    ]
+   ],
+   "note": "Shown again at 7:58. The red remark (7:15) points to the video description"
+  },
+  {
+   "n": "17",
+   "scene": "ThereIsAReason",
+   "code": true,
+   "from": 471.2,
+   "to": 478.5,
+   "still": 474.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Sure, it's a notational trick",
+     "Այո, սա պարզապես նշանակումների հնարք է"
+    ],
+    [
+     "but there is a reason for doing it",
+     "բայց դա անելու պատճառ կա"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "18",
+   "scene": "RememberDuality",
+   "code": true,
+   "from": 487,
+   "to": 493.4,
+   "still": 491,
+   "panel": "full",
+   "texts": [
+    [
+     "Remember duality?",
+     "Հիշո՞ւմ եք երկակիությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "19",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 492.8,
+   "to": 533,
+   "still": 520,
+   "panel": "title",
+   "texts": [
+    [
+     "Next video: Cross products in the light of linear transformations",
+     "Հաջորդ տեսանյութը. «Վեկտորական արտադրյալը գծային ձևափոխությունների տեսանկյունից»"
+    ]
+   ],
+   "note": "Same words as at the end of chapter 9"
+  },
+  {
+   "n": "20",
+   "scene": "CrossAndDualWords",
+   "code": true,
+   "from": 495,
+   "to": 533,
+   "still": 512,
+   "panel": "inset",
+   "texts": [
+    [
+     "Vector:",
+     "Վեկտոր՝"
+    ],
+    [
+     "Dual transform:",
+     "Երկակի ձևափոխություն՝"
+    ],
+    [
+     "vwp",
+     "vwp"
+    ]
+   ],
+   "note": "On the left inside the frame of the next video, next to 3D footage"
+  }
+ ]
+}

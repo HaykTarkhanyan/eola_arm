@@ -112,8 +112,14 @@ def main():
     write_new(folder / "team_sheets.md", team_sheets(args.number))
 
     if not args.no_video and not (folder / "original" / "original.mp4").exists():
-        subprocess.run(["yt-dlp", "-q", "--no-warnings", "-N", "4", "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]", "--merge-output-format", "mp4",
-                        "-o", str(folder / "original" / "original.%(ext)s"), f"https://www.youtube.com/watch?v={video}"], check=True)
+        # Picture and sound in two calls, one connection each: YouTube refused the sound (403) when both came in one call, and blocked
+        # everything for two hours ("confirm you're not a bot") after several connections at once
+        folder_o = folder / "original"
+        for name, wanted in ("picture", "bv*[height<=1080][ext=mp4]"), ("sound", "ba[ext=m4a]"):
+            subprocess.run(["yt-dlp", "-q", "--no-warnings", "-N", "1", "-f", wanted, "-o", str(folder_o / f"{name}.%(ext)s"),
+                            f"https://www.youtube.com/watch?v={video}"], check=True)
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(folder_o / "picture.mp4"), "-i", str(folder_o / "sound.m4a"),
+                        "-map", "0:v", "-map", "1:a", "-c", "copy", str(folder_o / "original.mp4")], check=True)
 
     print(f"\n{folder}")
     print(f"scenes: {len(scenes)}, with code: {sum(s['code'] for s in scenes)}, with English text: {sum(bool(s['texts']) for s in scenes)}")

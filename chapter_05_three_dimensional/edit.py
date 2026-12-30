@@ -24,16 +24,16 @@ from assemble import SR, Beside, Shot, render, sound, still, voice_track
 # --- Voice: name, from, to (seconds of the recording), pause after it. Beginnings are cut after the breath, just before the word.
 VOICE = [
     ("01", 10.38, 15.33, 0.75),      # Ողջույն բոլորին ... ծանոթագրության կարգի մի բան
-    ("02", 71.14, 82.95, 0.55),      # Նախորդ երկու տեսանյութերում: third take, the first two have slips
+    ("02", 71.14, 83.00, 0.50),      # Նախորդ երկու տեսանյութերում: third take, the first two have slips
     ("03", 83.86, 88.50, 0.40),      # Ընդհանուր առմամբ
     ("04", 88.95, 89.64, 0.28),      # Ինչո՞ւ
-    ("05", 89.97, 102.42, 0.12),     # Առաջին հերթին ... երկչափ տարածության մեջ: first take
+    ("05", 89.97, 102.53, 0.10),     # Առաջին հերթին ... երկչափ տարածության մեջ: first take
     ("06", 121.92, 126.52, 0.80),    # և դրանց շատ հեշտությամբ ...: second take, the first one breaks off here
     ("07", 158.98, 166.50, 0.75),    # Ամեն դեպքում ... հարթությունից: last take
     ("08", 167.27, 173.87, 0.80),    # Օրինակի համար
     ("09", 180.68, 193.93, 0.45),    # Այն կարող ենք պատկերել: third start
     ("10", 288.50, 298.06, 0.30),    # Եվ ճիշտ այնպես: last take
-    ("11", 298.36, 314.42, 0.70),    # Եվ փաստորեն
+    ("11", 298.36, 314.55, 0.57),    # Եվ փաստորեն
     ("12", 331.27, 335.85, 0.35),    # Այս դեպքում մենք ունենք երեք: third take
     ("13", 336.12, 338.58, 0.35),    # իքսերի ... ի
     ("14", 338.95, 347.30, 0.80),    # իգրեկների ... ժի, և մեր նոր բարեկամ ... կա
@@ -51,7 +51,7 @@ VOICE = [
     ("27", 736.26, 748.47, 0.75),    # Եվ ամենակարևորը: second start
     ("28", 749.18, 759.27, 0.90),    # Այսպիսով
     ("29", 760.84, 765.04, 0.50),    # Նման եղանակով
-    ("30", 765.64, 771.84, 0.45),    # Եթե ունենք երկու 3x3
+    ("30", 765.64, 771.92, 0.37),    # Եթե ունենք երկու 3x3
     ("31", 772.22, 779.20, 0.75),    # Սկզբում ... հետո
     ("32", 781.86, 790.32, 0.45),    # Պարզվում է
     ("33", 795.10, 806.45, 0.80),    # Քանզի: second start
@@ -118,6 +118,7 @@ class SmallProduct:
 class ThoughtCloud:
     """Grant's 3D footage in place of the green."""
     def __init__(self, began): self.g, self.began = Beside(F["grant"], 46.9, 51.7, SIZE), began
+    def close(self): self.g.close()
 
     def __call__(self, f, t, s):
         v = f.astype(np.float32); green = np.clip((v[:, :, 1]-np.maximum(v[:, :, 0], v[:, :, 2]))/255*1.05, 0, 1); green[Y(.5):] = 0
@@ -130,6 +131,7 @@ class ThoughtCloud:
 class InsideFrame:
     """The beginning of the next video inside the blue frame."""
     def __init__(self): self.d = Beside(F["determinant"], 0, 9, SIZE)
+    def close(self): self.d.close()
 
     def __call__(self, f, t, s):
         k = ramp(t, 1.2, 1.7)
@@ -139,6 +141,7 @@ class InsideFrame:
         return f
 
 
+# 177.25 and 259.65: before that his own dissolves still show the English labels of the scene before.
 # --- Picture: start in the new video, source, [(when, second of the source)], options. A shot lasts until the next one starts.
 teacher, plane = LOGO+QUOTE, at("02")-0.35
 grid, vector = at("09")-0.3, at("10", 295.3)
@@ -152,7 +155,7 @@ P = [
  # 10 s more voice than picture: the clip from chapter 4 runs on (î and ĵ are written down) instead of freezing. 10.4-12.4 stand still and are skipped
  (at("04")-0.2, "composition", [(at("04")-0.2, 0), (at("04")+10.2, 10.4), (at("04")+10.2, 12.4), (at("06", 126.6), 21.2)], dict(note="composition, then where i and j land")),
  (at("07")-0.35, "flatland", [(at("07")-0.35, 0.1), (at("07")+1.6, 2.05), (at("07")+1.6, 3.2), (at("07")+4.3, 5.9)], dict(note="out of flatland", cloud=True)),
- (at("08")-0.3, "symbolic", [(at("08")-0.3, 0), (at("08")+7.6, 7.9)], dict(note="input, output")),
+ (at("08")-0.3, "symbolic", [(at("08")-0.3, 0), (at("08", 170.4), 3.4), (at("08", 170.4), 3.95), (at("08", 173.0), 7.0), (at("08", 173.9), 7.9)], dict(note="input, output")),
  (grid, "grant", [(grid, 60.4), (at("09", 183.6), 63.4), (vector, 78.72)], dict(note="grid is bent", smooth=True)),
  (vector, "grant", [(vector, 78.85), (at("11", 301.6), 82.0), (at("11", 304.6), 84.6), (basis, 88.35)], dict(note="a vector and where it lands", smooth=True, words=True)),
  (basis, "grant", [(basis, 88.35), (basis+0.8, 89.1), (at("13"), 98.2), (at("14"), 101.2), (at("14", 342.2), 104.3), (end("14")+0.4, 108.3)], dict(note="i, j, k are named", smooth=True)),
@@ -164,7 +167,7 @@ P = [
  (at("21")-0.3, "grant", [(at("21")-0.3, 144.8), (at("21", 647.0), 145.3), (at("21", 650.9), 149.0), (at("22")-0.1, 149.85), (at("23")-0.1, 154.3), (at("24")-0.1, 160.9), (at("25")-0.35, 168.8)],
   dict(note="i, j, k turn, then the matrix", smooth=True)),
  (at("25")-0.35, "matrix_vector", [(at("25")-0.35, 0), (at("25")+3.8, 4.15)], dict(note="matrix times vector, held")),
- (at("26")-0.2, "grant", [(at("26")-0.2, 176.75), (at("26")+1.4, 178.0), (at("26")+4.3, 179.2), (at("26")+7.5, 181.6), (at("27"), 185.1)], dict(note="scale and add", smooth=True)),
+ (at("26")-0.2, "grant", [(at("26")-0.2, 177.25), (at("26")+1.4, 178.0), (at("26")+4.3, 179.2), (at("26")+7.5, 181.6), (at("27"), 185.1)], dict(note="scale and add", smooth=True)),
  (at("27"), "grant", [(at("27"), 185.1), (at("28")-0.3, 196.7)], dict(note="the same after the transformation", smooth=True)),
  (at("28")-0.3, "matrix_vector", [(at("28")-0.3, 4.1), (at("28")+1.6, 4.2), (at("29")-0.3, 14.0)], dict(note="columns times coordinates")),
  (at("29")-0.3, "two_matrices", [(at("29")-0.3, 0), (at("30")-0.2, 0), (at("30")+6.4, 6.6)], dict(note="two matrices")),
@@ -173,7 +176,7 @@ P = [
  (at("33")-0.15, "grant", [(at("33")-0.15, 230.9), (at("33")+3.4, 234.45), (at("33")+6.2, 237.25), (at("33", 802.5), 237.3)], dict(note="one turn, waits while it stands still")),
  (at("33", 802.5), "grant", [(at("33", 802.5), 237.4), (at("34")-0.3, 241.8)], dict(note="the same turn in simple steps", smooth=True)),
  (at("34")-0.3, "two_matrices", [(at("34")-0.3, 6.6), (at("34")-0.2, 6.7)], dict(note="numbers, held")),
- (at("35", 849.0), "grant", [(at("35", 849.0), 259.0), (at("35", 854.4), 264.4)], dict(note="two transformations in space")),
+ (at("35", 849.0), "grant", [(at("35", 849.0), 259.65), (at("35", 854.4), 264.4)], dict(note="two transformations in space")),
  (at("35", 854.4), "two_matrices", [(at("35", 854.4), 6.7), (at("35", 854.5), 6.8)], dict(note="numbers")),
  (at("36")-0.5, "next", [(at("36")-0.5, 0), (at("36")+1.4, 1.9)], dict(note="next video", inside=True, fade_out=1.0)),
 ]

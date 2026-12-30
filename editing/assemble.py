@@ -74,11 +74,13 @@ def frames(path, start, stop, size):
     p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{max(0, (first-0.25)/f):.5f}", "-i", str(path), "-an", "-vf", f"scale={w}:{h}:flags=area",
                           "-frames:v", str(int((stop-start)*f)+4), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     k = first
-    while True:
-        b = p.stdout.read(w*h*3)
-        if len(b) < w*h*3: break
-        yield k/f, np.frombuffer(b, np.uint8).reshape(h, w, 3); k += 1
-    p.stdout.close(); p.wait()
+    try:
+        while True:
+            b = p.stdout.read(w*h*3)
+            if len(b) < w*h*3: break
+            yield k/f, np.frombuffer(b, np.uint8).reshape(h, w, 3); k += 1
+    finally:                                         # also when the reader is closed before the end, or ffmpeg would wait for ever
+        p.kill(); p.stdout.close(); p.wait()
 
 
 def render(shots, sources, audio, dest, size, crf=20, preset="veryfast"):
@@ -105,6 +107,7 @@ def render(shots, sources, audio, dest, size, crf=20, preset="veryfast"):
             k = min(1, (tt+1/FPS)/s.fade_in if s.fade_in else 1, (s.length-tt)/s.fade_out if s.fade_out else 1)
             enc.stdin.write((img if k >= 1 else (img*max(k, 0)).astype(np.uint8)).tobytes())
         reader.close(); done += n; began += s.length
+        if hasattr(s.draw, "close"): s.draw.close()
         print(f"  shot {i+1}/{len(shots)} at {began-s.length:6.1f} s, {s.length:5.1f} s  {s.note}", flush=True)
     enc.stdin.close()
     if enc.wait(): raise SystemExit("ffmpeg failed")
@@ -113,7 +116,9 @@ def render(shots, sources, audio, dest, size, crf=20, preset="veryfast"):
 
 def still(path, sec, size):
     """One frame of a source."""
-    return next(frames(path, sec, sec+0.1, size))[1]
+    reader = frames(path, sec, sec+0.1, size)
+    try: return next(reader)[1].copy()
+    finally: reader.close()
 
 
 class Beside:
@@ -124,3 +129,5 @@ class Beside:
     def picture(self, s):
         while self.ahead is not None and self.ahead[0] <= s+1e-3: self.now, self.ahead = self.ahead, next(self.read, None)
         return self.now[1]
+
+    def close(self): self.read.close()

@@ -40,7 +40,7 @@ rng = np.random.default_rng(509); X = int(0.06*SR); out = np.zeros(0, np.float32
 t = np.linspace(0, np.pi/2, X, dtype=np.float32)
 while len(out) < want*SR:
     for k in rng.permutation(len(good)):
-        if k == last: continue
+        if k == last and len(good) > 1: continue
         last = k; a, b = good[k]; p = x[a*H:b*H].copy()
         p *= 10**((room-np.median(e[a:b]))/20)
         if len(p) < 3*X: continue

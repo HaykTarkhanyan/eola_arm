@@ -1,0 +1,905 @@
+{
+ "number": 6,
+ "title": "determinant",
+ "youtube": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
+ "published": "2016-08-10",
+ "source": "chapter5",
+ "commit": "e5747b3f3bef8b5be833d59516c4f3965143cea9",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 4.5,
+   "to": 11.5,
+   "still": 10,
+   "panel": "full",
+   "texts": [
+    [
+     "\"The purpose of computation is insight, not numbers.\"",
+     "«Հաշվարկի նպատակն ըմբռնումն է, ոչ թե թվերը»։"
+    ],
+    [
+     "-Richard Hamming",
+     "-Ռիչարդ Հեմինգ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "MovingForward",
+   "code": true,
+   "from": 12,
+   "to": 23,
+   "still": 17,
+   "panel": "full",
+   "texts": [
+    [
+     "Y'all know about linear transformations, right?",
+     "Գծային ձևափոխությունները արդեն գիտեք, չէ՞"
+    ]
+   ],
+   "note": "The green in the thought bubble is replaced by his footage in the edit"
+  },
+  {
+   "n": "03",
+   "scene": "StretchingTransformation",
+   "code": true,
+   "from": 23,
+   "to": 28,
+   "still": 26,
+   "panel": "full",
+   "texts": [
+    [
+     "Generally stretches space",
+     "Հիմնականում ձգում է տարածությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "04",
+   "scene": "SquishingTransformation",
+   "code": true,
+   "from": 28,
+   "to": 35,
+   "still": 33,
+   "panel": "full",
+   "texts": [
+    [
+     "Generally squishes space",
+     "Հիմնականում սեղմում է տարածությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "05",
+   "scene": "AskAboutStretching",
+   "code": true,
+   "from": 35,
+   "to": 39.5,
+   "still": 38,
+   "panel": "full",
+   "texts": [
+    [
+     "Exactly how much are things being stretched?",
+     "Կոնկրետ որքանո՞վ է ամեն ինչ ձգվում"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "06",
+   "scene": "AskAboutStretchingSpecifically",
+   "code": true,
+   "from": 39.5,
+   "to": 48,
+   "still": 46,
+   "panel": "full",
+   "texts": [
+    [
+     "How much are areas scaled?",
+     "Քանի՞ անգամ են մակերեսները փոխվում"
+    ],
+    [
+     "Area",
+     "Մակերես"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "07",
+   "scene": "DiagonalExampleWithSquare",
+   "code": true,
+   "from": 56,
+   "to": 79,
+   "still": 74,
+   "panel": "full",
+   "texts": [
+    [
+     "New area =",
+     "Նոր մակերեսը ="
+    ]
+   ],
+   "note": "Shown again at 8:13"
+  },
+  {
+   "n": "08",
+   "scene": "ShearExampleWithSquare",
+   "code": true,
+   "from": 88,
+   "to": 107,
+   "still": 101,
+   "panel": "full",
+   "texts": [
+    [
+     "New area =",
+     "Նոր մակերեսը ="
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "09",
+   "scene": "ThisSquareTellsEverything",
+   "code": true,
+   "from": 107,
+   "to": 115.5,
+   "still": 114,
+   "panel": "full",
+   "texts": [
+    [
+     "This square gives you everything you need.",
+     "Այս քառակուսին տալիս է այն ամենը, ինչ պետք է"
+    ]
+   ],
+   "note": "Shown again at 5:45"
+  },
+  {
+   "n": "10",
+   "scene": "NameDeterminant",
+   "code": true,
+   "from": 148,
+   "to": 159,
+   "still": 157,
+   "panel": "full",
+   "texts": [
+    [
+     "The \"determinant\" of a transformation",
+     "Ձևափոխության «որոշիչը»"
+    ]
+   ],
+   "note": "The same scene stands in the frame at the end of chapter 5"
+  },
+  {
+   "n": "11",
+   "scene": "SecondDeterminantExample",
+   "code": true,
+   "from": 159.5,
+   "to": 168,
+   "still": 167,
+   "panel": "full",
+   "texts": [
+    [
+     "The \"determinant\" of a transformation",
+     "Ձևափոխության «որոշիչը»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "12",
+   "scene": "DeterminantIsThree",
+   "code": true,
+   "from": 168,
+   "to": 179,
+   "still": 177,
+   "panel": "full",
+   "texts": [
+    [
+     "The \"determinant\" of a transformation",
+     "Ձևափոխության «որոշիչը»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "13",
+   "scene": "DeterminantIsOneHalf",
+   "code": true,
+   "from": 179,
+   "to": 187,
+   "still": 186,
+   "panel": "full",
+   "texts": [
+    [
+     "The \"determinant\" of a transformation",
+     "Ձևափոխության «որոշիչը»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "14",
+   "scene": "DeterminantIsZero",
+   "code": true,
+   "from": 187,
+   "to": 200,
+   "still": 198,
+   "panel": "full",
+   "texts": [
+    [
+     "The \"determinant\" of a transformation",
+     "Ձևափոխության «որոշիչը»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "15",
+   "scene": "SecondDeterminantIsZeroExamlpe",
+   "code": true,
+   "from": 200,
+   "to": 212,
+   "still": 210,
+   "panel": "full",
+   "texts": [
+    [
+     "The \"determinant\" of a transformation",
+     "Ձևափոխության «որոշիչը»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "16",
+   "scene": "WhatIveSaidSoFar",
+   "code": true,
+   "from": 223.5,
+   "to": 228.5,
+   "still": 226,
+   "panel": "full",
+   "texts": [
+    [
+     "What I've said so far is not quite right...",
+     "Մինչև հիմա ասածս այնքան էլ ճիշտ չէ..."
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "17",
+   "scene": "NegativeDeterminant",
+   "code": true,
+   "from": 228.5,
+   "to": 235.5,
+   "still": 234,
+   "panel": "full",
+   "texts": [
+    [
+     "How can you scale area by a negative number?",
+     "Ինչպե՞ս կարելի է մակերեսը բազմապատկել բացասական թվով"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "18",
+   "scene": "NegativeDeterminantTransformation",
+   "code": true,
+   "from": 236,
+   "to": 243.5,
+   "still": 242,
+   "panel": "full",
+   "texts": [
+    [
+     "Feels like flipping space",
+     "Կարծես շրջում է տարածությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "19",
+   "scene": "NegativeDeterminantTransformation2",
+   "code": true,
+   "from": 250,
+   "to": 256,
+   "still": 254,
+   "panel": "full",
+   "texts": [
+    [
+     "Feels like flipping space",
+     "Կարծես շրջում է տարածությունը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "20",
+   "scene": "IHatJHatOrientation",
+   "code": true,
+   "from": 256,
+   "to": 273,
+   "still": 270,
+   "panel": "full",
+   "texts": [
+    [
+     "j is to the left of i",
+     "j-ն i-ից ձախ է"
+    ],
+    [
+     "L(j) is to the right of L(i)",
+     "L(j)-ն L(i)-ից աջ է"
+    ],
+    [
+     "Orientation has been reversed",
+     "Կողմնորոշումը շրջվել է"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "21",
+   "scene": "WhyNegativeScaling",
+   "code": true,
+   "from": 297,
+   "to": 306.5,
+   "still": 304,
+   "panel": "full",
+   "texts": [
+    [
+     "Why does negative area relate to orientation-flipping?",
+     "Ի՞նչ կապ ունի բացասական մակերեսը կողմնորոշման շրջվելու հետ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "22",
+   "scene": "DeterminantGraphForRotatingIHat",
+   "code": true,
+   "from": 306.5,
+   "to": 332,
+   "still": 326,
+   "panel": "inset",
+   "texts": [
+    [
+     "Det",
+     "Որոշիչ"
+    ],
+    [
+     "time",
+     "ժամանակ"
+    ]
+   ],
+   "note": "Small, in the lower left corner over the rotating plane"
+  },
+  {
+   "n": "23",
+   "scene": "WhatAboutThreeDimensions",
+   "code": true,
+   "from": 332,
+   "to": 340,
+   "still": 336,
+   "panel": "full",
+   "texts": [
+    [
+     "What about 3D transformations?",
+     "Իսկ եռաչափ ձևափոխություննե՞րը"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "24",
+   "scene": "NameParallelepiped",
+   "code": true,
+   "from": 372,
+   "to": 383,
+   "still": 378,
+   "panel": "inset",
+   "texts": [
+    [
+     "\"Parallelepiped\"",
+     "«Զուգահեռանիստ»"
+    ]
+   ],
+   "note": "Upper left corner, over the 3D footage"
+  },
+  {
+   "n": "25",
+   "scene": "DeterminantIsVolumeOfParallelepiped",
+   "code": true,
+   "from": 383,
+   "to": 391.5,
+   "still": 390,
+   "panel": "inset",
+   "texts": [
+    [
+     "Volume of this parallelepiped",
+     "Այս զուգահեռանիստի ծավալը"
+    ]
+   ],
+   "note": "Upper left corner, over the 3D footage"
+  },
+  {
+   "n": "26",
+   "scene": "WriteZeroDeterminant",
+   "code": true,
+   "from": 403,
+   "to": 415,
+   "still": 410,
+   "panel": "left",
+   "texts": [
+    [
+     "Columns must be linearly dependent",
+     "Սյուներն անպայման գծորեն կախված են"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "27",
+   "scene": "AskAboutNegaive3DDeterminant",
+   "code": true,
+   "from": 415,
+   "to": 420,
+   "still": 418,
+   "panel": "full",
+   "texts": [
+    [
+     "What would det(M) < 0 mean?",
+     "Իսկ ի՞նչ կնշանակի det(M) < 0"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "28",
+   "scene": "AskHowToCompute",
+   "code": true,
+   "from": 452,
+   "to": 456.8,
+   "still": 455,
+   "panel": "full",
+   "texts": [
+    [
+     "How do you compute this?",
+     "Իսկ ինչպե՞ս հաշվել սա"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "29",
+   "scene": "ProductProperty",
+   "code": true,
+   "from": 559,
+   "to": 582,
+   "still": 578,
+   "panel": "full",
+   "texts": [
+    [
+     "Explain in one sentence",
+     "Բացատրեք մեկ նախադասությամբ"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "30",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 582,
+   "to": 602.7,
+   "still": 590,
+   "panel": "title",
+   "texts": [
+    [
+     "Next video: Inverse matrices, column space and null space",
+     "Հաջորդ տեսանյութը. «Հակադարձ մատրիցներ, սյուների տարածություն և միջուկ»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "31",
+   "scene": "LinearSystemTitle",
+   "code": true,
+   "from": 583.5,
+   "to": 590,
+   "still": 588,
+   "panel": "inset",
+   "texts": [
+    [
+     "\"Linear system of equations\"",
+     "«Գծային հավասարումների համակարգ»"
+    ]
+   ],
+   "note": "From his next chapter, shown inside the frame of the next video"
+  },
+  {
+   "n": "",
+   "scene": "Blob",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "RightHand",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "RightHandOutline",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "BeautyNowUsesLater",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Beauty now, uses later",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "DiagonalExample",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "New area $=$",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ShearExample",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "WhatHappensToOneSquareHappensToAll",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "BreakBlobIntoGridSquares",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "BreakBlobIntoGridSquaresGranular",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "BreakBlobIntoGridSquaresMoreGranular",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "BreakBlobIntoGridSquaresVeryGranular",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "NextFewVideos",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "UnderstandingBeforeApplication",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Just the visual understanding for now",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "FlipSpaceOver",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Front",
+     ""
+    ],
+    [
+     "Back",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  },
+  {
+   "n": "",
+   "scene": "RandyThinking",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThinkAboutFlippingPaper",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "WriteNegativeDeterminant",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "AltWriteNegativeDeterminant",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SlowlyRotateIHat",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "Transforming3DCube",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "Degenerate3DTransformation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "OrientationReversing3DTransformation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "RightHandRule",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "LeftHandRule",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "TwoDDeterminantFormula",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "ad-bc",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "TwoDDeterminantFormulaIntuition",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "FullFormulaExplanation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "ac/2",
+     ""
+    ],
+    [
+     "\\\\dfrac{bd}{2}",
+     ""
+    ],
+    [
+     "bc",
+     ""
+    ],
+    [
+     "=(a+b)(c+d)-ac-bd-2bc=ad-bc",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDDetFormula",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "abc",
+     ""
+    ],
+    [
+     "def",
+     ""
+    ],
+    [
+     "ghi",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "QuizTime",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Quiz time!",
+     ""
+    ]
+   ],
+   "note": "Not in his video"
+  }
+ ]
+}

@@ -22,8 +22,7 @@ code = "#!/usr/bin/env python2\n# -*- coding: utf-8 -*-\n" + code
 swap(r'"title" : "$90^\\circ$ rotation counterclockwise"', r'"title" : "$90^\\circ$ պտույտ ժամսլաքին հակառակ"')
 swap("""\"title" : "``Shear''\"""", r'"title" : "«Շեղում» \\\\ («սահք»)"')
 swap("Next video: Matrix multiplication as composition", "\\\\mbox{Հաջորդ տեսանյութը. «Մատրիցների արտադրյալը որպես համադրություն»}")
-swap("        rect.scale_to_fit_height(6)\n        rect.next_to(title, DOWN)\n\n        self.add(title)",
-     "        rect.scale_to_fit_height(6)\n        rect.next_to(title, DOWN)\n        title.scale(0.92)\n\n        self.add(title)")
+swap("        title.to_edge(UP)\n        rect = Rectangle(width = 16, height = 9, color = BLUE)", "        title.scale_to_fit_width(2*SPACE_WIDTH - 1.2)\n        title.to_edge(UP)\n        rect = Rectangle(width = 16, height = 9, color = BLUE)")
 # The numbers keep their size when they move into the matrix: match the height of the column, not its width
 swap("ApplyMethod(coords.replace, col)", "ApplyMethod(coords.replace, col, 1)")
 for name in "TextMobject", "TexMobject":

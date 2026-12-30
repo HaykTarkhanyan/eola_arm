@@ -338,6 +338,7 @@ class Prerequisites(Scene):
         chapter7 = TextMobject("\\centering Մաս $9$ \\\\ Սկալյար արտադրյալ \\\\ և երկակիություն")
 
         self.add(title)
+        Group(chapter5, chapter7).scale(0.75)
         for chapter, rect in (chapter5, left_rect), (chapter7, right_rect):
             if chapter.get_width() > rect.get_width():
                 chapter.scale_to_fit_width(rect.get_width())

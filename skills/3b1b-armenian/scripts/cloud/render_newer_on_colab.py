@@ -5,7 +5,9 @@ python3 render_newer_on_colab.py <chapter folder> <low|full> [--gpu] [--fps N] [
 
 The chapter's folder cloud/ holds setup_<year>.sh, patch_<year>.py and run_<year>.py. "extra_images" in chapter.json names pictures of
 our own that go into the machine's image folder. Output like render_on_colab.py: <chapter>/renders/hy_<low|full>/. Setup takes about 6 min.
+A long chapter goes in several runs with some scene names each: after 50 minutes a run only brings what is finished.
 """
+import json
 import sys
 import tarfile
 import tempfile
@@ -35,6 +37,8 @@ wanted = scenes or [s["scene"] for s in eola.numbered(config)]
 out = chapter / "renders" / f"hy_{quality}"
 out.mkdir(parents=True, exist_ok=True)
 (out / "summary.json").unlink(missing_ok=True)
+manifest_file = out / "manifest.json"
+earlier = json.loads(manifest_file.read_text(encoding="utf-8")) if manifest_file.exists() else {}   # clips of other runs of this chapter
 session = "newer_" + time.strftime("%H%M%S")
 archive = chapter / "renders" / f"{session}.tar"
 began, delivered, done, running = time.time(), set(), False, False
@@ -66,6 +70,8 @@ with tempfile.TemporaryDirectory() as name:
         else:
             say(f"machine {session} is LEFT RUNNING, its clips are not safe on this PC: fetch /content/out.tar with `colab download`, then `colab stop -s {session}`")
 
+if delivered:
+    manifest_file.write_text(json.dumps({**earlier, **json.loads(manifest_file.read_text(encoding="utf-8"))}, indent=1), encoding="utf-8")
 missing = [s for s in wanted if s not in delivered]
 for s in missing:
     print(f"  MISSING {s}, see {out / 'logs' / (s + '.log')}")

@@ -138,5 +138,8 @@ text("Next video: Change of basis", "Հաջորդ տեսանյութը. «Հեն
 for name in "TextMobject", "TexMobject":
     code = code.replace(name + "([", name + "(*[")
 
+# The longer title has three lines and must stay below the heading
+swap("        for chapter, rect in (chapter5, left_rect), (chapter7, right_rect):\n", "        Group(chapter5, chapter7).scale(0.75)\n        for chapter, rect in (chapter5, left_rect), (chapter7, right_rect):\n")
+
 (HERE / "chapter8p2_hy.py").write_text(code.rstrip() + "\n", encoding="utf-8", newline="\n")
 print("wrote chapter8p2_hy.py")

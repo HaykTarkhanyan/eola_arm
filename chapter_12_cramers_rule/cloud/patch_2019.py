@@ -55,6 +55,14 @@ replace("for_3b1b_videos/pi_creature_scene.py", "        animations = Scene.comp
 # Looking for a part of a text by its letters crashed when the text has a background rectangle, which is a part without letters
 replace("mobject/svg/tex_mobject.py", "for m in self.submobjects if test(tex, m.get_tex_string())", "for m in self.submobjects if isinstance(m, SingleStringTexMobject) and test(tex, m.get_tex_string())")
 
+# A label that is coloured after it got its dark background must not colour the background too. The scenes of April 2018 rely on that
+replace("mobject/shape_matchers.py", "    def get_fill_color(self):\n        return Color(self.color)\n", """    def set_fill(self, color=None, opacity=None, family=True):
+        return SurroundingRectangle.set_fill(self, None if color is None else BLACK, opacity, family)
+
+    def get_fill_color(self):
+        return Color(self.color)
+""")
+
 # The physics package makes \det read its brackets, so LaTeX stops at the lone "\det(" that scenes use to colour the parts
 replace("tex_template.tex", "\\usepackage{physics}\n", "\\let\\plaindet\\det\n\\usepackage{physics}\n\\let\\det\\plaindet\n")
 

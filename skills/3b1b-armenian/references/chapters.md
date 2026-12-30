@@ -4,7 +4,7 @@ Grant numbered his files differently from the playlist. `scripts/new_chapter.py`
 
 | Video | Title | File in `eola/` | Published | Commit | Scenes with code, of these with own text |
 |---|---|---|---|---|---|
-| 5 | Three-dimensional linear transformations | footnote.py | 2016-08-09 | 014b7bfd | 17. The team has clips for it in `drive_2/Chapter 5` |
+| 5 | Three-dimensional linear transformations | footnote.py | 2016-08-09 | e5747b3f (the file is the same as at 014b7bfd, but two scenes from chapters 4 and 6 need this library) | 17, 11 with text. Rough cut: `chapter_05_three_dimensional/` |
 | 6 | The determinant | chapter5.py | 2016-08-10 | e5747b3f | 56, 30 with own text |
 | 7 | Inverse matrices, column space and null space | chapter6.py | 2016-08-15 | 825ff127 | 68, 52 |
 | 8 | Nonsquare matrices | footnote2.py | 2016-08-16 | 15731dc9 | 18, 18. Done, `chapter_08_nonsquare/` |

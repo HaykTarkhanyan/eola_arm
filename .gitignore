@@ -8,6 +8,8 @@ voice_for_youtube/
 chapter_[0-9][0-9]_*/original/
 chapter_[0-9][0-9]_*/renders/
 chapter_[0-9][0-9]_*/clips/old/
+chapter_[0-9][0-9]_*/rough_*.mp4
+chapter_[0-9][0-9]_*/video_*.mp4
 chapter_[0-9][0-9]_*/review.html
 chapter_[0-9][0-9]_*/*.comments.json
 chapter_[0-9][0-9]_*/team_sheets.md

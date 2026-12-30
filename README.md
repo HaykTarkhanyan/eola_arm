@@ -12,9 +12,9 @@ Everything else comes from the original videos.
 |---|---|
 | 0 Preface, 1 Vectors | published |
 | 2 Linear combinations, span, basis | video finished in October 2025, not published. Code in `chapter2/` |
-| 3 Linear transformations | clips rendered. Code in `chapter_3_4/` and `chapter_3_final/` |
-| 4 Matrix multiplication | clips rendered. Code in `chapter_3_4/` |
-| 5 Three-dimensional transformations | clips rendered. Code in `chapter5 (footnote)/` |
+| 3 Linear transformations | voice recorded, clips rendered, not edited. Code in `chapter_3_4/` and `chapter_3_final/` |
+| 4 Matrix multiplication | clips rendered, voice not recorded. Code in `chapter_3_4/` |
+| 5 Three-dimensional transformations | rough cut being reviewed: `chapter_05_three_dimensional/`. The team's older code is in `chapter5 (footnote)/` |
 | 8 Nonsquare matrices | clips rendered, translation not reviewed yet: `chapter_08_nonsquare/` |
 | 6, 7, 9 to 16 | not started. 12 and 15 were made with a newer manim and need another setup |
 
@@ -25,6 +25,10 @@ It is written as a skill for Claude Code, and `SKILL.md` reads as instructions f
 the 2016 code needs Python 2.
 
 The way chapters 2 to 5 were made (a Linux machine with `texlive-full`) is described in `SETUP_armenian_text_in_manim.md`.
+
+## Editing
+
+`editing/` turns a voice recording, our clips and the original video into the finished video. See its README.
 
 ## On Aik's PC only
 

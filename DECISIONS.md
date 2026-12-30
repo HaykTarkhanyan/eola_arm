@@ -2,6 +2,16 @@
 
 Numbered, newest on top. Superseded entries stay, marked as such.
 
+## 3. The edit is decided by hand, sentence by sentence
+
+- **Date / status:** 2026-12-30, active.
+- **Decision:** where the Armenian voice is longer than Grant's picture, each place is judged separately: hold a still picture, slow a camera movement, let a
+  longer clip play, or show another fitting picture. The chapter's `edit.py` holds these choices and the scripts in `editing/` only carry them out. Gaps are
+  filled with room noise from the same recording.
+- **Why:** Aik: it "needs judgement not code". In the finished chapter 2, 7.6 % of the half seconds are completely silent, because its gaps have no room noise.
+- **Alternatives rejected:** a linear program that spread the extra time by cost, written and dropped the same day. Speeding up the voice.
+- **What would change this:** many chapters in a row where the hand-made choices follow the same rule.
+
 ## 2. This repo is the home of the whole project
 
 - **Date / status:** 2026-12-30, active.

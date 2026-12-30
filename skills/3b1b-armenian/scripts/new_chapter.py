@@ -23,7 +23,7 @@ TEAM = ROOT / "drive"
 # playlist number: slug, file in eola/, YouTube id, publish date, commit (the one closest to the publish date with all scenes,
 # checked 2026-12-30). 12 and 15 are missing on purpose: made in 2019 and 2021 with newer manim versions.
 CHAPTERS = {
-    5: ("three_dimensional", "footnote", "rHLEWRxRGiM", "2016-08-09", "014b7bfdef"),
+    5: ("three_dimensional", "footnote", "rHLEWRxRGiM", "2016-08-09", "e5747b3f3b"),
     6: ("determinant", "chapter5", "Ip3X9LOh2dk", "2016-08-10", "e5747b3f3bef8b5be833d59516c4f3965143cea9"),
     7: ("inverse_matrices", "chapter6", "uQhTuRlWMxw", "2016-08-15", "825ff127a517f35041b2def6efe29a8d6358cd4c"),
     8: ("nonsquare", "footnote2", "v8VSDg_WQlA", "2016-08-16", "15731dc9a22b32371de297c84d32a191dfd78667"),

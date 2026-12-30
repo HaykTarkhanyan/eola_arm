@@ -9,6 +9,8 @@ The scripts handle everything marked *(built in)*. The rest needs an eye.
 | `ImportError: ka_playgrounds...` | Grant's private folder, never committed | *(built in)* the import is commented out. A `NameError` afterwards means a scene really uses it: rebuild that part by hand |
 | `IOError: Broken pipe`, above it `width not divisible by 2` | Low quality was 853 pixels wide | *(built in)* 854 |
 | `ufunc 'divide' output ... same_kind` | Directions like `LEFT` were integer arrays | *(built in)* `dtype=float` |
+| `sequence item 0: expected string, list found` | The library of early August 2016 breaks on `TextMobject(["a", "b"])` | `TextMobject(*["a", "b"])`, see the end of chapter 5's `make_hy.py` |
+| "det" comes out in Armenian letters | Latin words in `TextMobject` | `\\textenglish{det}` |
 | `AssertionError` in `tex_mobject.py` | An Armenian string written as `u"..."` | Plain `"..."`. The team's older chapters use `u"..."` with a patched library; don't copy that |
 | `IOError: No file matching ...PiCreatures_x.svg` | A pose is missing | Get the SVG from github.com/CaftBotti/manim_pi_creatures. It must have exactly 6 `<path>` elements (eyes, pupils, body, mouth) |
 | `OSError: File exists: files/Tex` | Two workers created folders at once on a fresh machine | *(built in)* |

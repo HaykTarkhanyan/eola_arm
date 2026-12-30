@@ -1,0 +1,449 @@
+{
+ "number": 5,
+ "title": "three dimensional",
+ "youtube": "https://www.youtube.com/watch?v=rHLEWRxRGiM",
+ "published": "2016-08-09",
+ "source": "footnote",
+ "commit": "e5747b3f3bef8b5be833d59516c4f3965143cea9",
+ "original": "original/original.mp4",
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "OpeningQuote",
+   "code": true,
+   "from": 2.5,
+   "to": 12,
+   "still": 10,
+   "panel": "full",
+   "texts": [
+    [
+     "Lisa: Well, where's my dad? Frink: Well, it should be obvious to even the most dimwitted individual who holds an advanced degree in hyperbolic topology that Homer Simpson has stumbled into...(dramatic pause)... the third dimension.",
+     "Լիզա. Բա որտե՞ղ է հայրս։ Ֆրինք. Դե, ինչպես պարզ է հիպերբոլական տոպոլոգիայից գիտական աստիճան ունեցող անգամ ամենաթանձրամիտ անձնավորությանը, Հոմըր Սիմփսընը հայտնվել է... (դրամատիկ դադար)... եռաչափ տարածությունում։"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "02",
+   "scene": "QuickFootnote",
+   "code": true,
+   "from": 12,
+   "to": 18,
+   "still": 15.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Quick footnote here...",
+     "Մի փոքրիկ ծանոթագրություն..."
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "03",
+   "scene": "CompositionOfRotationAndShear",
+   "code": true,
+   "from": 34.9,
+   "to": 43.5,
+   "still": 43.2,
+   "panel": "full",
+   "texts": [
+    [
+     "\"Composition\" of a rotation and a shear",
+     "Պտույտի և շեղման «համադրություն»"
+    ]
+   ],
+   "note": "From Grant's chapter4.py"
+  },
+  {
+   "n": "04",
+   "scene": "PeakOutsideFlatland",
+   "code": true,
+   "from": 43.5,
+   "to": 50.5,
+   "still": 45.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Peak outside flatland",
+     "Դուրս գանք հարթությունից"
+    ]
+   ],
+   "note": "The green in the thought bubble is replaced by Grant's 3D footage in the edit"
+  },
+  {
+   "n": "05",
+   "scene": "SymbolicThreeDTransform",
+   "code": true,
+   "from": 50.5,
+   "to": 60.3,
+   "still": 58.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Three-dimensional transformation",
+     "Երեք չափանի ձևափոխություն"
+    ],
+    [
+     "Input",
+     "Մուտք"
+    ],
+    [
+     "Output",
+     "Ելք"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "06",
+   "scene": "InputWordOutputWord",
+   "code": true,
+   "from": 83,
+   "to": 87,
+   "still": 84.5,
+   "panel": "inset",
+   "texts": [
+    [
+     "Input",
+     "Մուտք"
+    ],
+    [
+     "Output",
+     "Ելք"
+    ]
+   ],
+   "note": "Two words laid over the 3D footage in the edit"
+  },
+  {
+   "n": "07",
+   "scene": "ShowMatrixVectorMultiplication",
+   "code": true,
+   "from": 169,
+   "to": 208.3,
+   "still": 206.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Transformation",
+     "Ձևափոխություն"
+    ],
+    [
+     "Input vector",
+     "Սկզբնական վեկտոր"
+    ],
+    [
+     "Output vector",
+     "Ստացված վեկտոր"
+    ],
+    [
+     "xyz",
+     "xyz"
+    ]
+   ],
+   "note": "Used twice: the beginning at 2:50, the rest at 3:18"
+  },
+  {
+   "n": "08",
+   "scene": "ShowMatrixMultiplication",
+   "code": true,
+   "from": 208.3,
+   "to": 271.5,
+   "still": 215,
+   "panel": "full",
+   "texts": [
+    [
+     "First transformation",
+     "Առաջին ձևափոխություն"
+    ],
+    [
+     "Second transformation",
+     "Երկրորդ ձևափոխություն"
+    ]
+   ],
+   "note": "Also small, over the 3D footage at 3:36"
+  },
+  {
+   "n": "09",
+   "scene": "ComputerGraphicsAndRobotics",
+   "code": true,
+   "from": 226.5,
+   "to": 231,
+   "still": 229.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Computer graphics",
+     "Համակարգչային գրաֆիկա"
+    ],
+    [
+     "Robotics",
+     "Ռոբոտաշինություն"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "10",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 271.5,
+   "to": 285.6,
+   "still": 280,
+   "panel": "full",
+   "texts": [
+    [
+     "Next video: The determinant",
+     "Հաջորդ տեսանյութը. «Որոշիչ»"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "11",
+   "scene": "NameDeterminant",
+   "code": true,
+   "from": 271.5,
+   "to": 285.6,
+   "still": 284,
+   "panel": "inset",
+   "texts": [
+    [
+     "The \"determinant\" of a transformation",
+     "Ձևափոխության «որոշիչը»"
+    ]
+   ],
+   "note": "From Grant's chapter5.py, shown inside the frame of the next video"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDLinearTransformExample",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SingleVectorToOutput",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "TransformOnlyBasisVectors",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "IHatJHatKHatWritten",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "PutTogether3x3Matrix",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "RotateSpaceAboutYAxis",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "RotateOnlyBasisVectorsAboutYAxis",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "PutTogetherRotationMatrix",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ScaleAndAddBeforeTransformation",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ShowVCoordinateMeaning",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ScaleAndAddAfterTransformation",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ShowVCoordinateMeaningAfterTransform",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ApplyTwoSuccessiveTransforms",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDRotation",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThreeDRotationBrokenUp",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SymbolicTwoDToThreeDTransform",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Two dimensions to three dimensions",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "SymbolicThreeDToTwoDTransform",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Three dimensions to two dimensions",
+     ""
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "QuestionsToPonder",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Questions to ponder",
+     ""
+    ],
+    [
+     "1. Can you visualize these transformations?",
+     ""
+    ],
+    [
+     "2. Can you represent them with matrices?",
+     ""
+    ],
+    [
+     "3. How many rows and columns?",
+     ""
+    ],
+    [
+     "4. When can you multiply these matrices?",
+     ""
+    ]
+   ],
+   "note": ""
+  }
+ ]
+}

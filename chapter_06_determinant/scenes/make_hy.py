@@ -40,15 +40,16 @@ swap('"-Richard Hamming"', '"-Ռիչարդ Հեմինգ"')
 
 # How much is space stretched
 text("Y'all know about linear transformations, right?", r"Գծային ձևափոխությունները \\\\ արդեն գիտեք, չէ՞")
-swap('"Generally stretches space"', '"Հիմնականում ձգում է տարածությունը"')
-swap('"Generally squishes space"', '"Հիմնականում սեղմում է տարածությունը"')
+swap('"Generally stretches space"', '"Հիմնականում ձգում է տարածությունը", scale_factor = 1.25')      # 1.5 runs off the picture
+swap('"Generally squishes space"', '"Հիմնականում սեղմում է տարածությունը", scale_factor = 1.25')
 text("Exactly how much are things being stretched?", r"Կոնկրետ որքանո՞վ է \\\\ ամեն ինչ ձգվում")
-swap('self.add_title(["How much are", "areas", "scaled?"])', 'self.add_title(TextMobject("Քանի՞ անգամ են", "մակերեսները", "փոխվում").scale(1.5))')
+swap('self.add_title(["How much are", "areas", "scaled?"])', 'self.add_title(TextMobject("Քանի՞ անգամ են", "մակերեսները", "փոխվում").scale(1.2))')
 swap("hma, areas, scaled = self.title.split()[1].split()", "background, hma, areas, scaled = self.title.split()")
-swap('TextMobject("Area")', 'TextMobject("Մակերես")')
+swap('TextMobject("Area")', 'TextMobject("Մակերես").scale(0.65)')      # to fit into the blob
 swap(r'"\\text{Area}"', r'"\\text{\\textarmenian{Մակերես}}"')
 swap('"Beauty now, uses later"', r'"Հիմա՝ գեղեցկությունը, \\\\ կիրառությունները՝ հետո"')
 swap('"New area $=$"', '"Նոր մակերեսը $=$"')
+swap("equation.arrange_submobjects(RIGHT, buff = 0.2)", "equation.arrange_submobjects(RIGHT, buff = 0.2)\n            equation.scale(0.8)")
 text("This square gives you everything you need.", r"Այս քառակուսին տալիս է \\\\ այն ամենը, ինչ պետք է")
 
 # The determinant. TextMobject instead of a list: this commit breaks on lists, and the title then has parts 0 (background), 1 and 2
@@ -63,6 +64,8 @@ text("How can you scale area by a negative number?", r"Ինչպե՞ս կարել
 swap('("Front", plane1), ("Back", plane2)', '("Առջևի կողմ", plane1), ("Հետևի կողմ", plane2)')
 swap('if word == "Back":', 'if word == "Հետևի կողմ":')
 swap('"Feels like flipping space"', '"Կարծես շրջում է տարածությունը"')
+# The library of this commit asks the labels for "expression", which its TexMobject no longer has
+swap("i_label, j_label = self.get_basis_vector_labels()", "i_label, j_label = self.get_basis_vector_labels()\n        i_label.expression, j_label.expression = i_label.args[0], j_label.args[0]")
 # "j is to the left of i" is "j i-from left is": i moves from the last place to the second, and its colour with it
 swap(r'''"$\\hat{\\jmath}$",
             "is to the",
@@ -109,7 +112,7 @@ code = code.rstrip() + '''
 class LinearSystemTitle(Scene):
     def construct(self):
         title = TextMobject("«Գծային հավասարումների համակարգ»")
-        title.scale(1.5)
+        title.scale_to_fit_width(2*SPACE_WIDTH - 2)
         title.to_edge(UP)
         self.play(Write(title))
         self.dither()

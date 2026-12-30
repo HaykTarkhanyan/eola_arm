@@ -121,7 +121,7 @@ class MovingForward(TeacherStudentsScene):
 class StretchingTransformation(LinearTransformationScene):
     def construct(self):
         self.setup()
-        self.add_title("Հիմնականում ձգում է տարածությունը")
+        self.add_title("Հիմնականում ձգում է տարածությունը", scale_factor = 1.25)
         self.apply_transposed_matrix([[3, 1], [-1, 2]])
         self.dither()
 
@@ -135,7 +135,7 @@ class SquishingTransformation(LinearTransformationScene):
     }
     def construct(self):
         self.setup()
-        self.add_title("Հիմնականում սեղմում է տարածությունը")
+        self.add_title("Հիմնականում սեղմում է տարածությունը", scale_factor = 1.25)
         self.apply_transposed_matrix([[1./2, -0.5], [1, 1./3]])
         self.dither()
 
@@ -155,12 +155,12 @@ class AskAboutStretching(LinearTransformationScene):
 class AskAboutStretchingSpecifically(LinearTransformationScene):
     def construct(self):
         self.setup()
-        self.add_title(TextMobject("Քանի՞ անգամ են", "մակերեսները", "փոխվում").scale(1.5))
+        self.add_title(TextMobject("Քանի՞ անգամ են", "մակերեսները", "փոխվում").scale(1.2))
         background, hma, areas, scaled = self.title.split()
         areas.highlight(YELLOW)
         blob = Blob().shift(UP+RIGHT)
 
-        label = TextMobject("Մակերես")
+        label = TextMobject("Մակերես").scale(0.65)
         label.highlight(YELLOW)
         label = VMobject(VectorizedPoint(label.get_left()), label)
         label.move_to(blob)
@@ -223,6 +223,7 @@ class DiagonalExample(LinearTransformationScene):
                 words, width_target, times, height_target, eq_det
             )
             equation.arrange_submobjects(RIGHT, buff = 0.2)
+            equation.scale(0.8)
             equation.next_to(self.square, UP, aligned_edge = LEFT)
             equation.shift(0.5*RIGHT)
             background_rect = BackgroundRectangle(equation)
@@ -567,6 +568,7 @@ class IHatJHatOrientation(NegativeDeterminantTransformation):
     def construct(self):
         self.setup()
         i_label, j_label = self.get_basis_vector_labels()
+        i_label.expression, j_label.expression = i_label.args[0], j_label.args[0]
         self.add_transformable_label(self.i_hat, i_label, color = X_COLOR)
         self.add_transformable_label(self.j_hat, j_label, color = Y_COLOR)
 
@@ -1131,7 +1133,7 @@ class NextVideo(Scene):
 class LinearSystemTitle(Scene):
     def construct(self):
         title = TextMobject("«Գծային հավասարումների համակարգ»")
-        title.scale(1.5)
+        title.scale_to_fit_width(2*SPACE_WIDTH - 2)
         title.to_edge(UP)
         self.play(Write(title))
         self.dither()

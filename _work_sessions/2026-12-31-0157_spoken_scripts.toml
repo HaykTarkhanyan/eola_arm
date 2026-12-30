@@ -1,19 +1,47 @@
-title = "Spoken scripts for chapters 7, 8, 9 and 11 to 16"
+title = "Every chapter still to be recorded (4, 6 to 16) has a reviewed Armenian script in the voice of the finished videos"
 date = "2026-12-31"
 time = "00:50"
 session_id = "7e769b3e-619f-4074-968f-f2a49cf2c87d"
-areas = ["scripts", "chapter_09_dot_products/clips"]
+areas = ["scripts", "chapter_09_dot_products/clips", "chapter_14_eigenvectors", "chapter_15_quick_eigenvalues", "chapter_16_abstract_vector_spaces", "skills/3b1b-armenian/references"]
+
 done = [
-  "Complete Armenian scripts for nine chapters, whole sentences for speaking, not subtitle by subtitle",
-  "Two independent reviews against the English (about 50 points). Wrong meanings, misleading sentences, grammar and overlong sentences corrected",
-  "check_scripts.py: all rows covered, 0 style errors, estimated speech shorter than Grant's time except chapter 8 (4.4 against 4.3 min)",
-  "make_page.py: page for comments with Grant's and the team's text, and paste files for the team's sheet (only on Aik's PC)",
-  "Chapter 9: 41 clips in 1080p, compared with the original",
-  "Compared the scripts with the finished videos 0, 1, 2 (transcribed, 0.12 USD) and the recordings of 3 and 5: «ես» changed to «մենք» in 90 places and in 4 texts on screen (14, 15, 16)",
-  "Chapters 4, 6 and 10: the team's translations edited to match the finished videos (only on Aik's PC), one independent review, ten small corrections",
+  "SCRIPTS: scripts/chapter_NN.txt for 7, 8, 9 and 11 to 16, 642 pieces for 1,860 rows of the team's sheet, whole sentences for speaking, not subtitle by subtitle",
+  "Chapters 4, 6 and 10: the team's translations edited (195 pieces, 596 rows): terms, form of address, open alternatives, reviewers' remarks, a few wrong translations. They hold the team's text and stay on Aik's PC (.gitignore)",
+  "Three independent AI reviews against the English: about 50 points in the nine new scripts, ten in 4, 6 and 10, all corrected. No wrong numbers or formulas. Two wrong meanings, both in 15 (matrix exponential read as matrix powers; 'as a whole' read as 'at all')",
+  "NARRATOR SAYS «մենք»: compared with the sound of the finished videos 0, 1, 2 (transcribed with Gemini, 0.12 USD) and the takes used in the rough cuts of 3 and 5. The scripts had «ես» in 80 lines: 90 places changed, plus 4 narrator texts on screen in 14, 15 and 16, not rendered in 1080p yet. DECISIONS #6",
+  "Terms agree with the finished videos. The knob for a number in 14 is now «պտուտակ», as in chapter 2",
+  "scripts/check_scripts.py: every row covered, 0 style errors in all 12 scripts, estimated speech against Grant's time: longest overrun 0.1 min (chapters 8 and 10)",
+  "scripts/make_page.py: scripts/review.html for comments (new script, Grant, team's draft, open wordings on top) and scripts/paste/CN.txt, one line per row of the team's sheet. Both only on Aik's PC",
+  "Chapter 9: 41 clips in 1080p compared with the original and committed. The one high number (scene 03) is only the list of chapters building up later than Grant's",
+  "Chapter 4: 15 of the team's 20 clips looked at, their words match the edited script",
 ]
-pending = ["Aik: read the scripts, W1 to W15 in scripts/open_wordings.txt", "Rendering stays paused, see NEXT_STEPS.md"]
-next = ["Apply Aik's comments", "Paste the scripts into the team's sheet", "Record the chapters Aik has read"]
-files = ["scripts/chapter_*.txt", "scripts/check_scripts.py", "scripts/make_page.py", "scripts/open_wordings.txt", "NEXT_STEPS.md", "README.md"]
-commits = ["fdaf7e1", "a75c68f", "19db0a2"]
-notes = "Reading time is an estimate (14.5 letters a second). A reviewer's smoother wording can turn the meaning round (chapter 9, rows 217-218): read replacements in context."
+
+pending = [
+  "Aik: read each script before it is recorded, no native speaker has read them yet",
+  "Aik: open wordings W1 to W4 and W6 to W15 (scripts/open_wordings.txt, on top of the page). W1, W13, W14 and W15 touch the animations",
+  "W13: two rendered scenes still speak as «ես»: 9 («իմ հին տեսանյութը») and 6 («Մինչև հիմա ասածս...»)",
+  "Aik: chapter 5 (Q1 to Q3, joints at 0:57, 0:59, 3:26), chapter 3 (Q4, voice at 2:32, 2:41, 2:51), title of chapter 11, publishing chapter 2",
+  "Rendering is paused since 31 December: render_queue.txt has what is left",
+]
+
+next = "Apply Aik's comments from scripts/review.comments.json, starting with chapter 4, the first one to record"
+
+files = [
+  "scripts/chapter_*.txt (the scripts; 04, 06 and 10 only on Aik's PC)",
+  "scripts/check_scripts.py, scripts/make_page.py, scripts/open_wordings.txt",
+  "scripts/team_scripts_notes.md (what differed in the team's 4, 6 and 10; only on Aik's PC)",
+  "voice_for_youtube/finished_videos/text_0, text_1, text_2 (transcripts of the finished videos; only on Aik's PC)",
+  "chapter_14, 15, 16: scenes/make_hy.py and chapter.json («մենք» on screen)",
+  "DECISIONS.md #6, NEXT_STEPS.md, README.md, skills/3b1b-armenian/references/wording.md",
+]
+
+commits = ["fdaf7e1", "a75c68f", "49a5c82", "19db0a2", "4584f91"]
+
+notes = """
+The start time is an estimate (the pause of the renders came just before).
+THE SHEET IS NOT WHAT WAS SAID: the team changed the text while recording, so compare with the sound, not with the sheet.
+A sheet with a translation in every row is not ready to record: 4, 6 and 10 looked complete by counting rows and needed an editing pass.
+A reviewer's smoother wording can turn the meaning round (9, rows 217-218): read replacements in context.
+Chapter 4's old source code still says «Համադրույթ» and «ձգման», the finished clips say «Համադրություն» and «Շեղում»: judge by the clips.
+Reading time is an estimate, 14.5 letters a second. The sheet of chapter 4 stores times as text ('0 : 12').
+"""

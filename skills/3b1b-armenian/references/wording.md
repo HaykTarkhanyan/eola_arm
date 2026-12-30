@@ -31,3 +31,22 @@ General Armenian rules and terms: the `armenian-style-guide` skill. The team's o
 
 **Drafts from chapter 8, not yet confirmed by Aik (2026-12-30):** ստուգողական (quiz), մուտքային տարածություն (input space), պատկեր (landing spot),
 երկակիություն (duality), թվային ուղիղ (number line), ոչ քառակուսի մատրից (nonsquare matrix), Ձևափոխության մատրիցը՝ (Transformation matrix:).
+
+## Drafts of 2026-12-30 for chapters 7 to 16, not yet confirmed by Aik
+
+**Chapter 9:** list of chapters with the playlist numbers (Մաս 1, 2, 3, 4, 6, 7, 9, 11, 13, 14, 16, so it has gaps; the list in chapter 0 has the old numbers),
+սովորական մոտեցում / երկու մոտեցումները (standard view / two views), Նման / Հակառակ ուղղություններ (similar / opposing directions), Համաչափության առանցք, Համաչափությունը խախտվեց
+(line of symmetry, symmetry is broken; the team's script has սիմետրիկություն), Պրոյեկտել, ապա ձգել (project, then scale), կապ / համապատասխանություն (association / correspondence),
+վեկտորի բնավորությունը (a vector's personality), Քելվին, Հոբս (Calvin, Hobbes), գրաֆների երկակիության մասին իմ հին տեսանյութը ("my" is Grant).
+**Chapter 10:** Երկու տեսանյութ այս թեմայով (two part chapter), ավելի խորը պատկերացում (deeper understanding), Ամեն չափողականություն յուրահատուկ է, Ջեֆ Լագարիաս,
+Խաղացեք այս գաղափարի հետ (play with the idea), Գրեթե ուղղահայաց ⇒ մեծ է (more perpendicular ⇒ bigger), նշանակումների հնարք (notational trick), 2,5 with a comma.
+**Chapter 11:** prerequisites numbered Մաս 6 and Մաս 9 (Grant said 5 and 7). Title: «Վեկտորական արտադրյալը որպես ձևափոխություն» on the thumbnail,
+«Վեկտորական արտադրյալը գծային ձևափոխությունների տեսանկյունից» in chapter 9. One of them should win.
+**Chapter 13:** թարգմանել (translate a vector), Լռելյայն ենթադրություններ (implicit assumptions), պայմանականություն (just a construct), մաթեմատիկական ապրումակցում (mathematical sort of empathy),
+Ինչ է պետք նախապես իմանալ (prerequisites); "Non, c'est" stays French.
+**Chapter 14:** սեփական հենք (eigenbasis), «Սեփական» բաներն իրականում այնքան էլ բարդ չեն (eigen-things aren't so bad), Վեկտորը լքում է իր գծային թաղանթը (gets knocked off its span),
+Ձգվում են 3 անգամ (stretched by 3), 3 սեփական արժեքով (with eigenvalue 3), Մատրիցով / Սկալյարով բազմապատկում, Սեղմում (squishification; the joke is lost), Քառակուսային բազմանդամ λ-ից.
+**Chapter 16:** Ադիտիվություն / Համասեռություն (additivity / scaling), Ածանցումը գծային է (derivative is linear), վեկտորանման (vectorish), Ամեն «սեփական» բան (eigen-everything),
+ինտերֆեյս, Աբստրակտությունն ընդհանրության գինն է, Մաթանալիզ անցածներն (calc students), Քառաչափ, Հնգաչափ, 100-չափանի. The three quotes are our own translations.
+**Thumbnails:** Եռաչափ ձևափոխություններ; Որոշիչ; Հակադարձ մատրիցներ, Ռանգ, Միջուկ; Ոչ քառակուսի մատրիցներ; Սկալյար արտադրյալ, Երկակիություն; Վեկտորական արտադրյալ; Վեկտորական արտադրյալը որպես ձևափոխություն;
+Կրամերի կանոն; Հենքի փոփոխություն; Սեփական վեկտորներ, Սեփական արժեքներ; Աբստրակտ վեկտորական տարածություններ.

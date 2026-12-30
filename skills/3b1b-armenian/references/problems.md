@@ -11,6 +11,7 @@ The scripts handle everything marked *(built in)*. The rest needs an eye.
 | `ufunc 'divide' output ... same_kind` | Directions like `LEFT` were integer arrays | *(built in)* `dtype=float` |
 | `sequence item 0: expected string, list found` | The library of early August 2016 breaks on `TextMobject(["a", "b"])` | `TextMobject(*["a", "b"])`, see the end of chapter 5's `make_hy.py` |
 | "det" comes out in Armenian letters | Latin words in `TextMobject` | `\\textenglish{det}` |
+| A vector name in a sentence comes out as `վ` instead of a bold v | `$\\vec{\\textbf{v}}$` in a `TextMobject` used the Armenian font | *(built in)* since 2026-12-30: `\textbf` inside a formula switches to the Latin font |
 | `'TexMobject' object has no attribute 'expression'` | `add_transformable_label` in the library of early August 2016 | Set `label.expression = label.args[0]` before the call, see scene 20 of chapter 6 |
 | `AssertionError` in `tex_mobject.py` | An Armenian string written as `u"..."` | Plain `"..."`. The team's older chapters use `u"..."` with a patched library; don't copy that |
 | `IOError: No file matching ...PiCreatures_x.svg` | A pose is missing | Get the SVG from github.com/CaftBotti/manim_pi_creatures. It must have exactly 6 `<path>` elements (eyes, pupils, body, mouth) |
@@ -18,6 +19,8 @@ The scripts handle everything marked *(built in)*. The rest needs an eye.
 | `ot6enc.def not found`, `Unicode character ... not set up` | ArmTeX is missing, or Armenian outside the Armenian font | *(built in)* for plain text. Inside `TexMobject` write `\\text{\\textarmenian{...}}` |
 | A clip is 2 s of a still picture | The scene only adds objects and has no animation ("Rank 3" in chapter 7) | *(built in)* That is on purpose: the editor holds it as long as needed |
 | `LaTeX: n errors` in the job log | A letter or symbol is missing in the picture, the old manim goes on without it | Fix the text of that scene |
+| `Paragraph ended before \align* was complete` | Grant's formulas in three quotes end with an empty line. His own videos have it too (upright x, y, z at 1:18 of chapter 6) | Leave it, if the picture matches his |
+| The last thing a scene adds is not in the clip | The scene had an animation before, and nothing was recorded after the last `self.add` | `self.dither(2)` at the end |
 | A scene is "ok" but text is missing or in the wrong colour | `TextMobject("a", "b")` renders the parts separately and counts letters | Check how the scene colours its text, see "Colours" below |
 
 Grant's `extract_scene.py` always exits with 0. Trust the last lines of `render_on_colab.py` and `summary.json`.
@@ -25,6 +28,7 @@ Grant's `extract_scene.py` always exits with 0. Trust the last lines of `render_
 ## Layout of Armenian text
 
 - **Digits in math mode** (`"$1$"`). The "1" of the Armenian font looks like an "l".
+- **Width.** One Armenian letter is about 0.32 units wide at normal size, spaces included (measured on three clips): 22 letters fill half the frame, 40 all of it.
 - **Length.** Armenian is often 1.5 to 2 times as long. Titles wrap at the LaTeX page width: put them in `\\mbox{...}` and shrink them
   with `title.scale_to_fit_width(2*SPACE_WIDTH - 2)` right after the title is created. Some scenes have that line, in others add it (it also enlarges short titles).
   Text next to an object can leave the frame (14.2 units wide): scale it and place it again (`brace.put_at_tip(words)`).
@@ -51,3 +55,4 @@ Grant's `extract_scene.py` always exits with 0. Trust the last lines of `render_
 - **Text in the code that is not in the video:** Grant cut it. Note it in `chapter.json`, so nobody translates or edits it.
 - **3D footage** (scenes that are only `pass` in the code) can't be rendered here. It is cut from the original in the edit, and our Armenian title covers his English one.
 - **Pauses:** he stretched moments to fit his voice. Our clips keep the length from the code; the editor does the same for the Armenian voice.
+- **Plus and equals signs with missing strokes** in the low-quality draft: strokes thinner than one pixel. They are there in 1080p.

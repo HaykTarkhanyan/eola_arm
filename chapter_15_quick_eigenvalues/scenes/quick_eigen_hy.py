@@ -171,7 +171,7 @@ class Thumbnail(Scene):
 class Assumptions(TeacherStudentsScene):
     def construct(self):
         self.play(
-            PiCreatureSays(self.teacher, TexText("Ենթադրում եմ, որ գիտեք, \\\\ թե ինչ են սեփական արժեքները")),
+            PiCreatureSays(self.teacher, TexText("Ենթադրում ենք, որ գիտեք, \\\\ թե ինչ են սեփական արժեքները")),
             self.get_student_changes(
                 "erm", "happy", "tease",
                 look_at_arg=ORIGIN,

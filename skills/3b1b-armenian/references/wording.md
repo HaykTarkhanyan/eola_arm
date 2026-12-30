@@ -1,6 +1,7 @@
 # Wording of on-screen text
 
 Taken from the team's sheets (`T0` to `T5`) and scene files on 2026-12-30. "Chapter 0" means sheet `T0`. Newer decisions by Aik beat older ones; add them here with the date.
+**The narrator says «մենք», never «ես»** (DECISIONS #6), on screen too. Shear is «շեղում», the knob for a number «պտուտակ» (chapters 3 and 2 as recorded).
 General Armenian rules and terms: the `armenian-style-guide` skill. The team's own glossary: sheet `Տերմին` in `drive/Գծային Հանրահաշիվ.xlsx`.
 
 | English | Armenian | From |

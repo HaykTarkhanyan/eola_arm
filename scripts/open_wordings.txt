@@ -2,10 +2,13 @@ W1 | 11 | «Առջևում գծային հանրահաշվի շատ կարևոր
 W2 | 15 | «քառակուսի արմատ 5» | «քառակուսի արմատ 5-ից» | How do you read √5 aloud?
 W3 | 11 | «մաթեմատիկայի վայրի բնության մեջ» | «մաթեմատիկայում» | Grant's joke "out in the mathematical wild", word for word
 W4 | 14 | «դուրս է գալիս իր գծային թաղանթից» | «լքում է իր գծային թաղանթը» | The screen says the second one
-W5 | 14 | «պտտում եք մի բռնակ» | «պտտում եք մի կարգավորիչ» | The knob that changes λ
 W6 | 14 | «ամենաքիչն են ինտուիտիվ» | «հատկապես դժվար է պատկերացնել» | First sentence of the video
 W7 | 16 | «պի արարածներ» | | Grant's Pi creatures, spoken
 W8 | 16 | «կոորդինատին նպաստում է միայն մեկ անդամ» | «կոորդինատի մեջ մտնում է միայն մեկ անդամ» | Matrix of the derivative, "contributes to"
 W9 | 16 | «ուղիղ համարժեքներ ունեն» | «ուղիղ նմանակներ ունեն» | "Direct analogs" in the world of functions
 W10 | 8 | «Երկու սյունը ցույց է տալիս» | «Երկու սյուները ցույց են տալիս» | Both are correct
 W11 | 9, 11 | «բազմաչափ տարածություն» | «մի քանի չափ ունեցող տարածություն» | "Multiple dimensions"; the glossary has no word for it
+W12 | 15 | «Գրանտի ընկեր Թիմը» | «մեր ընկեր Թիմը» | Grant says "my friend Tim". The narrator is «մենք», so I named Grant
+W13 | 9 | on screen: «իմ հին տեսանյութը» | «Գրանտի հին տեսանյութը» | The only narrator text on screen that still says «իմ». Its clip is already in 1080p, one scene to render again
+W14 | 8, 9, 11 | «թվային ուղիղ» | «թվային առանցք» | Published chapter 1 says the second one, once. The animations of 8, 9 and 11 show the first
+W15 | 11 | «կողմնորոշում» | «ուղղվածություն» | Orientation. The glossary and our chapter 6 animation have the first, the team's sheet of chapter 6 the second

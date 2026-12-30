@@ -177,7 +177,7 @@ swap(r'''"Only then should you\\\\",
 swap('"So...what are vectors?"', '"Ուրեմն... ի՞նչ են վեկտորները"')
 text("The form they take doesn't really matter", r"Թե ինչ տեսք ունեն, \\\\ իրականում կարևոր չէ")
 swap('"What is ", "3", "?"', '"Ի՞նչ է ", "$3$", "-ը"')
-text("I still recommend thinking concretely", r"Բայց խորհուրդ եմ տալիս \\\\ մտածել կոնկրետ օրինակներով")
+text("I still recommend thinking concretely", r"Բայց խորհուրդ ենք տալիս \\\\ մտածել կոնկրետ օրինակներով")
 swap(r'''"Abstractness", "is the price\\\\"
             "of", "generality"''', r'''"Աբստրակտությունն \\\\",
             "ընդհանրության", "գինն է"''')

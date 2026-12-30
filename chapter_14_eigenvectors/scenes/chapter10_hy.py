@@ -673,13 +673,13 @@ class WordsOnComputation(TeacherStudentsScene):
     def construct(self):
         self.teacher_says(
             "Հաշվարկի բոլոր մանրամասներին \\\\",
-            "չեմ անդրադառնա...",
+            "չենք անդրադառնա...",
             pi_creature_target_mode = "guilty"
         )
         self.change_student_modes("angry", "sassy", "angry")
         self.random_blink()
         self.teacher_says(
-            "...բայց կանդրադառնամ \\\\",
+            "...բայց կանդրադառնանք \\\\",
             "ամենակարևորին"
         )
         self.change_student_modes(*["happy"]*3)

@@ -2,6 +2,16 @@
 
 Numbered, newest on top. Superseded entries stay, marked as such.
 
+## 6. The narrator says «մենք», not «ես»
+
+- **Date / status:** 2026-12-31, active. The team's own rule, found while comparing the new scripts with the finished videos.
+- **Decision:** Grant's "I" becomes «մենք» in the voice and in narrator texts on screen. His personal memories become neutral sentences («Սա առաջին անգամ սովորելիս...»).
+  Characters (students, the mathematician, quotes) keep «ես».
+- **Why:** the team decided it earlier. In the finished videos 0, 1, 2 and the recordings of 3 and 5 the narrator says «ես» in one sentence only
+  (chapter 3: «ես ձեզ տալիս եմ կամայական վեկտոր»).
+- **Alternatives rejected:** «ես» as in the English, which the first version of the scripts had in 80 lines.
+- **What would change this:** Aik deciding otherwise for the whole series.
+
 ## 5. Movements in the edit run at their own speed
 
 - **Date / status:** 2026-12-31, active. Refines #3.

@@ -26,7 +26,7 @@ def swap(old, new, count=1):
 
 
 # Who the video is for
-swap(r'''TexText("I'm assuming you know\\\\ what eigenvalues are.")''', r'TexText("Ենթադրում եմ, որ գիտեք, \\\\ թե ինչ են սեփական արժեքները")')
+swap(r'''TexText("I'm assuming you know\\\\ what eigenvalues are.")''', r'TexText("Ենթադրում ենք, որ գիտեք, \\\\ թե ինչ են սեփական արժեքները")')
 swap('Text("Not this!")', 'TexText("Ո՛չ այսպես")')
 swap(r'''TexText("Examples start\\\\at", " 4:53")''', r'TexText("Օրինակները \\\\ սկսվում են ", "$' + EXAMPLES_AT + r'$", "-ին")')
 swap("words[-1].set_color(YELLOW)\n        self.play(Write(words, run_time=1))", "words[1].set_color(YELLOW)\n        self.play(Write(words, run_time=1))")

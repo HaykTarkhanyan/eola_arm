@@ -117,9 +117,9 @@ text("This gives too much weight to our coordinate system", r"Սա չափազա�
 # The computation in symbols
 swap(r'''"I won't cover the full\\\\",
             "details of computation..."''', r'''"Հաշվարկի բոլոր մանրամասներին \\\\",
-            "չեմ անդրադառնա..."''')
+            "չենք անդրադառնա..."''')
 swap(r'''"...but I'll hit the \\\\",
-            "important parts"''', r'''"...բայց կանդրադառնամ \\\\",
+            "important parts"''', r'''"...բայց կանդրադառնանք \\\\",
             "ամենակարևորին"''')
 swap(r'"Transformation \\\\ matrix"', r'"Ձևափոխության \\\\ մատրից"')
 swap('TextMobject("Eigenvalue")', 'TextMobject("Սեփական արժեք")')

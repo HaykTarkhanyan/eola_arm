@@ -22,3 +22,4 @@ logs/
 scripts/review.html
 scripts/*.comments.json
 scripts/paste/
+scripts/team_scripts_notes.md

@@ -2506,7 +2506,7 @@ class WhatIsThree(Scene):
 
 class IStillRecommendConcrete(TeacherStudentsScene):
     def construct(self):
-        self.teacher_says("Բայց խորհուրդ եմ տալիս \\\\ մտածել կոնկրետ օրինակներով")
+        self.teacher_says("Բայց խորհուրդ ենք տալիս \\\\ մտածել կոնկրետ օրինակներով")
         self.random_blink(2)
         self.student_thinks("")
         self.zoom_in_on_thought_bubble()

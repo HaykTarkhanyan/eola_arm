@@ -2,3 +2,5 @@
 skills/**/*.sh text eol=lf
 skills/**/*.py text eol=lf
 chapter_[0-9][0-9]_*/scenes/*.py text eol=lf
+*.sh text eol=lf
+render_queue.txt text eol=lf

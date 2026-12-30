@@ -64,6 +64,8 @@ text("How can you scale area by a negative number?", r"Ինչպե՞ս կարել
 swap('("Front", plane1), ("Back", plane2)', '("Առջևի կողմ", plane1), ("Հետևի կողմ", plane2)')
 swap('if word == "Back":', 'if word == "Հետևի կողմ":')
 swap('"Feels like flipping space"', '"Կարծես շրջում է տարածությունը"')
+# In his video the second flip goes to (2, 1) and (-1, -2), not to the numbers in his file
+swap('"t_matrix" : [[-2, 1], [2, 1]]', '"t_matrix" : [[2, 1], [-1, -2]]')
 # The library of this commit asks the labels for "expression", which its TexMobject no longer has
 swap("i_label, j_label = self.get_basis_vector_labels()", "i_label, j_label = self.get_basis_vector_labels()\n        i_label.expression, j_label.expression = i_label.args[0], j_label.args[0]")
 # "j is to the left of i" is "j i-from left is": i moves from the last place to the second, and its colour with it

@@ -41,9 +41,7 @@ for scene in eola.numbered(config):
         if text not in before:
             bad = True
             print(f'COLOUR LOST in {label}: by_tex("{text}") matches no part of a text')
-    kept = {english for english, armenian in scene["texts"] if english == armenian}
-    left = [t for t in eola.shown_texts(code) if not re.search(f"[{eola.ARMENIAN}]", t) and t not in kept
-            and re.search("[A-Za-z]", re.sub(r"\\+text\{det\}", "", t))]        # "det" is notation, it stays
+    left = eola.still_english(code, scene["texts"])
     if left:
         bad = True
         print(f"STILL ENGLISH in {label}: {left}")

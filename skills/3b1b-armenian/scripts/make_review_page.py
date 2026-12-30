@@ -35,6 +35,18 @@ def letters(text):
     return "".join(re.findall(r"[\u0531-\u0587\u055B\u055C\u055E]", text))
 
 
+def light(clip, chapter):
+    """A smaller copy of a clip for the page, made once. Grids that move fill megabytes even in low quality."""
+    small = chapter / "renders" / "page" / clip.name
+    if not small.exists() or small.stat().st_mtime < clip.stat().st_mtime:
+        small.parent.mkdir(parents=True, exist_ok=True)
+        part = small.with_suffix(".part.mp4")        # a run that is cut off must not leave half a clip under the final name
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(clip), "-an", "-vf", "scale=640:-2", "-c:v", "libx264", "-crf", "33", "-preset", "veryfast",
+                        "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(part)], check=True)
+        part.replace(small)
+    return small.read_bytes() if small.stat().st_size < clip.stat().st_size else clip.read_bytes()
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     chapter = Path(sys.argv[1])
@@ -65,14 +77,14 @@ def main():
         same = low.get(name, {}).get("code") == eola.fingerprint(code, name, config.get("spacing", {}))
         shown = small / f"{name}.mp4" if big and same and (small / f"{name}.mp4").exists() else clip
         at = scene["still"] if scene["still"] is not None else (scene["from"] + scene["to"]) / 2
-        left = [t for t in eola.shown_texts(eola.scene_code(code, name)) if not letters(t) and t not in {en for en, hy in scene["texts"] if en == hy}]
+        left = eola.still_english(eola.scene_code(code, name), scene["texts"])
         if left:
             wrong.append(f"{n} {name}: still English on screen: {left}")
         jpeg = subprocess.run(["ffmpeg", "-v", "error", "-ss", str(at), "-i", str(original), "-frames:v", "1", "-vf", "scale=854:-1", "-q:v", "5",
                                "-f", "image2pipe", "-c:v", "mjpeg", "-"], capture_output=True, check=True).stdout
         if not jpeg:
             raise SystemExit(f"{n} {name}: no frame of the original at {at} s, check \"still\"")
-        picture, video = (base64.b64encode(data).decode() for data in (jpeg, shown.read_bytes()))
+        picture, video = (base64.b64encode(data).decode() for data in (jpeg, light(shown, chapter) if big else shown.read_bytes()))
         rows = "".join(f"<tr><td>{html.escape(en)}</td><td>{html.escape(hy)}</td></tr>" for en, hy in scene["texts"])
         time_at = f"{int(at) // 60}:{int(at) % 60:02d}"
         note = f'<p class="note">{html.escape(scene["note"])}</p>' if scene["note"] else ""

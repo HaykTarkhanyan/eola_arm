@@ -11,6 +11,7 @@ The scripts handle everything marked *(built in)*. The rest needs an eye.
 | `ufunc 'divide' output ... same_kind` | Directions like `LEFT` were integer arrays | *(built in)* `dtype=float` |
 | `sequence item 0: expected string, list found` | The library of early August 2016 breaks on `TextMobject(["a", "b"])` | `TextMobject(*["a", "b"])`, see the end of chapter 5's `make_hy.py` |
 | "det" comes out in Armenian letters | Latin words in `TextMobject` | `\\textenglish{det}` |
+| `'TexMobject' object has no attribute 'expression'` | `add_transformable_label` in the library of early August 2016 | Set `label.expression = label.args[0]` before the call, see scene 20 of chapter 6 |
 | `AssertionError` in `tex_mobject.py` | An Armenian string written as `u"..."` | Plain `"..."`. The team's older chapters use `u"..."` with a patched library; don't copy that |
 | `IOError: No file matching ...PiCreatures_x.svg` | A pose is missing | Get the SVG from github.com/CaftBotti/manim_pi_creatures. It must have exactly 6 `<path>` elements (eyes, pupils, body, mouth) |
 | `OSError: File exists: files/Tex` | Two workers created folders at once on a fresh machine | *(built in)* |
@@ -27,6 +28,7 @@ Grant's `extract_scene.py` always exits with 0. Trust the last lines of `render_
 - **Length.** Armenian is often 1.5 to 2 times as long. Titles wrap at the LaTeX page width: put them in `\\mbox{...}` and shrink them
   with `title.scale_to_fit_width(2*SPACE_WIDTH - 2)` right after the title is created. Some scenes have that line, in others add it (it also enlarges short titles).
   Text next to an object can leave the frame (14.2 units wide): scale it and place it again (`brace.put_at_tip(words)`).
+- **Titles from `add_title`** are 1.5 times normal size. Above about 30 Armenian letters they run off both sides: pass `scale_factor = 1.25` or less.
 - **Half-screen scenes.** Side by side with 3D footage, only the middle 7 units of our frame are visible. Aim for 6.
 - **Colours by part number** (videos 6 to 8). In "Span of columns" the coloured word is part `[0]`, in «Սյուների գծային թաղանթ» it is part `[1]`: change the number.
 - **Colours by text** (videos 9 to 16). `highlight_by_tex("our choice", YELLOW)` looks for a part with exactly this text and does nothing if there is none.
@@ -44,6 +46,8 @@ Grant's `extract_scene.py` always exits with 0. Trust the last lines of `render_
 - **Colours** slightly off: the BT.709 label is missing, `finish_clips.py` adds it. In chapter 8 four measured colours matched with it. Look at the colours in every chapter all the same.
 - **A scene in the video that is not in the code** ("What about nonsquare matrices?" in chapter 8): rebuild it from the closest scene. Grant's usual poses for a
   student who asks are `raise_left_hand` and `raise_right_hand`.
+- **Other numbers in the video than in the code.** Scene 19 of chapter 6 (`NegativeDeterminantTransformation2`) ends at (2, 1), (-1, -2) in his video and somewhere else
+  in his file; the random matrix of chapter 5 is another case. `compare_with_original.py` showed it: 11.8, where the other scenes had 0.2 to 5. Look at every number above 8.
 - **Text in the code that is not in the video:** Grant cut it. Note it in `chapter.json`, so nobody translates or edits it.
 - **3D footage** (scenes that are only `pass` in the code) can't be rendered here. It is cut from the original in the edit, and our Armenian title covers his English one.
 - **Pauses:** he stretched moments to fit his voice. Our clips keep the length from the code; the editor does the same for the Armenian voice.

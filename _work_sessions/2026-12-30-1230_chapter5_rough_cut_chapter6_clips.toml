@@ -1,0 +1,27 @@
+title = "Chapter 5: rough cut from the voice recording; chapter 6: Armenian clips"
+date = "2026-12-30"
+time = "12:30"
+session_id = "7e769b3e-619f-4074-968f-f2a49cf2c87d"
+areas = ["editing/", "chapter_05_three_dimensional/", "chapter_06_determinant/", "skills/3b1b-armenian/"]
+
+done = [
+    "Which video had animations and voice but no edit: chapters 3 and 5. Chapter 4 has no voice recording. The unnamed recordings are the preface, the end of chapter 1 and chapter 2.",
+    "All open recordings joined into one black video, Aik uploaded it to YouTube and brought the captions (very good, retakes included).",
+    "Time of every word for the recordings of chapters 5 and 3 (voice_for_youtube/words_1.json, words_2.json, words_3.json; not in git).",
+    "Chapter 5: 11 scenes rendered with the team's wording, edit list by hand, three rough versions. rough_3.mp4 is the current one, 5:18.",
+    "Codex reviewed the rough cut (gpt-6.1-sol, high, about a third of its 5-hour window): five findings, all confirmed and fixed. It cannot hear sound.",
+    "Chapter 6: 31 scenes in 1080p, compared with Grant's video, page for comments built.",
+    "Chapter 3 prepared for editing: Grant's video, map of still moments, room noise.",
+]
+pending = [
+    "Aik: listen to chapter 5 at 0:57, 0:59 and 3:26. Q1 extra sentence at the end, Q2 title at 1:06, Q3 the cut to the full grid at 2:18.",
+    "Aik: comments on the translations of chapters 6 and 8 (their review pages).",
+    "Chapter 5 in 1080p: render its scenes with `hy full`, then build_on_colab.py ... full.",
+    "Chapter 3: edit list by hand, after Aik's comments on chapter 5.",
+    "Chapter 4: voice recording.",
+]
+next = "Aik's answers on chapter 5, then its 1080p version, then the edit of chapter 3."
+notes = """
+YouTube blocked all downloads for about two hours after several connections at once. One connection, picture and sound in separate calls works.
+`colab new --gpu T4` can take longer than the tool waits: the machine exists all the same, reattach.py finds it.
+Voice recordings, captions, rough videos and Grant's videos stay out of git."""

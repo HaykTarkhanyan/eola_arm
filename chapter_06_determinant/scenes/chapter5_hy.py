@@ -561,7 +561,7 @@ class ThinkAboutFlippingPaper(Scene):
 
 class NegativeDeterminantTransformation2(NegativeDeterminantTransformation):
     CONFIG  ={
-        "t_matrix" : [[-2, 1], [2, 1]]
+        "t_matrix" : [[2, 1], [-1, -2]]
     }
 
 class IHatJHatOrientation(NegativeDeterminantTransformation):

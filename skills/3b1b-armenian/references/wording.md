@@ -25,5 +25,9 @@ General Armenian rules and terms: the `armenian-style-guide` skill. The team's o
 | footnote | ծանոթագրություն | chapter 5 |
 | grid lines remain parallel and evenly spaced | Կոորդինատային ցանցի գծերը մնում են զուգահեռ և միմյանցից հավասարահեռ | chapter 3 |
 
+**Drafts from chapter 6, not yet confirmed by Aik (2026-12-30):** կողմնորոշում (orientation, from the glossary; the team's script says ուղղվածություն), ձգում / սեղմում է տարածությունը
+(stretches / squishes space, as the reviewer of the script asked), Կարծես շրջում է տարածությունը (feels like flipping space), պատկերավոր ըմբռնում (visual understanding),
+Հարցերի ժամա՛նակն է (Quiz time, as in chapter 2).
+
 **Drafts from chapter 8, not yet confirmed by Aik (2026-12-30):** ստուգողական (quiz), մուտքային տարածություն (input space), պատկեր (landing spot),
 երկակիություն (duality), թվային ուղիղ (number line), ոչ քառակուսի մատրից (nonsquare matrix), Ձևափոխության մատրիցը՝ (Transformation matrix:).

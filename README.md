@@ -15,8 +15,9 @@ Everything else comes from the original videos.
 | 3 Linear transformations | voice recorded, clips rendered, not edited. Code in `chapter_3_4/` and `chapter_3_final/` |
 | 4 Matrix multiplication | clips rendered, voice not recorded. Code in `chapter_3_4/` |
 | 5 Three-dimensional transformations | rough cut being reviewed: `chapter_05_three_dimensional/`. The team's older code is in `chapter5 (footnote)/` |
+| 6 The determinant | clips rendered, translation not reviewed yet: `chapter_06_determinant/`. Voice not recorded |
 | 8 Nonsquare matrices | clips rendered, translation not reviewed yet: `chapter_08_nonsquare/` |
-| 6, 7, 9 to 16 | not started. 12 and 15 were made with a newer manim and need another setup |
+| 7, 9 to 16 | not started. 12 and 15 were made with a newer manim and need another setup |
 
 ## Making the clips for another video
 

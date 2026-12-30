@@ -98,6 +98,13 @@ def strings(code):
     return result
 
 
+def still_english(code, texts):
+    """Texts on screen without Armenian. Not counted: pairs that are the same on both sides in chapter.json, and "det", which is notation."""
+    kept = {english for english, armenian in texts if english == armenian}
+    return [t for t in shown_texts(code) if not re.search(f"[{ARMENIAN}]", t) and t not in kept
+            and re.search("[A-Za-z]", re.sub(r"\\+text\{det\}", "", t))]
+
+
 def shown_texts(code):
     """The English words a piece of code shows on screen: strings that still have letters without their TeX commands."""
     texts = []

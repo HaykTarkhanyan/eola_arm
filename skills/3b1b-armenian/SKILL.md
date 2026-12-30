@@ -134,6 +134,10 @@ In the reply, list the wordings you are unsure about in a short table with your 
 5. `finish_clips.py`, `compare_with_original.py "$C" 04 11` for their numbers, `make_review_page.py`.
 6. Answer each comment in its thread.
 
+**Several chapters in one go:** list the jobs in `render_queue.txt` at the top of the project and run `bash render_queue.sh`. Before a long render,
+`scripts/check_names.py <scenes/..._hy.py> <commit>` finds names this version of the library doesn't have (one unknown name breaks the whole file; `VGroup` only
+exists from September 2016). **Videos 12 and 15** need newer versions of manim: their folders bring their own `cloud/`, started with `scripts/cloud/render_newer_on_colab.py`.
+
 ## 7. Finish
 
 - Add confirmed wordings to `references/wording.md` with the date, and new problems to `references/problems.md`. That is what makes the next video faster.

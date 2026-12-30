@@ -6,6 +6,8 @@ Channel: https://www.youtube.com/@3blue1brown12
 Scenes that show text are rendered again with Armenian text from Grant's own code (https://github.com/3b1b/manim, folder `eola/`, 2016).
 Everything else comes from the original videos.
 
+**Paused on 31 December 2026. How to go on: `NEXT_STEPS.md`.**
+
 ## Videos
 
 | Video | State |
@@ -17,7 +19,7 @@ Everything else comes from the original videos.
 | 5 Three-dimensional transformations | rough cut being reviewed: `chapter_05_three_dimensional/`. The team's older code is in `chapter5 (footnote)/` |
 | 6 The determinant | clips rendered, translation not reviewed yet: `chapter_06_determinant/`. Voice not recorded |
 | 8 Nonsquare matrices | clips rendered, translation not reviewed yet: `chapter_08_nonsquare/` |
-| 7, 9 to 16 | scenes translated, clips being rendered and checked: `chapter_07_...` and so on. Voice not recorded. 12 and 15 were made with newer versions of manim and have their own cloud setup |
+| 7, 9 to 16 | scenes translated, drafts checked: `chapter_07_...` and so on. In 1080p: 7, 9, 11 (one scene again); the others with `render_queue.sh`. Voice not recorded. 12 and 15 were made with newer versions of manim and have their own cloud setup |
 
 The thumbnails for 5 to 14 and 16 are in `thumbnails/`. The one for 15 has no words, so Grant's own fits.
 

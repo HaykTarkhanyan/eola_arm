@@ -2,6 +2,22 @@
 
 Numbered, newest on top. Superseded entries stay, marked as such.
 
+## 5. Movements in the edit run at their own speed
+
+- **Date / status:** 2026-12-31, active. Refines #3.
+- **Decision:** moving grids and vectors play at normal speed; the extra time for the longer Armenian voice goes into moments when nothing moves.
+- **Why:** in the first rough cut of chapter 3, slowed-down grids with blended frames showed every thin line twice (2:36 to 3:10).
+- **Alternatives rejected:** blending frames (double lines); showing frames twice (small jerks); computed in-between frames (not tried, risky for thin crossing lines).
+- **What would change this:** a place without any still moment. Slower camera movements in 3D scenes, as in chapter 5, stay possible.
+
+## 4. Videos 12 and 15 are rendered with the manim of their own year
+
+- **Date / status:** 2026-12-31, active.
+- **Decision:** 12 uses the library of March 2019, 15 the OpenGL version of May 2021, each with its own setup in the chapter's `cloud/`, at Grant's 60 frames per second.
+- **Why:** the clips must look like his. Both setups worked on a free Colab machine at the first try: 18 of 18 and 21 of 21 scenes.
+- **Alternatives rejected:** rewriting the scenes for the 2016 library or for today's manim: 39 scenes, and the look would change.
+- **What would change this:** Python 3.7 or the old packages disappearing from conda-forge or PyPI.
+
 ## 3. The edit is decided by hand, sentence by sentence
 
 - **Date / status:** 2026-12-30, active.

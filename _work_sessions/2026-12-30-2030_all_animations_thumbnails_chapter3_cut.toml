@@ -8,17 +8,18 @@ done = [
   "Chapter 7: 38 clips in 1080p, checked against Grant's video, review page",
   "Chapters 9, 10, 11, 13, 14, 16: translated, drafts checked scene by scene, layouts repaired",
   "Chapter 15: own cloud setup for ManimGL of 2021, draft of 21 scenes fine",
-  "Chapter 12: translated, own cloud setup for manim of March 2019",
+  "Chapter 12: translated, own cloud setup for manim of March 2019, draft of 18 scenes fine except coloured label backgrounds (repaired, not seen yet)",
+  "Chapters 9 and 11 in 1080p (one scene of 11 has to be rendered again)",
   "Eleven thumbnails (5 to 14, 16) in thumbnails/png, comparison page thumbnails/review.html. 15 has no words",
   "Bold vector names in Armenian text no longer come out as Armenian letters (patch_manim.py)",
 ]
 pending = [
   "Aik: comments on the review pages and on the rough cuts of chapters 3 and 5; wordings in skills/3b1b-armenian/references/wording.md",
   "Aik: title of chapter 11, the thumbnail and chapter 9 differ",
-  "1080p of 9, 10, 11, 13, 14, 15, 16 and the draft of 12 were in the queue on Colab when this was written",
+  "1080p of 10, 12, 13, 14, 15, 16 and single scenes of 3 and 11: render_queue.txt. Aik paused the work at 00:50 on 31 December",
   "Voice recordings for chapter 4 and 6 to 16",
 ]
-next = ["Check the 1080p clips and their comparison with the originals, open the review pages", "Chapters 3 and 5 in 1080p after Aik's answers"]
+next = ["NEXT_STEPS.md", "Check the 1080p clips and their comparison with the originals, open the review pages", "Chapters 3 and 5 in 1080p after Aik's answers"]
 files = ["chapter_*/scenes/make_hy.py", "chapter_*/chapter.json", "chapter_03_linear_transformations/edit.py", "thumbnails/make_png.py", "skills/3b1b-armenian/scripts/cloud/render_newer_on_colab.py"]
 commits = ["0c442c8", "88c3767", "13b7cae", "4bcffda"]
 notes = "Colab gives one machine at a time: jobs ran one after the other, 9 to 27 minutes each."

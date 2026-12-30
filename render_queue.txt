@@ -1,0 +1,20 @@
+# What was left on 31 December 2026, when the work was paused. How to run it: render_queue.sh. About 5.5 hours in all.
+# Exit code 1 for "LaTeX errors" only: look at the picture, two formulas of chapter 7 have them in Grant's video too.
+2016 chapter_10_cross_products full
+finish chapter_10_cross_products
+2016 chapter_13_change_of_basis full
+finish chapter_13_change_of_basis
+2016 chapter_14_eigenvectors full
+finish chapter_14_eigenvectors
+2016 chapter_16_abstract_vector_spaces full
+finish chapter_16_abstract_vector_spaces
+newer chapter_15_quick_eigenvalues full --gpu
+finish chapter_15_quick_eigenvalues
+2016 chapter_11_cross_products_2 full Prerequisites
+finish chapter_11_cross_products_2
+2016 chapter_03_linear_transformations full NextVideo
+newer chapter_12_cramers_rule full LeaveItToComputers SolvingASystemWithOrthonormalMatrix
+newer chapter_12_cramers_rule full AltOpeningQuote NonZeroDeterminantCase ShowZeroDeterminantCase PrerequisiteKnowledge TransitionToParallelogramIdea OrthonormalWords WhyLearnIt WrongButHelpful ThinkItThroughYourself AreYouPausingAndPondering NotAtAllTrue WriteCramersRule MysteryInputLabel GaussTitle
+newer chapter_12_cramers_rule full TransformingAreasYCoord
+newer chapter_12_cramers_rule full TransformingAreasXCoord
+finish chapter_12_cramers_rule

@@ -16,8 +16,8 @@ def team(n):
 FILES = {"grant": f"{CH}/original/original.mp4", "logo": "chapter_05_three_dimensional/renders/logos_from_chapter2.mp4", "contents": "drive/chapter_0_clips/TableOfContents.mp4",
          "music": "drive_2/Chapter 2/մոնտաժի ֆայլեր/Gakavik (Saradjian) - Komitas - Armen Babakhanian - Production by Hamazkayin - Hamazkayin Music (youtube).mp3",
          "voice1": "drive_2/Chapter 3/voiceover/1.ogg", "voice2": "drive_2/Chapter 3/voiceover/2.ogg", "room": "voice_for_youtube/room/ch3.wav",
-         "rotation": f"{CH}/renders/hy_full/Describe90DegreeRotation.mp4", "shear": f"{CH}/renders/hy_full/DescribeShear.mp4",      # the team's 17 and 18 have oversized numbers
-         **{f"t{n:02d}": team(n) for n in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 22, 23)}}
+         "rotation": f"{CH}/renders/hy_full/Describe90DegreeRotation.mp4", "shear": f"{CH}/renders/hy_full/DescribeShear.mp4", "next": f"{CH}/renders/hy_full/NextVideo.mp4",      # the team's 17 and 18 have oversized numbers, 22 no margin
+         **{f"t{n:02d}": team(n) for n in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 23)}}
 F = {k: ROOT/v for k, v in FILES.items()}
 if sys.argv[2] == "files": print("\n".join(FILES.values())); sys.exit()
 import numpy as np
@@ -183,7 +183,7 @@ P = [
  (V("72", 6.5), "t16", [(V("72", 6.5), 34.2), (V("72", 9.0), 35.4), (V("72", 10.6), 36.9)], dict(note="matrix times vector")),
  (V("73", -.45), "grant", [(V("73", -.45), 616.4), (V("73", .3), 616.4), (V("73", 6.2), 622.3), (E("74", .4), 627.4)], dict(note="every matrix is a transformation")),
  (V("75", -.35), "contents", [(V("75", -.35), 1.2), (V("75", 10.35), 11.9), (E("75", .4), 12.0)], dict(note="the parts of the series")),
- (V("76", -.5), "t22", [(V("76", -.5), 0), (V("76", 1.4), 1.9)], dict(note="next video", draw=InsideFrame)),
+ (V("76", -.5), "next", [(V("76", -.5), 0), (V("76", 1.4), 1.9)], dict(note="next video", draw=InsideFrame)),
  (E("77", 2.2), "t23", [(E("77", 2.2), 0), (E("77", 3.0), .8)], dict(note="the exact definition", fade_in=.4, fade_out=1.0)),
 ]
 if sys.argv[2] == "plan":

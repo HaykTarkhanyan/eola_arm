@@ -12,13 +12,12 @@ Everything else comes from the original videos.
 |---|---|
 | 0 Preface, 1 Vectors | published |
 | 2 Linear combinations, span, basis | video finished in October 2025, not published. Code in `chapter2/` |
-| 3 Linear transformations | edit written, rough cut in work: `chapter_03_linear_transformations/`. The team's older code is in `chapter_3_4/` and `chapter_3_final/` |
+| 3 Linear transformations | rough cut being reviewed: `chapter_03_linear_transformations/`. The team's older code is in `chapter_3_4/` and `chapter_3_final/` |
 | 4 Matrix multiplication | clips rendered, voice not recorded. Code in `chapter_3_4/` |
 | 5 Three-dimensional transformations | rough cut being reviewed: `chapter_05_three_dimensional/`. The team's older code is in `chapter5 (footnote)/` |
 | 6 The determinant | clips rendered, translation not reviewed yet: `chapter_06_determinant/`. Voice not recorded |
 | 8 Nonsquare matrices | clips rendered, translation not reviewed yet: `chapter_08_nonsquare/` |
-| 7, 9, 10, 11, 13, 14, 16 | scenes translated, clips being rendered and checked: `chapter_07_...` and so on. Voice not recorded |
-| 12, 15 | not started. They were made with a newer manim and need another setup |
+| 7, 9 to 16 | scenes translated, clips being rendered and checked: `chapter_07_...` and so on. Voice not recorded. 12 and 15 were made with newer versions of manim and have their own cloud setup |
 
 The thumbnails for 5 to 14 and 16 are in `thumbnails/`. The one for 15 has no words, so Grant's own fits.
 

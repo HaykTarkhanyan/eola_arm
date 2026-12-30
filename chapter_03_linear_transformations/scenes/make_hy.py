@@ -1,4 +1,5 @@
-"""Build chapter3_hy.py from Grant's file: only the two scenes whose clips from the team have broken matrices. Under 1 s.
+"""Build chapter3_hy.py from Grant's file: only the scenes whose clips from the team need a repair:
+broken matrices (rotation, shear) and a title as wide as the screen (next video). Under 1 s.
 
 The other clips of this chapter are the team's (drive_2/Chapter 3/animations). Wording as in their clips.
 Run: python -I -X utf8 make_hy.py
@@ -20,6 +21,9 @@ def swap(old, new, count=1):
 code = "#!/usr/bin/env python2\n# -*- coding: utf-8 -*-\n" + code
 swap(r'"title" : "$90^\\circ$ rotation counterclockwise"', r'"title" : "$90^\\circ$ պտույտ ժամսլաքին հակառակ"')
 swap("""\"title" : "``Shear''\"""", r'"title" : "«Շեղում» \\\\ («սահք»)"')
+swap("Next video: Matrix multiplication as composition", "\\\\mbox{Հաջորդ տեսանյութը. «Մատրիցների արտադրյալը որպես համադրություն»}")
+swap("        rect.scale_to_fit_height(6)\n        rect.next_to(title, DOWN)\n\n        self.add(title)",
+     "        rect.scale_to_fit_height(6)\n        rect.next_to(title, DOWN)\n        title.scale(0.92)\n\n        self.add(title)")
 # The numbers keep their size when they move into the matrix: match the height of the column, not its width
 swap("ApplyMethod(coords.replace, col)", "ApplyMethod(coords.replace, col, 1)")
 for name in "TextMobject", "TexMobject":

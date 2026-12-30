@@ -1,0 +1,716 @@
+{
+ "number": 12,
+ "title": "cramers rule",
+ "youtube": "https://www.youtube.com/watch?v=jBsC34PxzoM",
+ "published": "2019-03-17",
+ "source": "cramer",
+ "library": "manimlib of March 2019 (Python 3, Cairo), not the one of 2016: use cloud/ in this folder",
+ "commit": "7d9336f9ffda06283aa841d2cca023c7b2b5bea2",
+ "original": "original/original.mp4",
+ "fps": 60,
+ "extra_images": {
+  "eola5_thumbnail.png": "thumbnails/png/thumbnail_06.png",
+  "eola6_thumbnail.png": "thumbnails/png/thumbnail_07.png",
+  "eola7_thumbnail.png": "thumbnails/png/thumbnail_09.png"
+ },
+ "spacing": {},
+ "scenes": [
+  {
+   "n": "01",
+   "scene": "AltOpeningQuote",
+   "code": true,
+   "from": 2,
+   "to": 10.5,
+   "still": 9,
+   "panel": "full",
+   "texts": [
+    [
+     "Jerry: Ah, you're crazy!",
+     "Ջերի. Օ՜, դու խենթ ես։"
+    ],
+    [
+     "Kramer: Am I? Or am I so sane that you just blew your mind?",
+     "Կրամեր. Խե՞նթ եմ։ Թե՞ այնքան խելացի եմ, որ ուղեղդ պայթեց։"
+    ],
+    [
+     "Jerry: It's impossible!",
+     "Ջերի. Սա անհնա՜ր է։"
+    ],
+    [
+     "Kramer: Is it?! Or is it so possible your head is spinning like a top?",
+     "Կրամեր. Անհնա՞ր է։ Թե՞ այնքան հնարավոր է, որ գլուխդ հոլի պես պտտվում է։"
+    ]
+   ],
+   "note": "From the series Seinfeld. The pun Kramer / Cramer works: both are Կրամեր in Armenian"
+  },
+  {
+   "n": "",
+   "scene": "CramerOpeningQuote",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Computers are useless. They can only give you answers.",
+     ""
+    ],
+    [
+     "Pablo Picasso",
+     ""
+    ]
+   ],
+   "note": "Not in his video, the quote above took its place"
+  },
+  {
+   "n": "02",
+   "scene": "LeaveItToComputers",
+   "code": true,
+   "from": 10,
+   "to": 38.8,
+   "still": 17,
+   "panel": "full",
+   "texts": [
+    [
+     "Let the computer handle it",
+     "Թող համակարգիչը հաշվի"
+    ],
+    [
+     "\"Cramer's rule\"",
+     "«Կրամերի կանոն»"
+    ],
+    [
+     "det",
+     "det"
+    ]
+   ],
+   "note": "\"Cramer's rule\" is at 0:33-0:38. The laptop (0:15-0:22) is a clip of its own that lies over this one, in the empty space on the left: cut it from the original. The part without words is shown again at 11:40-11:52"
+  },
+  {
+   "n": "",
+   "scene": "ShowComputer",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "The laptop in scene 02, without words: cut it from the original"
+  },
+  {
+   "n": "03",
+   "scene": "PrerequisiteKnowledge",
+   "code": true,
+   "from": 38.6,
+   "to": 49.9,
+   "still": 46,
+   "panel": "full",
+   "texts": [
+    [
+     "Prerequisites",
+     "Ինչ է պետք նախապես իմանալ"
+    ],
+    [
+     "eola%d_thumbnail",
+     "eola%d_thumbnail"
+    ]
+   ],
+   "note": "The three pictures are our Armenian thumbnails of videos 6, 9 and 7 (\"extra_images\" above)"
+  },
+  {
+   "n": "",
+   "scene": "NotTheMostComputationallyEfficient",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Not the most computationally efficient",
+     "Հաշվելու ամենաարդյունավետ եղանակը չէ"
+    ]
+   ],
+   "note": "Not in his video. Translated because scene 09 is built on it"
+  },
+  {
+   "n": "04",
+   "scene": "GaussTitle",
+   "code": true,
+   "from": 57.7,
+   "to": 63.5,
+   "still": 61,
+   "panel": "title",
+   "texts": [
+    [
+     "Gaussian Elimination",
+     "Գաուսի մեթոդ"
+    ]
+   ],
+   "note": "Title over a clip with numbers only (from his file gauss.py): cut that from the original"
+  },
+  {
+   "n": "05",
+   "scene": "WhyLearnIt",
+   "code": true,
+   "from": 63,
+   "to": 82,
+   "still": 65,
+   "panel": "full",
+   "texts": [
+    [
+     "What?!? Then why learn it?",
+     "Ի՞նչ։ Էլ ինչո՞ւ ենք սա սովորում"
+    ]
+   ],
+   "note": "The picture on the left is scene 13 (from \"All areas get scaled by det(A)\" on), which has words: put the Armenian clip there"
+  },
+  {
+   "n": "",
+   "scene": "SetupSimpleSystemOfEquations",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "FloatingMinus",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video as the minus sign before 1x at 1:46, without words: cut it from the original"
+  },
+  {
+   "n": "06",
+   "scene": "ShowZeroDeterminantCase",
+   "code": true,
+   "from": 159.5,
+   "to": 176,
+   "still": 171.5,
+   "panel": "full",
+   "texts": [
+    [
+     "No input lands here",
+     "Ոչ մի վեկտոր չի գնում այստեղ"
+    ],
+    [
+     "Many inputs lands here",
+     "Շատ վեկտորներ են գնում այստեղ"
+    ]
+   ],
+   "note": "The first sentence is at 2:47-2:50"
+  },
+  {
+   "n": "07",
+   "scene": "NonZeroDeterminantCase",
+   "code": true,
+   "from": 175.8,
+   "to": 193.6,
+   "still": 191,
+   "panel": "full",
+   "texts": [
+    [
+     "Input",
+     "Մուտք"
+    ],
+    [
+     "Output",
+     "Ելք"
+    ],
+    [
+     "xyzwv",
+     "xyzwv"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "ThinkOfPuzzleAsLinearCombination",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "08",
+   "scene": "WrongButHelpful",
+   "code": true,
+   "from": 193.3,
+   "to": 198,
+   "still": 196,
+   "panel": "full",
+   "texts": [
+    [
+     "What's next is wrong, but helpful",
+     "Հաջորդ միտքը սխալ է, բայց օգտակար"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "",
+   "scene": "LookAtDotProducts",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "09",
+   "scene": "NotAtAllTrue",
+   "code": true,
+   "from": 231.3,
+   "to": 238.3,
+   "still": 236,
+   "panel": "title",
+   "texts": [
+    [
+     "Not at all True",
+     "Բոլորովին ճիշտ չէ"
+    ]
+   ],
+   "note": "Red words over the scene before it, which is darkened to 30 %. Our clip has the words on black: darken the original picture and lay the clip over it (blend mode screen or lighten)"
+  },
+  {
+   "n": "",
+   "scene": "ShowDotProductChanging",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ShowDotProductChangingAwayFromZero",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "10",
+   "scene": "OrthonormalWords",
+   "code": true,
+   "from": 272.5,
+   "to": 292.8,
+   "still": 286,
+   "panel": "title",
+   "texts": [
+    [
+     "If T(v)·T(w) = v·w for all v and w",
+     "Եթե T(v)·T(w) = v·w ցանկացած v և w վեկտորների համար"
+    ],
+    [
+     "T is \"Orthonormal\"",
+     "ապա T-ն «օրթոնորմալ» է"
+    ]
+   ],
+   "note": "Below the words he shows two clips without words (rotations, then a cube in 3D): cut them from the original"
+  },
+  {
+   "n": "",
+   "scene": "ShowSomeOrthonormalTransformations",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video as a small picture in scene 10, without words: cut it from the original"
+  },
+  {
+   "n": "11",
+   "scene": "SolvingASystemWithOrthonormalMatrix",
+   "code": true,
+   "from": 292.6,
+   "to": 326.9,
+   "still": 309,
+   "panel": "full",
+   "texts": [
+    [
+     "Orthonormal",
+     "Օրթոնորմալ"
+    ],
+    [
+     "Mystery input vector",
+     "Անհայտ մուտքային վեկտոր"
+    ],
+    [
+     "sin",
+     "sin"
+    ],
+    [
+     "cos",
+     "cos"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "n": "12",
+   "scene": "TransitionToParallelogramIdea",
+   "code": true,
+   "from": 326.5,
+   "to": 342.9,
+   "still": 336,
+   "panel": "full",
+   "texts": [
+    [
+     "But that's a super specific case",
+     "Բայց դա շատ մասնավոր դեպք է"
+    ],
+    [
+     "Now ask about other geometric views of x and y",
+     "Հիմա փնտրենք x-ի և y-ի ուրիշ երկրաչափական մեկնաբանություն"
+    ]
+   ],
+   "note": "The first sentence is at 5:27-5:31. The small picture on the left is scene 11 until 5:36 and the start of scene 13 after it: use the Armenian clips"
+  },
+  {
+   "n": "13",
+   "scene": "TransformingAreasYCoord",
+   "code": true,
+   "from": 342.7,
+   "to": 566,
+   "still": 511.4,
+   "panel": "full",
+   "texts": [
+    [
+     "Area = 1 × y",
+     "Մակերեսը = 1 × y"
+    ],
+    [
+     "Run with me here...",
+     "Մի քիչ համբերեք..."
+    ],
+    [
+     "Signed Area = y",
+     "Նշանով մակերեսը = y"
+    ],
+    [
+     "Apply",
+     "Կիրառենք"
+    ],
+    [
+     "All areas get scaled by det(A)",
+     "Բոլոր մակերեսները բազմապատկվում են det(A)-ով"
+    ]
+   ],
+   "note": "In his video in pieces: 5:43-6:35 (the turning vector twice), 7:54-9:26, and parts again at 0:50-0:58, 1:04-1:22 (small, in scene 05), 1:22-1:28, 10:36-10:43 and 10:44-10:48. At 10:36 the calculation right of the yellow box and at 10:46 the \"= 2\" beside the brace are other clips without words: cut these places from the original and lay them over ours. The box ends at the same place as his, so the calculation fits"
+  },
+  {
+   "n": "14",
+   "scene": "TransformingAreasXCoord",
+   "code": true,
+   "from": 395.7,
+   "to": 630.6,
+   "still": 583.4,
+   "panel": "full",
+   "texts": [
+    [
+     "Area = 1 × x",
+     "Մակերեսը = 1 × x"
+    ],
+    [
+     "Run with me here...",
+     "Մի քիչ համբերեք..."
+    ],
+    [
+     "Signed Area = x",
+     "Նշանով մակերեսը = x"
+    ],
+    [
+     "Apply",
+     "Կիրառենք"
+    ],
+    [
+     "All areas get scaled by det(A)",
+     "Բոլոր մակերեսները բազմապատկվում են det(A)-ով"
+    ]
+   ],
+   "note": "In his video in pieces: 6:36-6:52, 9:26-10:30 and 10:31-10:36. \"Run with me here\" is in the clip but not in his video here. The calculation right of the yellow box (10:19-10:30) and the \"= 3\" beside the brace (10:33) are other clips without words: cut these places from the original and lay them over ours"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDDotVectorWithKHat",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ZEqualsVDotK",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "InputParallelepipedAngledView",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "InputParallelepipedTopViewToSideView",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ParallelepipedForXCoordinate",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ParallelepipedForYCoordinate",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "ThreeDCoordinatesAsVolumes",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, only \"det\" and formulas: cut it from the original"
+  },
+  {
+   "n": "15",
+   "scene": "WriteCramersRule",
+   "code": true,
+   "from": 613.6,
+   "to": 618.9,
+   "still": 617,
+   "panel": "inset",
+   "texts": [
+    [
+     "\"Cramer's Rule\"",
+     "«Կրամերի կանոն»"
+    ]
+   ],
+   "note": "Small, right of the yellow box of scene 14"
+  },
+  {
+   "n": "",
+   "scene": "CramersYEvaluation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video over scene 13 or 14, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "CramersXEvaluation",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video over scene 13 or 14, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "FourPlusTwo",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video over scene 13 or 14, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "Equals2",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video over scene 13 or 14, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "Equals3",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video over scene 13 or 14, without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "Introduce3DSystem",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "In his video, without words: cut it from the original. At 10:48-10:53 (also small in scene 16) he shows other numbers than at 10:54"
+  },
+  {
+   "n": "16",
+   "scene": "ThinkItThroughYourself",
+   "code": true,
+   "from": 648.4,
+   "to": 653.9,
+   "still": 651.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Try thinking it through!",
+     "Փորձեք ինքներդ մտածել"
+    ]
+   ],
+   "note": "The small picture on the left (three equations) has no words: cut it from the original"
+  },
+  {
+   "n": "17",
+   "scene": "MysteryInputLabel",
+   "code": true,
+   "from": 665.3,
+   "to": 668.8,
+   "still": 667.5,
+   "panel": "inset",
+   "texts": [
+    [
+     "Mystery input",
+     "Անհայտ մուտք"
+    ]
+   ],
+   "note": "Small, under the vector x, y, z of a scene without words"
+  },
+  {
+   "n": "",
+   "scene": "TransformParallelepipedWithoutGrid",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "TransformParallelepipedWithGrid",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [],
+   "note": "3D footage without code or words: cut it from the original"
+  },
+  {
+   "n": "18",
+   "scene": "AreYouPausingAndPondering",
+   "code": true,
+   "from": 687.3,
+   "to": 696.3,
+   "still": 689.5,
+   "panel": "full",
+   "texts": [
+    [
+     "Are you pausing and pondering?",
+     "Դադար տվե՞լ եք, մտածո՞ւմ եք"
+    ]
+   ],
+   "note": "The small picture on the left is 3D footage without words: cut it from the original"
+  },
+  {
+   "n": "",
+   "scene": "Thumbnail",
+   "code": true,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Cramer's rule",
+     ""
+    ]
+   ],
+   "note": "Not in the video. The Armenian thumbnail is made in thumbnails/"
+  },
+  {
+   "n": "",
+   "scene": "PatreonEndScreen",
+   "code": false,
+   "from": null,
+   "to": null,
+   "still": null,
+   "panel": "full",
+   "texts": [
+    [
+     "Clicky Stuffs",
+     ""
+    ]
+   ],
+   "note": "11:52 to the end: his end screen with the names of his supporters. It is part of his library, the list of names is not public. Not translated: we need our own end screen or none"
+  }
+ ]
+}

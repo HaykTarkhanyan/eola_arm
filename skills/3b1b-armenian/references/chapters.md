@@ -16,8 +16,9 @@ Grant numbered his files differently from the playlist. `scripts/new_chapter.py`
 | 16 | Abstract vector spaces | chapter11.py | 2016-09-24 | 73ff0af6 "End of EoLA" | 43, 37 |
 
 - 0 to 5 were done by the team before (0 and 1 published, 2 finished but not published, clips for 3, 4 and 5 in `drive_2/`).
-- **Not covered: 12 (Cramer's rule, 2019) and 15 (A quick trick for computing eigenvalues, 2021).** Their code is in github.com/3b1b/videos
-  (`_2018/cramer.py`, `_2021/quick_eigen.py`) and needs the manim of that year, on Python 3. The cloud scripts here don't work for them.
+- **12 (Cramer's rule, 2019) and 15 (A quick trick for computing eigenvalues, 2021)** were made with newer versions of the library, on Python 3. Each of the
+  two chapter folders brings its own `cloud/` (setup, patch, run); start them with `scripts/cloud/render_newer_on_colab.py`. Scene code, versions and
+  changes: see the notes in their `chapter.json` and `make_hy.py`. Their videos and clips have 60 frames per second, the others 30.
 
 **What the team has translated** (sheets in `drive/`, counted on 2026-12-30): the script line by line for 0 to 6 and 10, partly for 7, 8, 9, 11 and 12, nothing for 13 to 16.
 On-screen text has its own sheet only for 0 to 6, and the one for 6 is almost empty.

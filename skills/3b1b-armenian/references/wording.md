@@ -53,3 +53,7 @@ General Armenian rules and terms: the `armenian-style-guide` skill. The team's o
 **Chapter 15:** Ո՛չ այսպես (Not this!), Նպատակն է ինքնուրույն բացահայտել (The goal is rediscovery), Արագ հիշենք (quick recap / quick review), (ավանդական եղանակով) (the traditional way),
 Հեշտ է նորից արտածել (quick to re-derive), (Սրան դեռ կհասնենք...), Հիանալի ալիք է (outstanding channel), Պաուլիի սպինային մատրիցներ, Բանն այն է, որ... (here's the thing),
 Օրինակը մի քիչ ինքն իր դեմ է խոսում (somewhat self-defeating), Այսպես երբեք չէր ստացվի (never could have worked). «Օրինակները սկսվում են 4:53-ին» needs the time of our own video.
+**Chapter 12:** Ջերի. Օ՜, դու խենթ ես։ (Jerry: Ah, you're crazy!), այնքան խելացի եմ, որ ուղեղդ պայթեց (so sane that you just blew your mind), Օրթոնորմալ (orthonormal; the glossary calls such a matrix օրթոգոնալ),
+Նշանով մակերես (signed area), Անհայտ մուտք / մուտքային վեկտոր (mystery input), Ոչ մի վեկտոր չի գնում / Շատ վեկտորներ են գնում այստեղ (no input / many inputs land here), Մի քիչ համբերեք... (run with me here),
+Ի՞նչ։ Էլ ինչո՞ւ ենք սա սովորում (What?!? Then why learn it?), Հիմա փնտրենք x-ի և y-ի ուրիշ երկրաչափական մեկնաբանություն, Հաջորդ միտքը սխալ է, բայց օգտակար (what's next is wrong, but helpful),
+Դադար տվե՞լ եք, մտածո՞ւմ եք (are you pausing and pondering?).

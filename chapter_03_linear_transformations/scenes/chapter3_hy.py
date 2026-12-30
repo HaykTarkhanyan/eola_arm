@@ -1284,11 +1284,12 @@ class LinearlyDependentColumns(ColumnsToBasisVectors):
 
 class NextVideo(Scene):
     def construct(self):
-        title = TextMobject("Next video: Matrix multiplication as composition")
+        title = TextMobject("\\mbox{Հաջորդ տեսանյութը. «Մատրիցների արտադրյալը որպես համադրություն»}")
         title.to_edge(UP)
         rect = Rectangle(width = 16, height = 9, color = BLUE)
         rect.scale_to_fit_height(6)
         rect.next_to(title, DOWN)
+        title.scale(0.92)
 
         self.add(title)
         self.play(ShowCreation(rect))

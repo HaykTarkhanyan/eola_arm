@@ -39,6 +39,22 @@
     ]
    ],
    "note": "The team's clip 18 has oversized numbers"
+  },
+  {
+   "n": "22",
+   "scene": "NextVideo",
+   "code": true,
+   "from": 640.5,
+   "to": 651,
+   "still": 649,
+   "panel": "title",
+   "texts": [
+    [
+     "Next video: Matrix multiplication as composition",
+     "Հաջորդ տեսանյութը. «Մատրիցների արտադրյալը որպես համադրություն»"
+    ]
+   ],
+   "note": "The team's clip 22 is as wide as the screen"
   }
  ]
 }

@@ -23,7 +23,7 @@ for file in sorted(HERE.glob("chapter_*.txt")):
     parts.append(f'<details open id="c{n}"><summary>{int(n)}. {esc(title)}</summary><table><colgroup>{cols}</colgroup><tr><th>Time, rows</th><th>New script</th><th>Grant</th>{"<th>Team&#39;s draft</th>" if team else ""}</tr>{body}</table></details>')
     toc.append(f'<li><a href="#c{n}">{int(n)}. {esc(title)}</a></li>')
 words = [[c.strip() for c in l.split("|")] for l in (HERE / "open_wordings.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
-parts.insert(0, '<details open id="w"><summary>Wordings to decide</summary><table><colgroup><col style="width:52px"><col style="width:72px"><col style="width:28%"><col style="width:26%"><col></colgroup><tr><th>ID</th><th>Chapter</th><th>Now</th><th>Other option</th><th>About</th></tr>'
+parts.insert(0, '<details open id="w"><summary>Wordings to decide</summary><table><colgroup><col style="width:66px"><col style="width:96px"><col style="width:28%"><col style="width:26%"><col></colgroup><tr><th>ID</th><th>Chapter</th><th>Now</th><th>Other option</th><th>About</th></tr>'
              + "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in w) + "</tr>" for w in words) + "</table></details>")
 toc.insert(0, '<li><a href="#w">Wordings to decide</a></li>')
 page = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Armenian scripts, chapters 7 to 16</title><style>
